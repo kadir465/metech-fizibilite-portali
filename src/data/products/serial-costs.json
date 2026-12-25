@@ -1,0 +1,2627 @@
+{
+  "10": {
+    "currency": "USD",
+    "clusterName": "Pres & Yüksek Hacimli Mühimmat Sarf Tesisi",
+    "sharedParkSynergyNote": "Derin çekme presleri, robotik punta kaynak ve boya hattı tüm NATO mühimmat kutusu (M2A1/PA108) ve polimer taşıma tüpü boyutlarında esnek seri üretim yapar.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 400000,
+        "max": 1000000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 48500,
+        "max": 89000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 200000,
+        "max": 450000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 4850,
+        "max": 12714,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 16000,
+        "max": 101500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 200000,
+        "maxUsd": 500000,
+        "details": "100–300 ton derin çekme presleri, lazer sac kesim, robotik kaynak hücresi ve enjeksiyon/rotomolding"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 80000,
+        "maxUsd": 200000,
+        "details": "Çelik sandık derin çekme kalıpları, mandal/menteşe kalıpları ve polimer tüp enjeksiyon kalıpları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 48000,
+        "maxUsd": 120000,
+        "details": "Askeri yaş/toz boya kabini, fosfatlama havalandırması, forklift ve depo raf altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 28000,
+        "maxUsd": 70000,
+        "details": "IP67 su altı sızdırmazlık tankı, UN/ADR düşme-istifleme ve tuz sisi test düzenekleri"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 20000,
+        "maxUsd": 50000,
+        "details": "ISO 9001, UN/ADR tehlikeli madde ambalaj sertifikasyonu ve MIL-DTL-3060 dokümantasyonu"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 24000,
+        "maxUsd": 60000,
+        "details": "Kalıp deneme baskıları, akredite UN/ADR düşme/basınç testleri ve ilk müşteri numuneleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 20000,
+        "maxUsd": 34000,
+        "details": "12–20 kişilik ekip (kalıp/kalite mühendisi ve pres, kaynak, boya, paketleme operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 9000,
+        "maxUsd": 16000,
+        "details": "1.000–2.000 m² üretim + yüksek hacimli paletli sevkiyat deposu kirası"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 7500,
+        "maxUsd": 14000,
+        "details": "Presler, enjeksiyon makineleri, robot kaynak ve boya pişirme fırını enerjisi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 5000,
+        "maxUsd": 10000,
+        "details": "Sac/enjeksiyon kalıp bakımı, kaynak sarf malzemeleri ve boya tabancası/filtre bakımı"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 15000,
+        "details": "EPDM conta, kilit aksesuarı, askeri boya kimyasalları ve yüksek hacimli TIR nakliyesi"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 172000,
+        "maxUsd": 387000,
+        "details": "DKP sac rulo ve darbe dayanımlı polimer granül toplu alımı ile büyük ihale stok/vade finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 28000,
+        "maxUsd": 63000,
+        "details": "Çelik/polimer fiyat değişimi ve ilk boya/kaynak ayar firesi tamponu"
+      }
+    ]
+  },
+  "12": {
+    "currency": "USD",
+    "clusterName": "Kompozit, Polimer & Elastomer Pres Tesisi",
+    "sharedParkSynergyNote": "Sıcak plakalı kompozit presler ve CNC prepreg kesici hem İHA pervaneleri hem de karbon yapısal kollar ve iniş takımları için ortak kullanılır.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 300000,
+        "max": 750000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 28500,
+        "max": 53000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 120000,
+        "max": 300000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 983,
+        "max": 2524,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 94000,
+        "max": 174500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 138000,
+        "maxUsd": 345000,
+        "details": "50–150 ton sıcak plakalı kompozit presleri, CNC prepreg kesici, -18°C soğuk oda ve CNC trim"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 66000,
+        "maxUsd": 165000,
+        "details": "5–6 farklı boyutta (15–28 inç) hassas CNC işlenmiş çelik pervane ve kol kalıpları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 33000,
+        "maxUsd": 82000,
+        "details": "Tozsuz temiz serim odası, toz emişli zımpara/trim kabini ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 30000,
+        "maxUsd": 75000,
+        "details": "Hassas dinamik balans makinesi, itki/akustik test standı ve ultrasonik kalınlık ölçer"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 15000,
+        "maxUsd": 38000,
+        "details": "ISO 9001, AS9100 hazırlığı ve malzeme lot/raf ömrü takip yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 18000,
+        "maxUsd": 45000,
+        "details": "Aerodinamik profil revizyonları, deneme baskıları ve İHA üreticileriyle uçuş test numuneleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 15000,
+        "maxUsd": 26000,
+        "details": "8–14 kişilik ekip (aerodinamik/kompozit mühendisi ve serim-pres-balans teknisyenleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 3800,
+        "maxUsd": 7000,
+        "details": "350–700 m² temiz serim odası + preshane kirası ve soğuk oda enerji/güvenliği"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 3500,
+        "maxUsd": 7000,
+        "details": "Sıcak pres ısıtma plakaları, -18°C prepreg deposu ve CNC/emiş sistemi elektriği"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 3000,
+        "maxUsd": 6000,
+        "details": "Kalıp parlatma, ayırıcı kimyasallar, elmas trim frezeleri ve balans makinesi kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 3200,
+        "maxUsd": 7000,
+        "details": "CNC katlanır alüminyum göbek fasonu (gerekirse), UV vernik ve koruyucu kutulama"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 101000,
+        "maxUsd": 252000,
+        "details": "3K prepreg karbon fiber rulo ithalatı ve soğuk zincir stok finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 19000,
+        "maxUsd": 48000,
+        "details": "Prepreg raf ömrü kaybı ve ilk aerodinamik balans ayıklama firesi tamponu"
+      }
+    ]
+  },
+  "13": {
+    "currency": "USD",
+    "clusterName": "Kompozit, Polimer & Elastomer Pres Tesisi",
+    "sharedParkSynergyNote": "Elastomer vulkanizasyon presleri ve 3/5 eksen CNC tezgâhları, 15 numaralı EMI conta ve keçe üretimiyle aynı tesiste yüksek sinerjiyle çalışır.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 200000,
+        "max": 550000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 21500,
+        "max": 41200
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 80000,
+        "max": 200000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 796,
+        "max": 2060,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 58800,
+        "max": 113500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 100000,
+        "maxUsd": 274000,
+        "details": "3/5 eksen CNC dik işleme merkezleri, LSR/poliüretan/Viton vulkanizasyon ve enjeksiyon presleri"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 36000,
+        "maxUsd": 99000,
+        "details": "En yaygın 20 robot tutucu arayüzü için alüminyum/çelik vulkanizasyon kalıpları ve fikstürler"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 20000,
+        "maxUsd": 55000,
+        "details": "Temiz mekanik/elastomer atölyesi, kumlama/yüzey hazırlık kabini ve kompresör"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 18000,
+        "maxUsd": 50000,
+        "details": "Shore A sertlik ölçer, çekme/yapışma ve tekrarlı kavrama aşınma ömür test düzeneği"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 12000,
+        "maxUsd": 33000,
+        "details": "ISO 9001, ESD malzeme uygunluk testleri, CAD/CAM ve B2B parça katalog altyapısı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 14000,
+        "maxUsd": 39000,
+        "details": "Farklı poliüretan/silikon reçete denemeleri ve otomotiv/savunma fabrikalarına pilot test kitleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 11000,
+        "maxUsd": 20000,
+        "details": "6–10 kişilik ekip (mekatronik/polimer mühendisi ve CNC-pres teknisyenleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 2800,
+        "maxUsd": 5200,
+        "details": "250–500 m² temiz atölye kirası, OSB aidatı ve işyeri sigortası"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 2500,
+        "maxUsd": 5000,
+        "details": "CNC tezgâhları, ısıtmalı vulkanizasyon presleri ve kumlama/hava tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 2500,
+        "maxUsd": 5000,
+        "details": "CNC kesici takımlar, kalıp temizliği, primer kimyasalları ve cihaz bakımı"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 2700,
+        "maxUsd": 6000,
+        "details": "Alüminyum çene sert eloksal fasonu, hızlı kargo (48 saat teslimat) ve kit paketleme"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 68000,
+        "maxUsd": 170000,
+        "details": "7075 alüminyum blok, yüksek sürtünmeli poliüretan/ESD silikon hammaddesi ve hazır MRO stokları"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 12000,
+        "maxUsd": 30000,
+        "details": "Çoklu SKU kalıp geçiş firesi ve müşteri özel deneme kiti tamponu"
+      }
+    ]
+  },
+  "14": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "Sıcaklık kontrollü hassas taşlama ve temiz oda montaj altyapısı, EK-04 (bilyalı vida ve lineer kızak) üretimiyle doğrudan ortak teknolojiye sahiptir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 3500000,
+        "max": 7500000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 83000,
+        "max": 147000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 800000,
+        "max": 1800000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1038,
+        "max": 2534,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 85000,
+        "max": 237000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 2030000,
+        "maxUsd": 4350000,
+        "details": "Ultra hassas iç/dış/V-kanal taşlama makineleri, süperfinishing, CNC torna ve kriyojenik ısıl işlem"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 315000,
+        "maxUsd": 675000,
+        "details": "Yüksek hassasiyetli manyetik aynalar, taşlama fikstürleri ve ön yükleme (preload) montaj aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 455000,
+        "maxUsd": 975000,
+        "details": "±1°C sıcaklık sabitlenmiş titreşimsiz taşlama holü + ISO Class 7 temiz oda montaj alanı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 420000,
+        "maxUsd": 900000,
+        "details": "Yuvarlaklık/salgı ölçüm cihazı (Talyrond), gürültü/titreşim (anderometer), CMM ve L10 ömür standı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 140000,
+        "maxUsd": 300000,
+        "details": "AS9100, ISO 9001, DIN 620 / ISO 492 P4–P2 kalite sistemleri ve metroloji yazılımları"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 140000,
+        "maxUsd": 300000,
+        "details": "Kriyojenik ısıl işlem doğrulaması, mikron altı taşlama denemeleri ve 2.000 saatlik yorulma testleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 32000,
+        "maxUsd": 54000,
+        "details": "18–26 kişilik uzman ekip (rulman, metalurji, metroloji mühendisleri ve taşlama ustaları)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 14000,
+        "maxUsd": 24000,
+        "details": "1.500–2.500 m² iklimlendirmeli taşlama holü + temiz oda kirası ve sigorta"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 16000,
+        "maxUsd": 30000,
+        "details": "7/24 hassas iklimlendirme, kriyojenik işlem (sıvı azot) ve taşlama hattı enerjisi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 14000,
+        "maxUsd": 25000,
+        "details": "CBN/elmas taşlama taşları, soğutma sıvısı filtrasyonu ve yıllık üst düzey metroloji kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 14000,
+        "details": "Hassas silindirik makara/kafes alt bileşenleri, özel gres, vakumlu korozyon ambalajı"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 680000,
+        "maxUsd": 1530000,
+        "details": "Vakumla gazı alınmış 100Cr6 rulman çeliği ve P4/P2 silindirik makara stoğu + uzun kalifikasyon vadesi"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 120000,
+        "maxUsd": 270000,
+        "details": "Mikron tolerans sapması kaynaklı taşlama firesi ve kriyojenik proses sapma tamponu"
+      }
+    ]
+  },
+  "15": {
+    "currency": "USD",
+    "clusterName": "Kompozit, Polimer & Elastomer Pres Tesisi",
+    "sharedParkSynergyNote": "Vakumlu elastomer presleri ve CNC conta kesim masası, 13 numaralı robot kavrama pedleriyle ortak kullanılabilir; düşük kargo ağırlığıyla ihracat marjı yüksektir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 400000,
+        "max": 1000000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 33200,
+        "max": 60800
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 150000,
+        "max": 350000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 7721,
+        "max": 20966,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 84200,
+        "max": 181800
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 200000,
+        "maxUsd": 500000,
+        "details": "İletken elastomer mikseri, vakumlu kalıplama presleri, silikon ekstrüzyon, CNC kesim ve tel halat sarım"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 60000,
+        "maxUsd": 150000,
+        "details": "Çok gözlü EMI conta ve O-ring kalıpları, ekstrüzyon kafaları ve tel halat sıkma çeneleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 44000,
+        "maxUsd": 110000,
+        "details": "Temiz polimer hazırlama odası, tartım/karışım havalandırması ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 48000,
+        "maxUsd": 120000,
+        "details": "Yüzey/hacim özdirenç ölçer, çekme/yırtılma test cihazı, titreşim/şok sönümleme test düzeneği"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 24000,
+        "maxUsd": 60000,
+        "details": "AS9100, ISO 9001, MIL-DTL-83528 ve MIL-STD-461/810 dokümantasyon/test hazırlığı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 24000,
+        "maxUsd": 60000,
+        "details": "Gümüş/nikel katkılı silikon formülasyon denemeleri ve akredite EMC ekranlama (dB) testleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 17000,
+        "maxUsd": 29000,
+        "details": "10–16 kişilik ekip (2 polimer/kimya, 1 mekanik, 1 kalite mühendisi ve teknisyenler)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 4200,
+        "maxUsd": 7800,
+        "details": "400–800 m² polimer + pres/ekstrüzyon atölyesi kirası ve OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 4000,
+        "maxUsd": 7500,
+        "details": "Vakumlu presler, ekstrüzyon kürleme tünelleri ve mikser enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 3500,
+        "maxUsd": 7000,
+        "details": "Conta kalıp bakımı, CNC kesim bıçakları, tel halat sıkma takımları ve kalibrasyon"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 9500,
+        "details": "Alüminyum izolatör barası CNC/eloksal fasonu, EMC dış laboratuvar testleri ve sevkiyat"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 126000,
+        "maxUsd": 294000,
+        "details": "Gümüş kaplı alüminyum/cam ve nikel-grafit iletken tozlar, florosilikon hamuru ve 316L tel halat stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 24000,
+        "maxUsd": 56000,
+        "details": "Değerli metal tozlu hamurlarda karışım firesi ve değerli metal fiyat oynaklığı tamponu"
+      }
+    ]
+  },
+  "16": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "Filtre üretim hattı EK-03 (zırhlı araç hidrolik silindir ve valf bloğu) ile aynı müşterilere (BMC, Otokar, FNSS, Rheinmetall, KNDS) doğrudan paket olarak satılabilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 550000,
+        "max": 1300000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 38000,
+        "max": 70000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 200000,
+        "max": 500000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 2000,
+        "max": 5000,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 70000,
+        "max": 152000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 286000,
+        "maxUsd": 677000,
+        "details": "Çok katmanlı mikro-cam elyaf pileleme makineleri, iç destek boru şekillendirme, epoksi potting ve CNC"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 77000,
+        "maxUsd": 180000,
+        "details": "Farklı çap/boy filtre uç kapak kalıpları, pileleme kasetleri ve potting fikstürleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 60000,
+        "maxUsd": 145000,
+        "details": "Temiz pileleme ve epoksi kürleme odası, havalandırma ve elektrik/hava altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 66000,
+        "maxUsd": 155000,
+        "details": "Bubble-point sızdırmazlık testi, 420 bar patlatma/fark basınç ve partikül sayım (ISO 16889) ünitesi"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 28000,
+        "maxUsd": 65000,
+        "details": "ISO 9001, AQAP 2110, NSN kodlama ve ISO 16889 / 2941 dokümantasyon süreçleri"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 33000,
+        "maxUsd": 78000,
+        "details": "30–50 yüksek tüketimli filtre kodunun prototipi ve akredite multi-pass verimlilik testleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 18000,
+        "maxUsd": 31000,
+        "details": "11–17 kişilik ekip (2 makine/akışkanlar, 1 kalite mühendisi ve hat operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 11000,
+        "details": "700–1.400 m² pileleme, kürleme ve depo alanı kirası + OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 8500,
+        "details": "Pileleme, kürleme fırınları, CNC ve yüksek basınç test pompası enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 4000,
+        "maxUsd": 8000,
+        "details": "Pileleme bıçak/merdane bakımı, potting dozaj nozulları ve partikül sayıcı kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 11500,
+        "details": "CNC uç kapak eloksal fasonu, dış akredite ISO 16889 testleri ve koruyucu kutulama"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 170000,
+        "maxUsd": 425000,
+        "details": "İthal çok katlı mikro-cam elyaf rulo, paslanmaz tel örgü, Viton O-ring ve 2K epoksi stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 30000,
+        "maxUsd": 75000,
+        "details": "Epoksi yapışma/bubble-point testinden kalan başlangıç firesi ve medya ithalat kur tamponu"
+      }
+    ]
+  },
+  "17": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "Bobin sarım, vakumlu epoksi potting ve yüzey taşlama altyapısı, 06 numaralı BLDC motor hattıyla ortak sarım/test ekipmanlarını paylaşabilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 450000,
+        "max": 1100000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 31800,
+        "max": 59500
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 180000,
+        "max": 450000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 677,
+        "max": 1750,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 59500,
+        "max": 132700
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 235000,
+        "maxUsd": 568000,
+        "details": "CNC torna/freze, otomatik bobin sarım, vakumlu epoksi potting, yüzey taşlama ve balata yapıştırma presi"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 58000,
+        "maxUsd": 145000,
+        "details": "0,5–40 Nm tork serileri için bobin makara kalıpları, balata yapıştırma ve hava boşluğu (air-gap) fikstürleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 45000,
+        "maxUsd": 110000,
+        "details": "Elektromekanik montaj alanı, vakum/kürleme egzoz hattı ve enerji altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 58000,
+        "maxUsd": 145000,
+        "details": "Statik/dinamik tork dinamometresi, tepki süresi (ms) ölçer ve 100.000 döngü ömür test tezgâhı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 27000,
+        "maxUsd": 66000,
+        "details": "ISO 9001, CE, ISO 13849 güvenlik verileri ve MIL-STD-810 çevresel test hazırlığı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 27000,
+        "maxUsd": 66000,
+        "details": "Farklı balata sürtünme formülleri, acil durdurma (E-stop) ömür testleri ve OEM prototipleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 16000,
+        "maxUsd": 28000,
+        "details": "9–15 kişilik ekip (elektromanyetik, triboloji/mekanik, test mühendisleri ve teknisyenler)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 8500,
+        "details": "450–900 m² elektromekanik üretim ve test alanı kirası + OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 3800,
+        "maxUsd": 7500,
+        "details": "CNC, yüzey taşlama, kürleme fırını ve ömür dinamometresi elektrik tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 3500,
+        "maxUsd": 7000,
+        "details": "Taşlama taşları, CNC takımları, kalibre tork sensörleri ve bobin sarım bakımı"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 4000,
+        "maxUsd": 8500,
+        "details": "Manyetik çelik/gövde korozyon kaplama fasonu, sinter balata tedariki ve sevkiyat"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 151000,
+        "maxUsd": 378000,
+        "details": "Düşük karbonlu manyetik çelik, yüksek ısı emaye bakır tel, kalibreli yay ve sürtünme diski stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 29000,
+        "maxUsd": 72000,
+        "details": "Termal tork kaybı ayarlamaları ve ilk seri ömür testi firesi tamponu"
+      }
+    ]
+  },
+  "18": {
+    "currency": "USD",
+    "clusterName": "Kompozit, Polimer & Elastomer Pres Tesisi",
+    "sharedParkSynergyNote": "Yüksek tonajlı ısıtmalı hidrolik pres ve vakum laminasyon hattı hem personel SAPI plakaları (NIJ IV) hem de zırhlı araç/helikopter STANAG 4569 panelleri üretir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 850000,
+        "max": 2200000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 53500,
+        "max": 99000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 350000,
+        "max": 900000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 629,
+        "max": 1650,
+        "unitLabel": "plaka"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 171000,
+        "max": 329000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 461000,
+        "maxUsd": 1185000,
+        "details": "500–2.000 ton ısıtmalı/soğutmalı hidrolik presler, CNC UHMWPE kesim masası, su jeti ve poliürea hattı"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 310000,
+        "details": "3D çoklu eğimli (multi-curve) SAPI/ESAPI sıcak çelik pres kalıpları ve araç panel kalıpları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 100000,
+        "maxUsd": 265000,
+        "details": "Ağır pres temeli, vinç, poliürea sprey boya/havalandırma kabini ve yüksek elektrik gücü"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 76000,
+        "maxUsd": 200000,
+        "details": "X-ray / ultrasonik delaminasyon kontrol sistemi, tartım ve 3D form/kalınlık tarayıcısı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 42000,
+        "maxUsd": 110000,
+        "details": "ISO 9001, NIJ 0101.06/07, STANAG 4569 ve VPAM akredite sertifikasyon süreçleri"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 51000,
+        "maxUsd": 130000,
+        "details": "Yurt içi/yurt dışı akredite poligonlarda çoklu atış (BFS/V50) ve çevresel şartlandırma testleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 22000,
+        "maxUsd": 38000,
+        "details": "14–22 kişilik ekip (2 kompozit, 1 üretim, 1 balistik kalite uzmanı ve pres/kaplama ekibi)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 15000,
+        "details": "800–1.800 m² ağır preshane + kesim + kaplama alanı kirası ve güvenlik"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 9500,
+        "maxUsd": 18000,
+        "details": "500–2.000 ton ısıtmalı/soğutmalı hidrolik presler ve kompresör yoğun enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 12000,
+        "details": "Pres hidrolik/sıcak plaka bakımı, su jeti nozulu/aşındırıcı, CNC bıçak ve X-ray kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 16000,
+        "details": "Periyodik lot kabul poligon atış test ücretleri, poliürea/kılıf sarfı ve ihracat lojistiği"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 301000,
+        "maxUsd": 775000,
+        "details": "İthal UHMWPE (Dyneema/muadili) rulo ve SiC/B4C teknik seramik karo peşin alım + ihale vadesi"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 49000,
+        "maxUsd": 125000,
+        "details": "Poligon atış kabul numuneleri (tahribatlı test) ve laminasyon ayar firesi tamponu"
+      }
+    ]
+  },
+  "19": {
+    "currency": "USD",
+    "clusterName": "Hassas CNC & Kayar Otomat Tesisi",
+    "sharedParkSynergyNote": "Swiss-type kayar otomat CNC parkuru EK-02 (havacılık bağlantı elemanı) ve EK-05 (mekanik tapa gövdesi) ile %70'in üzerinde ortak makine kullanımına sahiptir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 1200000,
+        "max": 2800000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 56000,
+        "max": 104000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 400000,
+        "max": 1000000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1217,
+        "max": 3467,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 196000,
+        "max": 404000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 648000,
+        "maxUsd": 1510000,
+        "details": "Çok eksenli Swiss-type kayar otomat CNC tezgâhları, PEEK/elastomer enjeksiyon presleri ve lazer markalama"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 180000,
+        "maxUsd": 420000,
+        "details": "15–20 standart gövde boyu için izolatör ve florosilikon conta hassas enjeksiyon kalıpları + mastarlar"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 280000,
+        "details": "CNC holü, temiz montaj odası, talaş/yağ filtrasyonu ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 280000,
+        "details": "Hi-Pot, kontak direnci, tuz sisi (500 saat), titreşim/şok testleri ve optik ölçüm cihazları"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 60000,
+        "maxUsd": 140000,
+        "details": "AS9100, ISO 9001, MIL-DTL-38999 Seri III uyumluluk ve lot izlenebilirlik yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 72000,
+        "maxUsd": 170000,
+        "details": "Üç dişli kilit ömür testleri, altın/çinko-nikel kaplama doğrulaması ve akredite MIL testleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 24000,
+        "maxUsd": 42000,
+        "details": "15–23 kişilik ekip (2 elektromekanik, 2 CNC/kalıp, 1 yüzey işlem mühendisi ve teknisyenler)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 7500,
+        "maxUsd": 14000,
+        "details": "800–1.600 m² CNC + enjeksiyon + temiz montaj tesisi kirası ve OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 7500,
+        "maxUsd": 14000,
+        "details": "Kayar otomat CNC'ler, enjeksiyon presleri, iklimlendirme ve test kabinleri enerjisi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 14000,
+        "details": "Mikro CNC kesici uçlar, üç dişli vida tarakları, kalıp bakımı ve ölçüm kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 10000,
+        "maxUsd": 20000,
+        "details": "Askeri çinko-nikel (gövde) ve sert altın (pin) kaplama fason giderleri + sevkiyat"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 340000,
+        "maxUsd": 850000,
+        "details": "6061/7075 alüminyum ve bakır alaşım çubuk, PEEK/florosilikon hammadde ve altın kaplama finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 60000,
+        "maxUsd": 150000,
+        "details": "Kaplama kalınlığı/diş toleransı ayıklama firesi ve geniş kod çeşitliliği stok tamponu"
+      }
+    ]
+  },
+  "20": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "En düşük makine yatırımıyla ana yüklenici portallarına kapı açan hattır; 19 numaralı MIL-STD konnektör üretimine geçildiğinde kendi konnektörünü kendi demetinde kullanma sinerjisi doğar.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 180000,
+        "max": 480000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 33200,
+        "max": 67500
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 150000,
+        "max": 400000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 184,
+        "max": 519,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 49500,
+        "max": 128800
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 82500,
+        "maxUsd": 220000,
+        "details": "Otomatik kablo kesme/sıyırma, UV lazer markalama, EMI örgü makinesi ve kalibreli sıkma presleri"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 22000,
+        "maxUsd": 58000,
+        "details": "Modüler formboard dizim masaları, konnektör tutucu fikstürler ve kalıplı bot (heat-shrink) aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 22000,
+        "maxUsd": 58000,
+        "details": "ESD korumalı ve iklim kontrollü temiz montaj salonu, aydınlatma ve çalışma istasyonları"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 25000,
+        "maxUsd": 67000,
+        "details": "Otomatik çok kanallı süreklilik, izolasyon ve Hi-Pot kablo test cihazı + çekme test cihazı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 16000,
+        "maxUsd": 43000,
+        "details": "IPC/WHMA-A-620 Class 3 ekip/kurum sertifikasyonu, AS9100, AQAP 2110 ve ERP takip sistemi"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 12500,
+        "maxUsd": 34000,
+        "details": "İlk müşteri çizimlerine göre pilot harness üretimi, test adaptör kabloları ve FAI onay süreci"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 22000,
+        "maxUsd": 44000,
+        "details": "13–28 kişilik ekip (2 elektrik mühendisi, 1 IPC uzmanı ve sertifikalı montaj teknisyenleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 3500,
+        "maxUsd": 7000,
+        "details": "300–700 m² ESD korumalı temiz montaj alanı kirası ve OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 2200,
+        "maxUsd": 4500,
+        "details": "İklimlendirme, lazer markalama, ısı tabancaları ve otomatik test istasyonu elektriği"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 2500,
+        "maxUsd": 5500,
+        "details": "Kalibreli sıkma penselerinin periyodik kalibrasyonu, kesme bıçakları ve test probu yenileme"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 3000,
+        "maxUsd": 6500,
+        "details": "Etiket/makaron sarfları, ESD ambalajlama ve ana yüklenicilere düzenli teslimat lojistiği"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 130500,
+        "maxUsd": 348000,
+        "details": "İthal MIL-STD-38999 konnektör, DR-25 kılıf, geçiş botu ve gümüş kaplı havacılık kablosu alım finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 19500,
+        "maxUsd": 52000,
+        "details": "Revizyon değişiklikleri, kısa lot fireleri ve uzun terminli konnektör stok tamponu"
+      }
+    ]
+  },
+  "01": {
+    "currency": "USD",
+    "clusterName": "Pres & Yüksek Hacimli Mühimmat Sarf Tesisi",
+    "sharedParkSynergyNote": "Aynı ağır CNC torna, ısıl işlem ve NDT hattı EK-05 (boş tapa gövdesi/burun konisi) ve 120mm/155mm varyantları için ortak kullanılabilir; ikinci üründe kurulum maliyeti %55–65 düşer.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 4500000,
+        "max": 8500000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 126000,
+        "max": 222000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 1500000,
+        "max": 3000000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1200,
+        "max": 2467,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 228000,
+        "max": 399000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 2610000,
+        "maxUsd": 4935000,
+        "details": "1.000–2.500 ton sıcak dövme/delme presi, indüksiyon ocağı, ağır CNC torna ve ısıl işlem fırını"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 540000,
+        "maxUsd": 1020000,
+        "details": "155mm/120mm sıcak dövme zımba-matris kalıpları, burun şekillendirme ve CNC bağlama fikstürleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 585000,
+        "maxUsd": 1100000,
+        "details": "Yüksek güçlü elektrik trafosu (2+ MVA), 10–20 ton tavan vinci, soğutma kulesi ve temel ankrajı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 405000,
+        "maxUsd": 765000,
+        "details": "Otomatik ultrasonik (UT) ve manyetik parçacık (MPI) NDT hattı, CMM ve sertlik/balans cihazları"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 180000,
+        "maxUsd": 340000,
+        "details": "MSB kuruluş/üretim izni, TGB fiziki güvenlik altyapısı, AQAP 2110 ve lot izlenebilirlik ERP"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 180000,
+        "maxUsd": 340000,
+        "details": "Deneme dövmeleri, metalografik kesit analizleri, MKE/müşteri FAI numune lotu ve başlangıç firesi"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 48000,
+        "maxUsd": 78000,
+        "details": "22–32 kişilik ekip (metalurji, imalat, NDT mühendisleri ve çift vardiya pres/CNC operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 18000,
+        "maxUsd": 32000,
+        "details": "2.500–4.000 m² ağır sanayi holü kirası, OSB aidatı, 7/24 güvenlik ve makine kırılma sigortası"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 32000,
+        "maxUsd": 58000,
+        "details": "İndüksiyon ısıtma, hidrolik presler ve sürekli ısıl işlem fırını yoğun elektrik/doğalgaz tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 16000,
+        "maxUsd": 30000,
+        "details": "Sıcak dövme kalıp revizyonu, karbür kesici uçlar, hidrolik yağ ve yıllık NDT/CMM kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 12000,
+        "maxUsd": 24000,
+        "details": "Fosfat/boya kimyasalları, ağır paletleme, talaş bertarafı ve fabrika içi/dışı nakliye"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 1275000,
+        "maxUsd": 2550000,
+        "details": "Sertifikalı 60SiMn5 / AISI 9260 alaşımlı çelik kütük ve bakır çember stoğu ile 60–90 gün tahsilat vadesi"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 225000,
+        "maxUsd": 450000,
+        "details": "Sıcak dövme ve ısıl işlemde ilk 6 aydaki mikro çatlak/fire payı ve enerji fiyatı sapma tamponu"
+      }
+    ]
+  },
+  "02": {
+    "currency": "USD",
+    "clusterName": "Pres & Yüksek Hacimli Mühimmat Sarf Tesisi",
+    "sharedParkSynergyNote": "Yüksek hızlı transfer pres altyapısı, tavlama fırını ve optik ayıklama hattı 9mm, 5.56mm, 7.62mm ve 12.7mm arasında yalnızca kalıp değişimiyle çalışabilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 3000000,
+        "max": 6500000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 81000,
+        "max": 148000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 1000000,
+        "max": 2500000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1350000,
+        "max": 2960000,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 102000,
+        "max": 219000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 1740000,
+        "maxUsd": 3770000,
+        "details": "Çok istasyonlu transfer/derin çekme presleri, sürekli tavlama fırınları, yıkama ve çekirdek presleri"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 450000,
+        "maxUsd": 975000,
+        "details": "Karbür derin çekme kalıp takımları, zımba setleri ve kalibre değiştirme kitleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 330000,
+        "maxUsd": 715000,
+        "details": "Tesis elektrik altyapısı, su arıtma/kimyasal yıkama gideri, kompresör ve ses izolasyonu"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 240000,
+        "maxUsd": 520000,
+        "details": "%100 otomatik kamera/lazer boyutsal ayıklama makineleri ve SAAMI/C.I.P. mastar setleri"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 260000,
+        "details": "MSB üretim izni, AQAP 2110, NATO STANAG kalite dokümantasyonu ve üretim izleme yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 260000,
+        "details": "İlk milyonluk deneme çekimleri, kalıp alıştırma firesi ve müşteri dolum/atış doğrulama lotu"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 28000,
+        "maxUsd": 48000,
+        "details": "15–23 kişilik ekip (kalıp/metalurji mühendisleri, kalıp bakım ustaları ve pres operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 12000,
+        "maxUsd": 22000,
+        "details": "1.500–3.000 m² otomasyonlu preshane kirası, OSB giderleri ve tesis güvenliği"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 18000,
+        "maxUsd": 34000,
+        "details": "Sürekli tavlama fırınları, yüksek hızlı presler ve yıkama/kurutma hattı enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 15000,
+        "maxUsd": 28000,
+        "details": "Karbür çekme zımbalarının yenilenmesi, çekme yağı, fırın bakımı ve optik sensör kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 16000,
+        "details": "Asit/yıkama kimyasalları, ihracat kutulama, paletleme ve lojistik giderleri"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 860000,
+        "maxUsd": 2150000,
+        "details": "C26000 pirinç şerit/kup ve bakır/kurşun emtia peşin alımı ile uluslararası dolum tesisleri vade finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 140000,
+        "maxUsd": 350000,
+        "details": "Bakır/çinko LME fiyat dalgalanması ve yüksek hızlı preslerde başlangıç ayar firesi tamponu"
+      }
+    ]
+  },
+  "04": {
+    "currency": "USD",
+    "clusterName": "Pres & Yüksek Hacimli Mühimmat Sarf Tesisi",
+    "sharedParkSynergyNote": "Progresif pres ve östemperleme hattı M13, M27 ve M9 link çeşitlerinin tamamını sadece kalıp değiştirerek üretir; patlayıcı lisansı gerektirmediği için hızlı devreye alınır.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 450000,
+        "max": 1100000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 34000,
+        "max": 64000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 150000,
+        "max": 350000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1307692,
+        "max": 3200000,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 36000,
+        "max": 96000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 216000,
+        "maxUsd": 531000,
+        "details": "60–160 ton yüksek hızlı progresif eksantrik presler, rulo açıcı/sürücü ve östemperleme fırını"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 99000,
+        "maxUsd": 240000,
+        "details": "Çok istasyonlu yüksek hassasiyetli progresif sac kalıpları (M13/M27/M9) ve yedek zımbalar"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 50000,
+        "maxUsd": 120000,
+        "details": "Enerji bağlantısı, fosfat banyo havalandırması, kompresör ve makine devreye alma"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 36000,
+        "maxUsd": 88000,
+        "details": "Otomatik çekme/tutma kuvveti test cihazı, optik kontrol masası ve sertlik ölçüm cihazı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 22000,
+        "maxUsd": 55000,
+        "details": "ISO 9001, NSN/MIL-DTL-45403 uyumluluk dosyası, kalıp tasarım CAD yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 27000,
+        "maxUsd": 66000,
+        "details": "Deneme şeritleme, poligon/makineli tüfek besleme testleri ve ilk seri kalıp alıştırma firesi"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 14000,
+        "maxUsd": 24000,
+        "details": "8–12 kişilik ekip (kalıp/kalite mühendisi, 2 kalıp bakım ustası ve pres operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 8500,
+        "details": "500–1.000 m² sanayi atölyesi kirası, OSB aidatı ve işyeri sigortası"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 12000,
+        "details": "Östemperleme ısıl işlem fırını, presler ve fosfat banyosu enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 11000,
+        "details": "Progresif kalıp bileme/zımba değişimi, pres bakımı ve test cihazı kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 4000,
+        "maxUsd": 8500,
+        "details": "Mangan/çinko fosfat kaplama kimyasalları, korozyon koruyucu yağ ve ihracat kolileme"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 126000,
+        "maxUsd": 294000,
+        "details": "Sertifikalı yay çeliği (C67/1050) rulo stoğu ve MKE/NSPA ihale teslimat-ödeme döngüsü"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 24000,
+        "maxUsd": 56000,
+        "details": "Isıl işlem kırılganlık ayarlaması ve yüksek hızlı kalıp deneme firesi tamponu"
+      }
+    ]
+  },
+  "06": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "Otomatik stator sarım ve kayar otomat CNC parkuru 2807, 3115, 4214 ve daha büyük VTOL BLDC motor serilerini ortak hatta üretebilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 650000,
+        "max": 1500000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 41500,
+        "max": 77000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 250000,
+        "max": 600000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 3192,
+        "max": 8556,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 58000,
+        "max": 153500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 364000,
+        "maxUsd": 840000,
+        "details": "Çok milli otomatik stator sarım makineleri, kayar otomat CNC (7075 çan/mil), mıknatıs yapıştırma/kürleme"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 78000,
+        "maxUsd": 180000,
+        "details": "Stator sac kesme/istifleme fikstürleri, mıknatıs dizme aparatları ve CNC bağlama takımları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 65000,
+        "maxUsd": 150000,
+        "details": "Temiz montaj alanı, ESD zemin, kompresör ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 72000,
+        "maxUsd": 165000,
+        "details": "Dinamik balans makinesi, çoklu itki/KV/termal dinamometreler ve izolasyon/direnç test istasyonu"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 32000,
+        "maxUsd": 75000,
+        "details": "ISO 9001, NDAA Section 848 tedarik zinciri izlenebilirlik sistemi ve motor elektromanyetik simülasyon yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 39000,
+        "maxUsd": 90000,
+        "details": "2807/3115/4214 prototip serileri, ömür/sıcaklık testleri ve dron entegratör uçuş numuneleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 22000,
+        "maxUsd": 38000,
+        "details": "13–21 kişilik ekip (motor/CNC/test mühendisleri ve sarım-montaj operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 10000,
+        "details": "600–1.200 m² temiz üretim/montaj alanı kirası ve OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 9000,
+        "details": "CNC tezgâhları, kürleme fırınları, dinamometre testleri ve iklimlendirme elektriği"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 9000,
+        "details": "Sarım iğneleri, CNC kesici uçlar, balans/dinamometre kalibrasyonu ve makine bakımı"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 5000,
+        "maxUsd": 11000,
+        "details": "7075 çan eloksal kaplama fasonu, anti-statik kutulama ve ABD/AB hava kargo numune lojistiği"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 212000,
+        "maxUsd": 510000,
+        "details": "Çin dışı (NDAA uyumlu) N52SH mıknatıs, silisli sac, Japon rulman ve emaye bakır tel stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 38000,
+        "maxUsd": 90000,
+        "details": "Yüksek devirde balans/sarım ayıklama firesi ve mıknatıs tedarik fiyat farkı tamponu"
+      }
+    ]
+  },
+  "08": {
+    "currency": "USD",
+    "clusterName": "Kompozit, Polimer & Elastomer Pres Tesisi",
+    "sharedParkSynergyNote": "Filament sarım ve kürleme/otoklav altyapısı farklı çaplarda (107mm, 122mm, 230mm) roket boruları ile yüksek basınçlı kompozit tüpler için ortak kullanılabilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 1500000,
+        "max": 3500000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 61000,
+        "max": 111000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 500000,
+        "max": 1200000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 174,
+        "max": 427,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 149000,
+        "max": 289000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 810000,
+        "maxUsd": 1890000,
+        "details": "Çok eksenli CNC filament sarım makinesi, kürleme fırını/otoklav ve vakum emişli 5 eksen grafit CNC"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 180000,
+        "maxUsd": 420000,
+        "details": "Hassas taşlanmış çelik sarım mandrelleri (107mm/122mm), uç kapak ve nozul bağlama fikstürleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 195000,
+        "maxUsd": 455000,
+        "details": "Kompozit temiz oda, grafit tozu izole vakum/filtrasyon odası, vinç ve enerji altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 165000,
+        "maxUsd": 385000,
+        "details": "Hidrostatik basınç patlatma test kabini, ultrasonik/X-ray delaminasyon NDT hattı ve CMM"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 75000,
+        "maxUsd": 175000,
+        "details": "MSB üretim izni, TGB fiziki güvenlik, AS9100 / AQAP 2110 ve sarım desen (CADWIND) yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 75000,
+        "maxUsd": 175000,
+        "details": "Hidrostatik patlatma numuneleri, grafit boğaz erozyon test setleri ve müşteri FAI paketi"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 28000,
+        "maxUsd": 48000,
+        "details": "15–21 kişilik ekip (kompozit, yapısal, NDT mühendisleri ve sarım/CNC teknisyenleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 10000,
+        "maxUsd": 18000,
+        "details": "1.200–2.200 m² temiz oda + izole CNC tesisi kirası, güvenlik ve sigorta"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 9000,
+        "maxUsd": 17000,
+        "details": "Otoklav/kürleme fırınları, temiz oda iklimlendirmesi ve grafit toz emiş sistemi enerjisi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 15000,
+        "details": "Elmas kaplı grafit CNC takımları, mandrel bakımı ve NDT/basınç sensör kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 13000,
+        "details": "Metal uç bağlantı eloksal/kaplama fasonu, reçine atık bertarafı ve özel sandıklama"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 425000,
+        "maxUsd": 1020000,
+        "details": "Havacılık sınıfı karbon elyaf bobin, yüksek ısı epoksi reçine ve izostatik grafit blok ithalat stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 75000,
+        "maxUsd": 180000,
+        "details": "Kürleme/delaminasyon kaynaklı başlangıç firesi ve özel hammadde kur tamponu"
+      }
+    ]
+  },
+  "EK-01": {
+    "currency": "USD",
+    "clusterName": "Hassas CNC & Kayar Otomat Tesisi",
+    "sharedParkSynergyNote": "5 eksen CNC parkuru EK-05 (burun konisi) ve EK-06 (el kundağı/ray) üretimiyle %100 aynı tezgâhları paylaşır; tek tesiste çoklu savunma müşterisine seri üretim yapılır.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 850000,
+        "max": 1900000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 50000,
+        "max": 92000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 250000,
+        "max": 550000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 446,
+        "max": 1122,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 22800,
+        "max": 106800
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 510000,
+        "maxUsd": 1139000,
+        "details": "Yüksek devirli 5 eksen CNC işleme merkezleri, 3 eksen dik işleme ve vakumlu emdirme tankı"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 85000,
+        "maxUsd": 190000,
+        "details": "Sıfır noktalı (zero-point) bağlama sistemleri, ince cidar vakum/mekanik fikstürler ve karbür takımlar"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 85000,
+        "maxUsd": 190000,
+        "details": "Sıcaklık kontrollü CNC holü, talaş konveyörü/briketleme, kompresör ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 94000,
+        "maxUsd": 210000,
+        "details": "CMM 3D koordinat ölçüm cihazı, yüzey pürüzlülük ve IP67 basınç/sızdırmazlık test ünitesi"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 42000,
+        "maxUsd": 95000,
+        "details": "AS9100, AQAP 2110, 5 eksen CAD/CAM (NX/HyperMILL) lisansları ve ERP izlenebilirlik"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 34000,
+        "maxUsd": 76000,
+        "details": "İnce cidarlı RF kavite denemeleri, kromat/eloksal fason onayı ve müşteri FAI raporları"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 20000,
+        "maxUsd": 34000,
+        "details": "11–17 kişilik ekip (2 CAM/5 eksen mühendisi, 1 metroloji mühendisi ve CNC operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 6500,
+        "maxUsd": 12500,
+        "details": "700–1.400 m² iklim kontrollü CNC holü + CMM odası kirası ve OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 13500,
+        "details": "Çoklu vardiya 5 eksen CNC tezgâhları, basınçlı hava ve soğutma/iklimlendirme elektriği"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 8500,
+        "maxUsd": 16000,
+        "details": "Yüksek devirli karbür/elmas kesici takımlar, kesme sıvısı, spindle bakımı ve CMM kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 16000,
+        "details": "MIL-DTL-5541 kromat (Alodine) ve sert eloksal fason kaplama, helikoil montajı ve sevkiyat"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 212000,
+        "maxUsd": 468000,
+        "details": "Sertifikalı 6061-T6 ve 7075-T651 havacılık alüminyum blok stoğu ile 60–90 gün tahsilat vadesi"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 38000,
+        "maxUsd": 82000,
+        "details": "İnce cidarlı RF bölme duvarlarında ısıl çarpılma firesi ve yüksek talaş oranı tamponu"
+      }
+    ]
+  },
+  "EK-02": {
+    "currency": "USD",
+    "clusterName": "Hassas CNC & Kayar Otomat Tesisi",
+    "sharedParkSynergyNote": "Kayar otomat CNC, diş haddeleme ve vakumlu ısıl işlem hattı, 19 numaralı MIL-STD konnektör ve EK-05 tapa gövdesi ile ortak altyapıda çalışır.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 1100000,
+        "max": 2600000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 43500,
+        "max": 82500
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 350000,
+        "max": 800000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 21750,
+        "max": 58929,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 43500,
+        "max": 136500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 605000,
+        "maxUsd": 1430000,
+        "details": "Çok istasyonlu soğuk dövme presleri, hassas diş haddeleme makineleri, kayar otomat CNC ve vakum fırını"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 155000,
+        "maxUsd": 365000,
+        "details": "12 köşeli havacılık başı soğuk dövme kalıpları, diş haddeleme tarakları ve emniyet deliği aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 110000,
+        "maxUsd": 260000,
+        "details": "Kalıp/takım odası, lot ayırma/izlenebilirlik alanı, kompresör ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 285000,
+        "details": "Optik profil projektörü, çekme/çift kesme (double shear) test cihazı, sertlik ve MPI/FPI muayene"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 55000,
+        "maxUsd": 130000,
+        "details": "AS9100, EN 9120, NADCAP özel proses hazırlığı ve eriyik/lot izlenebilirlik yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 55000,
+        "maxUsd": 130000,
+        "details": "Ti-6Al-4V / Inconel 718 haddeleme denemeleri, akredite yorulma/çekme testleri ve FAI"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 18000,
+        "maxUsd": 32000,
+        "details": "8–14 kişilik ekip (metalurji, kalıp/imalat mühendisleri ve soğuk dövme/haddeleme operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 10500,
+        "details": "600–1.200 m² üretim + kalıp odası kirası, OSB giderleri ve güvenlik"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 6500,
+        "maxUsd": 12500,
+        "details": "Vakumlu ısıl işlem fırını, soğuk dövme presleri ve kayar otomat CNC enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 7500,
+        "maxUsd": 15000,
+        "details": "Sert alaşımlarda (Inconel/Titanyum) hızla aşınan haddeleme tarakları ve dövme kalıp yenileme"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 12500,
+        "details": "Kadmiyum/çinko-nikel/pasivasyon fason kaplama, dış laboratuvar testleri ve lot paketleme"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 298000,
+        "maxUsd": 680000,
+        "details": "Yüksek MOQ gerektiren sertifikalı Ti-6Al-4V, Inconel 718 ve A286 tel/çubuk ithalat stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 52000,
+        "maxUsd": 120000,
+        "details": "Sert alaşımlarda kalıp/takım kırılma firesi ve nadir metal fiyat dalgalanması tamponu"
+      }
+    ]
+  },
+  "EK-03": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "Ağır CNC torna, derin delik delme ve honlama parkuru hem zırhlı araç silindir/valf bloklarını hem de madencilik/iş makinesi OEM yedek parçalarını paralel üretebilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 950000,
+        "max": 2200000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 55000,
+        "max": 101000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 300000,
+        "max": 700000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 153,
+        "max": 388,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 42000,
+        "max": 143000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 529000,
+        "maxUsd": 1235000,
+        "details": "Derin delik delme, silindir honlama tezgâhları, uzun yataklı CNC torna, 4/5 eksen CNC ve taşlama"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 105000,
+        "maxUsd": 240000,
+        "details": "Hidrolik manifold bağlama fikstürleri, kartuş valf raybaları, honlama kafaları ve kaynak aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 125000,
+        "maxUsd": 285000,
+        "details": "Tavan vinçli (5–10 ton) ağır mekanik hol, 350–500 bar test kabini ve yıkama/çapak alma hattı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 95000,
+        "maxUsd": 220000,
+        "details": "500 bar hidrostatik/çevrim basınç test tezgâhı, kaynak NDT (UT/MPI) ve yüzey pürüzlülük ölçer"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 48000,
+        "maxUsd": 110000,
+        "details": "ISO 9001, AQAP 2110, ISO 4413 hidrolik tasarım/güvenlik uyumu ve CAD/CAM yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 48000,
+        "maxUsd": 110000,
+        "details": "Basınç/yorulma çevrim prototipleri, keçe ömür doğrulaması ve araç üstü saha deneme setleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 22000,
+        "maxUsd": 38000,
+        "details": "11–18 kişilik ekip (2 makine/hidrolik, 1 kalite mühendisi ve CNC/honlama/kaynak ustaları)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 9000,
+        "maxUsd": 16500,
+        "details": "1.000–2.000 m² ağır vinçli mekanik hol kirası, OSB giderleri ve sigorta"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 8000,
+        "maxUsd": 15000,
+        "details": "Ağır CNC tezgâhları, honlama, kaynak ve yüksek basınç test ünitesi enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 13500,
+        "details": "Honlama taşları, derin delik matkapları, karbür uçlar ve basınç sensörü kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 9000,
+        "maxUsd": 18000,
+        "details": "Sert krom piston mili kaplama fasonu, yüksek basınçlı keçe kitleri, boya ve ağır nakliye"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 255000,
+        "maxUsd": 595000,
+        "details": "ST52/4140 honluk boru, indüksiyonlu mil, dövme çelik blok ve yüksek basınç keçe stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 45000,
+        "maxUsd": 105000,
+        "details": "Manifold çapraz kanal çapak/sızıntı revizyon firesi ve krom kaplama hata tamponu"
+      }
+    ]
+  },
+  "EK-04": {
+    "currency": "USD",
+    "clusterName": "Elektromekanik, Hidrolik & Hassas Taşlama Tesisi",
+    "sharedParkSynergyNote": "İndüksiyon sertleştirme, profil/vida taşlama ve CNC torna hattı, 14 numaralı çapraz makaralı rulman tesisinin doğal başlangıç basamağı olarak da konumlanabilir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 700000,
+        "max": 1650000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 38500,
+        "max": 72500
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 220000,
+        "max": 500000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 367,
+        "max": 906,
+        "unitLabel": "set"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 71500,
+        "max": 150500
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 406000,
+        "maxUsd": 962000,
+        "details": "Hassas vida taşlama, yüzey/profil kızak taşlama, indüksiyon sertleştirme ve 4 eksen CNC torna-freze"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 77000,
+        "maxUsd": 180000,
+        "details": "Uzun mil yataklama lunetleri, profil taşlama aparatları ve ön yükleme (preload) bilya dizme aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 77000,
+        "maxUsd": 180000,
+        "details": "Sıcaklık dengeli taşlama holü, soğutma sıvısı merkezi filtrasyonu ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 77000,
+        "maxUsd": 180000,
+        "details": "Lazer adım hatası (lead accuracy) ölçüm sistemi, boşluk/tork test standı ve sertlik ölçer"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 28000,
+        "maxUsd": 66000,
+        "details": "ISO 9001, ISO 3408 bilyalı vida doğrulama standartları ve CAD/CAM yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 35000,
+        "maxUsd": 82000,
+        "details": "C5/C3 hassasiyet doğrulama numuneleri ve yerli CNC/otomasyon üreticilerinde ömür denemeleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 16000,
+        "maxUsd": 28000,
+        "details": "8–14 kişilik ekip (mekatronik/kalite mühendisi ve hassas taşlama-CNC operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 10500,
+        "details": "600–1.200 m² sıcaklık kontrollü taşlama ve montaj alanı kirası"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 6500,
+        "maxUsd": 12500,
+        "details": "İndüksiyon sertleştirme, taşlama tezgâhları ve iklimlendirme elektrik tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 12000,
+        "details": "Profil taşlama taşları, elmas bileyiciler, CNC takımları ve lazer ölçüm kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 4500,
+        "maxUsd": 9500,
+        "details": "Hassas çelik bilya, kaplin elastomeri, korozyon önleyici yağlama ve uzun boy sandıklama"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 187000,
+        "maxUsd": 425000,
+        "details": "Sertifikalı indüksiyonluk mil/kızak çeliği (Cf53/100Cr6) ve kaplin/flanş alüminyum-çelik stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 33000,
+        "maxUsd": 75000,
+        "details": "Uzun millerde ısıl çarpılma doğrultma/taşlama firesi tamponu"
+      }
+    ]
+  },
+  "EK-05": {
+    "currency": "USD",
+    "clusterName": "Hassas CNC & Kayar Otomat Tesisi",
+    "sharedParkSynergyNote": "Swiss-type kayar otomat ve 5 eksen torna-freze hattı, 19 numaralı MIL-STD konnektör ve EK-01 aviyonik muhafaza ile ortak çalışarak tezgâh doluluk oranını %90+ seviyesinde tutar.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 1200000,
+        "max": 2800000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 47000,
+        "max": 86500
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 400000,
+        "max": 900000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 2238,
+        "max": 5767,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 93500,
+        "max": 205000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 695000,
+        "maxUsd": 1625000,
+        "details": "Çok eksenli Swiss-type kayar otomat CNC'ler, 5 eksen torna-freze merkezleri ve çubuk sürücüler"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 145000,
+        "maxUsd": 335000,
+        "details": "İnce cidarlı burun konisi özel mandrelleri, hassas diş çekme takımları ve tırtıl aparatları"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 280000,
+        "details": "TGB uyumlu güvenlikli CNC üretim holü, yüksek basınçlı kesme yağı filtrasyonu ve enerji altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 120000,
+        "maxUsd": 280000,
+        "details": "CMM 3D ölçüm, otomatik geçer/geçmez diş mastarları, optik profil ölçer ve kalınlık ölçüm cihazı"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 60000,
+        "maxUsd": 140000,
+        "details": "MSB üretim izni, TGB fiziki güvenlik yatırımı, AQAP 2110 ve lot izlenebilirlik yazılımı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 60000,
+        "maxUsd": 140000,
+        "details": "Yüksek hız aerodinamik profil ve diş mastarı doğrulama lotları (MKE/ROKETSAN/ARCA FAI)"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 20000,
+        "maxUsd": 34000,
+        "details": "11–17 kişilik ekip (2 imalat/CAM, 1 kalite mühendisi ve çift vardiya CNC operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 11500,
+        "details": "600–1.200 m² güvenlikli CNC üretim holü kirası, OSB ve 7/24 güvenlik giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 7000,
+        "maxUsd": 13000,
+        "details": "Çoklu kayar otomat ve 5 eksen CNC'lerin sürekli çalışma elektrik tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 7500,
+        "maxUsd": 14500,
+        "details": "Hassas diş katarları, karbür kesici uçlar, kesme yağı ve CMM/mastar kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 6500,
+        "maxUsd": 13500,
+        "details": "Sert eloksal/pasivasyon kaplama fasonu, mühürlü askeri seperatörlü paketleme ve sevkiyat"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 340000,
+        "maxUsd": 765000,
+        "details": "Sertifikalı 7075 alüminyum, otomat pirinç ve paslanmaz çelik çubuk/kütük stoğu + vade finansmanı"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 60000,
+        "maxUsd": 135000,
+        "details": "İnce cidarlı burun konisinde titreşim/ölçü kaçıklığı firesi tamponu"
+      }
+    ]
+  },
+  "EK-06": {
+    "currency": "USD",
+    "clusterName": "Hassas CNC & Kayar Otomat Tesisi",
+    "sharedParkSynergyNote": "5 eksen CNC el kundağı/ray hattı EK-01 aviyonik muhafaza ile aynı tezgâhları paylaşır; ayrıca ABD/Avrupa sivil atıcılık pazarına fason üretim yaparak savunma ihalesi beklerken nakit akışı üretir.",
+    "summary": {
+      "totalSetupCapexUsd": {
+        "min": 650000,
+        "max": 1600000
+      },
+      "monthlyFixedOpexUsd": {
+        "min": 42000,
+        "max": 78000
+      },
+      "workingCapitalAndBufferUsd": {
+        "min": 220000,
+        "max": 500000
+      },
+      "estimatedBreakEvenMonthlyUnits": {
+        "min": 1500,
+        "max": 4333,
+        "unitLabel": "adet"
+      },
+      "estimatedMonthlyEbitdaAtMidScaleUsd": {
+        "min": 66000,
+        "max": 182000
+      }
+    },
+    "setupCapexItems": [
+      {
+        "item": "Ana Makine ve Tezgâh Parkuru",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 340000,
+        "maxUsd": 828000,
+        "details": "5 eksen CNC işleme merkezleri (el kundağı/ray), yüksek tonajlı polimer enjeksiyon ve derin delik hattı"
+      },
+      {
+        "item": "Seri Üretim Kalıp, Fikstür ve Takım",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 115000,
+        "maxUsd": 290000,
+        "details": "Çok gözlü cam elyaf takviyeli polimer şarjör kalıpları, M-LOK/Picatinny çoklu bağlama fikstürleri"
+      },
+      {
+        "item": "Tesis Altyapısı, Enerji ve Devreye Alma",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 65000,
+        "maxUsd": 160000,
+        "details": "Lisanslı/güvenlikli CNC ve enjeksiyon tesisi, kasa/depo güvenliği ve elektrik altyapısı"
+      },
+      {
+        "item": "Ölçüm, Metroloji ve NDT / Test Laboratuvarı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 52000,
+        "maxUsd": 130000,
+        "details": "MIL-STD-1913 ray mastarları, CMM, düşme/darbe testi ve şarjör besleme çevrim test düzeneği"
+      },
+      {
+        "item": "İzin, Sertifikasyon ve CAD/CAM-ERP Yazılımı",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 39000,
+        "maxUsd": 96000,
+        "details": "MSB üretim izni, TGB/güvenlik altyapısı, ISO 9001 ve ihracat/OEM lisans danışmanlığı"
+      },
+      {
+        "item": "İlk Numune (FAI) ve Kalifikasyon Bütçesi",
+        "paymentType": "Tek Seferlik",
+        "minUsd": 39000,
+        "maxUsd": 96000,
+        "details": "Polimer şarjör düşme-besleme denemeleri, sert eloksal renk/aşınma testleri ve OEM numune setleri"
+      }
+    ],
+    "monthlyOpexItems": [
+      {
+        "item": "Mühendislik ve Üretim Ekibi (Brüt Maliyet)",
+        "paymentType": "Aylık",
+        "minUsd": 18000,
+        "maxUsd": 31000,
+        "details": "10–16 kişilik ekip (imalat/kalıp mühendisi, kalite uzmanı ve CNC/enjeksiyon operatörleri)"
+      },
+      {
+        "item": "Tesis Kirası, OSB Aidatı ve Güvenlik",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 11000,
+        "details": "600–1.300 m² güvenlikli üretim ve lisanslı depo alanı kirası + OSB giderleri"
+      },
+      {
+        "item": "Enerji, Basınçlı Hava ve Isıl İşlem Tüketimi",
+        "paymentType": "Aylık",
+        "minUsd": 6000,
+        "maxUsd": 11500,
+        "details": "5 eksen CNC tezgâhları, polimer enjeksiyon presleri ve kurutucuların enerji tüketimi"
+      },
+      {
+        "item": "Bakım, Kalibrasyon ve Aşınan Takım/Kalıp",
+        "paymentType": "Aylık",
+        "minUsd": 5500,
+        "maxUsd": 11000,
+        "details": "Picatinny özel form frezeleri, enjeksiyon kalıp bakımı ve mastar kalibrasyonu"
+      },
+      {
+        "item": "Fason Özel Proses, Ambalaj ve Lojistik",
+        "paymentType": "Aylık",
+        "minUsd": 6500,
+        "maxUsd": 13500,
+        "details": "Tip III sert eloksal ve fosfat kaplama fasonu, şarjör yayı/tabanı tedariki ve ihracat lojistiği"
+      }
+    ],
+    "workingCapitalItems": [
+      {
+        "item": "Hammadde Stok ve Tahsilat Vade Finansmanı (6 Ay)",
+        "paymentType": "Dönen Sermaye",
+        "minUsd": 187000,
+        "maxUsd": 425000,
+        "details": "6061/7075 alüminyum ekstrüzyon/kütük, 4140 çelik çubuk ve takviyeli PA66 polimer granül stoğu"
+      },
+      {
+        "item": "Üretim Firesi ve Beklenmeyen Gider Tamponu",
+        "paymentType": "Tampon",
+        "minUsd": 33000,
+        "maxUsd": 75000,
+        "details": "Enjeksiyon kalıp ayar firesi ve ihracat lisans/gümrük bekleme süresi nakit tamponu"
+      }
+    ]
+  }
+}

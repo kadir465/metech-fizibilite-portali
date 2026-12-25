@@ -1,0 +1,833 @@
+{
+  "meta": {
+    "title": "Türkiye Savunma Sanayii Hedef Şirketler Fizibilite Veri Seti (Paket 1/2)",
+    "dataDate": "Aralık 2026",
+    "currency": "USD",
+    "totalCompanies": 8,
+    "disclaimer": "Toplam ciro ve bakiye sipariş verileri 2025/2026 kamuya açık kaynaklara (Defense News Top 100 2026, şirket açıklamaları, SSI/SIPRI) dayanır; ürün satış ve dış alım fiyat bantları sektör ön fizibilite tahminidir."
+  },
+  "companies": [
+    {
+      "id": "tr-01",
+      "slug": "aselsan",
+      "name": "ASELSAN Elektronik Sanayi ve Ticaret A.Ş.",
+      "shortName": "ASELSAN",
+      "country": "Türkiye",
+      "city": "Ankara",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Savunma Elektroniği, Radar, Hava Savunma, Elektro-Optik ve UKSS",
+      "summary": "Türkiye'nin en büyük savunma elektroniği ve sistem entegratörüdür. Defense News Top 100 (2026) listesinde 40. sıraya yükselmiştir. Radar, elektronik harp, haberleşme, Çelik Kubbe hava savunma bileşenleri ve uzaktan komutalı silah sistemlerinde ana yüklenicidir.",
+      "inHouseProducts": [
+        {
+          "name": "ASELFLIR-500 / 600 Elektro-Optik Keşif ve Hedefleme Sistemleri",
+          "priceBand": "$750K – $1,8M / sistem"
+        },
+        {
+          "name": "AESA Burun ve Hava Savunma Radarları (MURAD / ALP / ÇAFRAD)",
+          "priceBand": "$3M – $25M+ / sistem"
+        },
+        {
+          "name": "SARP / STAMP / STOP Uzaktan Komutalı Silah Sistemleri (UKSS)",
+          "priceBand": "$150K – $650K / kule"
+        },
+        {
+          "name": "KORKUT / HİSAR / SİPER Hava Savunma ve Komuta Kontrol Sistemleri",
+          "priceBand": "$15M – $100M+ / batarya"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "5 Eksen CNC Aviyonik & Radar RF Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$185 – $300 / set"
+        },
+        {
+          "name": "MIL-STD-38999 Dairesel Askeri Konnektörler",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "Savunma ve Radar Kablo Demetleri (Harness)",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "EMI/EMC İletken Contalar ve Tel Halat Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,50 – $9,50 / adet"
+        },
+        {
+          "name": "UKSS ve Gimbal Çapraz Makaralı Hassas Rulmanlar",
+          "matchedProductId": "14",
+          "buyPriceBand": "$110 – $190 / adet"
+        },
+        {
+          "name": "Elektromanyetik Güvenlik Frenleri (Kule/Radar Eksenleri)",
+          "matchedProductId": "17",
+          "buyPriceBand": "$80 – $125 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$4,46 Milyar (2025 Savunma Geliri · +%26 büyüme)",
+        "orderBacklog": "$30,7 Milyar bakiye sipariş (2026 3. Çeyrek itibarıyla rekor)",
+        "exportShare": "2026 ilk 9 ayda $14 Milyar yeni sözleşme; FAVÖK marjı %26,8; ihracat payı ~%15–20 ve hızla artıyor.",
+        "productSalesNotes": "Çelik Kubbe hava savunma mimarisi, AESA radarlar, elektro-optik ASELFLIR ailesi ve 4.000+ adetlik UKSS teslimatlarıyla çok yıllı kesintisiz alt bileşen talebi yaratmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "20",
+        "EK-01",
+        "15"
+      ],
+      "entryDifficulty": "Orta-Yüksek Bariyer (6–12 Ay)",
+      "entryDifficultyLevel": "orta-yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AS9100",
+        "AQAP 2110",
+        "IPC/WHMA-A-620 Class 3",
+        "EYDEP"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "ASELSAN Tedarikçi Portalı (Gücümüz Bir)",
+          "details": "Kurumsal başvuru, kapasite dosyası ve kalite belgelerinin sisteme yüklenmesi."
+        },
+        {
+          "phase": "Ay 3–5",
+          "title": "EYDEP & Tesis Denetimi",
+          "details": "Saha yetkinlik değerlendirmesi ve kapı açıcı ürünlerde (kablo demeti / 5 eksen CNC kasa) deneme siparişi."
+        },
+        {
+          "phase": "Ay 6–9",
+          "title": "İlk Ürün Onayı (FAI)",
+          "details": "CMM/Hi-Pot doğrulamalı numune teslimi ve onaylı tedarikçi listesine (AVL) giriş."
+        },
+        {
+          "phase": "Ay 10–14",
+          "title": "Çerçeve Sözleşme & Yerlileştirme",
+          "details": "Yıllık seri bant siparişleri ve MIL-STD konnektör / EMI conta gibi millileştirme çağrılarına katılım."
+        }
+      ]
+    },
+    {
+      "id": "tr-02",
+      "slug": "arca-savunma",
+      "name": "ARCA Savunma Sanayi Ticaret A.Ş.",
+      "shortName": "ARCA Savunma",
+      "country": "Türkiye",
+      "city": "Çorum (Sungurlu)",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Yüksek Hacimli Topçu Mühimmatı, Havan ve Topçu Roketleri",
+      "summary": "Çorum Sungurlu merkezli, tamamen özel sermaye ile kurulmuş yüksek hacimli mühimmat üreticisidir. 2025'te $3 milyar barajını aşan savunma geliriyle Türkiye'nin savunma ihracat şampiyonu olmuş ve Defense News Top 100 (2026) listesine 53. sıradan rekor giriş yapmıştır.",
+      "inHouseProducts": [
+        {
+          "name": "155mm NATO Standart Topçu Obüs Mühimmatı (M107 / HE)",
+          "priceBand": "$2.500 – $4.200 / adet"
+        },
+        {
+          "name": "120mm / 81mm Havan Mühimmatları",
+          "priceBand": "$550 – $1.100 / adet"
+        },
+        {
+          "name": "122mm Topçu Roketleri ve Mühimmat Dolum Hatları",
+          "priceBand": "$3.000 – $6.000 / adet"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm & 120mm Sıcak Dövme Boş Metal Gövde (Ek Kapasite)",
+          "matchedProductId": "01",
+          "buyPriceBand": "$230 – $310 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Burun Konisi (CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$34 – $60 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Konteyneri & Polimer Tüp",
+          "matchedProductId": "10",
+          "buyPriceBand": "$19 – $33 / adet"
+        },
+        {
+          "name": "Küçük/Orta Kalibre Kovan ve Çekirdek",
+          "matchedProductId": "02",
+          "buyPriceBand": "$0,14 – $0,20 / adet"
+        },
+        {
+          "name": "Mühimmat Şerit Bağlantı Elemanları (Link)",
+          "matchedProductId": "04",
+          "buyPriceBand": "$0,045 – $0,075 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$3,0 Milyar+ (2025 Savunma Geliri · 2024'te $653M idi)",
+        "orderBacklog": "$2 Milyar+ açıklanan çok yıllı ABD ve Avrupa ihracat kontratları",
+        "exportShare": "Gelirinin %97'si ihracat; ABD, İngiltere, Hollanda, Çekya, Slovakya ve NATO depolarına sevkiyat.",
+        "productSalesNotes": "Yıllık yüz binlerce adet 155mm/120mm topçu ve havan mühimmatı ile on binlerce topçu roketi üretim ve sevkiyat hacmiyle küresel sarf açığının en hızlı özel tedarikçisidir."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "EK-05",
+        "04"
+      ],
+      "entryDifficulty": "Orta Bariyer (4–9 Ay · Hız ve Kapasite Odaklı)",
+      "entryDifficultyLevel": "orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "MSB Üretim İzni (gövde/tapa için)",
+        "UN/ADR (konteyner için)",
+        "NATO STANAG uyumu"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "Doğrudan Satınalma ve Kapasite Sunumu",
+          "details": "Özel sektör çevikliği nedeniyle aylık net teslimat kapasitesi ve birim fiyat teklifiyle doğrudan temas."
+        },
+        {
+          "phase": "Ay 3–4",
+          "title": "Hızlı Numune & Ölçü Doğrulama",
+          "details": "Konteyner, şerit link veya CNC tapa gövdesinde hızlı FAI numune teslimi."
+        },
+        {
+          "phase": "Ay 5–7",
+          "title": "Pilot Lot Teslimatı",
+          "details": "Zamanında teslimat (JIT) ve sıfır fire performansının kanıtlanması."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Yüksek Hacimli Çerçeve Anlaşma",
+          "details": "Aylık düzenli sevkiyat ve 155mm boş gövde ek kapasite ortaklığı."
+        }
+      ]
+    },
+    {
+      "id": "tr-03",
+      "slug": "baykar",
+      "name": "BAYKAR Makina Sanayi ve Ticaret A.Ş.",
+      "shortName": "BAYKAR",
+      "country": "Türkiye",
+      "city": "İstanbul",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "SİHA / TİHA, İnsansız Savaş Uçağı ve Akıllı Mini Mühimmat",
+      "summary": "Dünyanın en büyük SİHA ihracatçısıdır. 2025'te $2,5 milyar toplam gelir ve $2,2 milyar ihracat gerçekleştirmiştir (gelirinin %88'i ihracat). Bayraktar TB2, TB3, AKINCI, KIZILELMA ve Kemankeş akıllı seyir füzesiyle 37 ülkeye ihracat yapmaktadır.",
+      "inHouseProducts": [
+        {
+          "name": "Bayraktar TB2 / TB3 SİHA Sistemi (Uçak + Yer Kontrol)",
+          "priceBand": "$5M – $8M / uçak (sistem paketi $30M–$70M)"
+        },
+        {
+          "name": "Bayraktar AKINCI TİHA",
+          "priceBand": "$15M – $25M / uçak"
+        },
+        {
+          "name": "Bayraktar KIZILELMA İnsansız Savaş Uçağı",
+          "priceBand": "$20M – $35M+ (tahmini birim)"
+        },
+        {
+          "name": "KEMANKEŞ Mini Akıllı Seyir Füzesi",
+          "priceBand": "$40K – $90K / adet"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "5 Eksen CNC Aviyonik ve Gövde Yapısal Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$185 – $300 / set"
+        },
+        {
+          "name": "Havacılık Özel Bağlantı Elemanları (NAS/MS Titanyum Cıvata-Burç)",
+          "matchedProductId": "EK-02",
+          "buyPriceBand": "$2,60 – $4,60 / adet"
+        },
+        {
+          "name": "Karbon Fiber İHA Pervaneleri ve Yapısal Kollar (Mini/VTOL)",
+          "matchedProductId": "12",
+          "buyPriceBand": "$38 – $70 / adet"
+        },
+        {
+          "name": "MIL-STD-38999 Havacılık Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "Havacılık ve İHA Kablo Demetleri",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,50 – $9,50 / adet"
+        },
+        {
+          "name": "Taktik İHA / VTOL BLDC Motorları",
+          "matchedProductId": "06",
+          "buyPriceBand": "$20 – $34 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$2,5 Milyar (2025 Toplam Gelir)",
+        "orderBacklog": "37 ülke ile aktif ihracat ve bakım-idame sözleşmeleri (TB2: 36 ülke, AKINCI: 16 ülke)",
+        "exportShare": "2025 ihracatı $2,2 Milyar (gelirin %88'i); 2003'ten bu yana toplam gelirlerin %83'ü ihracat.",
+        "productSalesNotes": "Yüzlerce aktif TB2/AKINCI platformunun seri üretimi ve küresel filo bakım-yedek parça döngüsü, hızlı terminli yerli CNC, bağlantı elemanı ve kompozit tedarikçilerine sürekli iş üretmektedir."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "20",
+        "12"
+      ],
+      "entryDifficulty": "Orta Bariyer (4–8 Ay · Hız ve Kalite Odaklı)",
+      "entryDifficultyLevel": "orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "AS9100 (büyük avantaj)",
+        "IPC/WHMA-A-620 Class 3",
+        "Malzeme lot izlenebilirliği"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "BAYKAR Tedarikçi Kaydı & Yetkinlik Dosyası",
+          "details": "5 eksen CNC / kompozit / kablaj makine parkuru ve hızlı termin garantisinin sunulması."
+        },
+        {
+          "phase": "Ay 3–4",
+          "title": "Hızlı Prototip & Revizyon Testi",
+          "details": "Acil revizyonlu mekanik parçalarda kısa sürede sıfır hatalı teslimat."
+        },
+        {
+          "phase": "Ay 5–7",
+          "title": "Seri Alt Montaj Onayı",
+          "details": "Onaylı alt yüklenici statüsü ve düzenli aylık lot siparişleri."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Çoklu Platform Yayılımı",
+          "details": "TB3, AKINCI, KIZILELMA ve mini İHA programlarına parça çeşitlendirme."
+        }
+      ]
+    },
+    {
+      "id": "tr-04",
+      "slug": "tusas-tai",
+      "name": "Türk Havacılık ve Uzay Sanayii A.Ş. (TUSAŞ / TAI)",
+      "shortName": "TUSAŞ",
+      "country": "Türkiye",
+      "city": "Ankara (Kahramankazan)",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Milli Muharip Uçak (KAAN), HÜRJET, Helikopter, ANKA/AKSUNGUR ve Uzay",
+      "summary": "Türkiye'nin hava platformları ve aerostructures (uçak yapısalı) lideridir. Defense News Top 100 (2026) listesinde 48. sırada yer alır. 2025'te $3,65 milyar savunma geliri elde etmiş, 1 milyar doların üzerinde ihracat yapmıştır (bağlı ortaklığı TEI ise 2026 başında $2,95 milyarlık motor ihracat siparişi almıştır).",
+      "inHouseProducts": [
+        {
+          "name": "KAAN Milli Muharip Uçak (Geliştirme/Seri Hazırlık)",
+          "priceBand": "$85M – $110M+ / uçak (tahmini)"
+        },
+        {
+          "name": "HÜRJET Jet Eğitim ve Hafif Taarruz Uçağı",
+          "priceBand": "$22M – $35M / uçak"
+        },
+        {
+          "name": "T129 ATAK / T625 GÖKBEY Helikopterleri",
+          "priceBand": "$15M – $35M / helikopter"
+        },
+        {
+          "name": "ANKA / AKSUNGUR / ANKA-3 İHA Sistemleri",
+          "priceBand": "$12M – $25M / uçak"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Havacılık Özel Bağlantı Elemanları (NAS/MS Titanyum-Inconel)",
+          "matchedProductId": "EK-02",
+          "buyPriceBand": "$2,60 – $4,60 / adet"
+        },
+        {
+          "name": "5 Eksen CNC Aviyonik ve Yapısal Alüminyum Muhafazalar",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$185 – $300 / set"
+        },
+        {
+          "name": "MIL-STD-38999 Havacılık Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "Havacılık Kablo Demetleri (AS9100 / IPC-620)",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "Helikopter Kabin & Taban Balistik Koruma Panelleri",
+          "matchedProductId": "18",
+          "buyPriceBand": "$160 – $250 / plaka"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,50 – $9,50 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$3,65 Milyar (2025 Savunma Geliri · +%16 büyüme)",
+        "orderBacklog": "KAAN, HÜRJET, GÖKBEY, ATAK ve Airbus/Boeing yapısal kontratlarıyla çok milyar dolarlık iş yükü",
+        "exportShare": "2025'te $1 Milyar+ doğrudan ihracat; 2026'da HÜRJET ve helikopter seri üretimiyle hızlanan büyüme.",
+        "productSalesNotes": "HÜRJET ve GÖKBEY'in seri üretim hatlarına geçişiyle birlikte AS9100 sertifikalı yerli CNC, bağlantı elemanı ve kablaj yan sanayi kapasitesine yoğun ihtiyaç oluşmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "20",
+        "15"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (9–18 Ay · AS9100 & NADCAP Odaklı)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "AS9100 Rev D (Zorunlu)",
+        "NADCAP (özel prosesler için)",
+        "AQAP 2110",
+        "EYDEP"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "AS9100 Kalite Sistemi & Portal Kaydı",
+          "details": "TUSAŞ Tedarikçi Portalı başvurusu ve AS9100 belge sürecinin tamamlanması."
+        },
+        {
+          "phase": "Ay 4–7",
+          "title": "Tesis Denetimi & Özel Proses Onayı",
+          "details": "TUSAŞ kalite denetimi ve CMM/malzeme izlenebilirlik doğrulaması."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "İlk Ürün Muayenesi (AS9102 FAI)",
+          "details": "Örnek CNC gövde veya bağlantı elemanında tam FAI dosya onayı."
+        },
+        {
+          "phase": "Ay 13–18",
+          "title": "Uzun Vadeli Havacılık Sözleşmeleri",
+          "details": "GÖKBEY, HÜRJET ve aerostructures hatlarına yıllık seri sevkiyat."
+        }
+      ]
+    },
+    {
+      "id": "tr-05",
+      "slug": "roketsan",
+      "name": "ROKETSAN Roket Sanayii ve Ticaret A.Ş.",
+      "shortName": "ROKETSAN",
+      "country": "Türkiye",
+      "city": "Ankara (Elmadağ / Lalahan)",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Füzeler, Topçu Roketleri, Akıllı İHA Mühimmatları ve Balistik Sistemler",
+      "summary": "Türkiye'nin roket, füze ve akıllı mühimmat lideridir. Defense News Top 100 (2026) listesinde 7 basamak yükselerek 64. sıraya çıkmıştır. 2025'te $2,37 milyar savunma geliri ve %55 artışla $750 milyon ihracat gerçekleştirmiştir.",
+      "inHouseProducts": [
+        {
+          "name": "MAM-L / MAM-C / MAM-T İHA Akıllı Mühimmat Ailesi",
+          "priceBand": "$35K – $140K / adet"
+        },
+        {
+          "name": "TRG-122 / TRG-230 / TRG-300 Güdümlü Topçu Roketleri",
+          "priceBand": "$15K – $180K / adet"
+        },
+        {
+          "name": "SOM / ÇAKIR / ATMACA Seyir ve Gemisavar Füzeleri",
+          "priceBand": "$750K – $2,2M / füze"
+        },
+        {
+          "name": "HİSAR / SİPER Hava Savunma Füzeleri ve TAYFUN",
+          "priceBand": "$400K – $2M+ / füze"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Roket Gövde Boruları ve İzostatik Grafit/Kompozit Nozullar",
+          "matchedProductId": "08",
+          "buyPriceBand": "$550 – $900 / set"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Füze Burun Konileri (CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$34 – $60 / adet"
+        },
+        {
+          "name": "Askeri Füze & Mühimmat Taşıma Konteynerleri / Tüpleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$20 – $35 / adet"
+        },
+        {
+          "name": "MIL-STD-38999 Füze/Lançer Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "Füze/Lançer Kablo Demetleri (Harness)",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "5 Eksen CNC Güdüm/Elektronik Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$185 – $300 / set"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$2,37 Milyar (2025 Savunma Geliri · +%18 büyüme)",
+        "orderBacklog": "40+ ülkeye ihracat ve Çelik Kubbe füze stok yenileme kontratları",
+        "exportShare": "2025 ihracatı $750 Milyon (+%55 artış); toplam gelirin ~%32'si ihracat.",
+        "productSalesNotes": "Baykar ve TUSAŞ İHA ihracatlarıyla eş zamanlı büyüyen MAM ailesi ve topçu roketi teslimatları, mekanik gövde, nozul ve konteyner tarafında yüksek adetli tekrarlı tedarik doğurmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "EK-01",
+        "EK-05"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (8–14 Ay · TGB ve AQAP Şartı)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AS9100",
+        "AQAP 2110",
+        "TGB (kritik gövde/nozul için)",
+        "EYDEP"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "ROKETSAN İş Ortakları Portalı & EYDEP",
+          "details": "Tedarikçi kaydı, hassas CNC/kompozit kapasite beyanı."
+        },
+        {
+          "phase": "Ay 4–6",
+          "title": "Güvenlik & Kalite Denetimi",
+          "details": "TGB/gizlilik süreçleri ve kapı açıcı (konteyner / CNC kasa) teklifleri."
+        },
+        {
+          "phase": "Ay 7–10",
+          "title": "FAI & Hidrostatik/NDT Doğrulama",
+          "details": "İlk numune testleri ve seri üretim onayı."
+        },
+        {
+          "phase": "Ay 11–15",
+          "title": "Çerçeve Sarf Tedariki",
+          "details": "Roket gövde borusu, nozul ve burun konisinde yıllık lot anlaşmaları."
+        }
+      ]
+    },
+    {
+      "id": "tr-06",
+      "slug": "mke",
+      "name": "Makine ve Kimya Endüstrisi A.Ş. (MKE)",
+      "shortName": "MKE",
+      "country": "Türkiye",
+      "city": "Ankara / Kırıkkale",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Ağır/Hafif Mühimmat, Barut, Piyade Silahları ve Top Sistemleri",
+      "summary": "Türkiye'nin köklü mühimmat, patlayıcı ve silah ana üreticisidir. Defense News Top 100 (2026) listesinde 81. sırada ($1,42 milyar gelir) yer alır. 2026'da $1,5 milyarı aşan dev yatırımla 155mm obüs mühimmatı kapasitesini 54 kat artırma programını yürütmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "155mm Obüs ve 120mm Havan Mühimmatları",
+          "priceBand": "$2.200 – $3.800 / adet"
+        },
+        {
+          "name": "5.56mm / 7.62mm / 12.7mm Fişek Ailesi",
+          "priceBand": "$0,45 – $4,50 / adet"
+        },
+        {
+          "name": "MPT-76 / MPT-55 Piyade Tüfekleri ve PMT Makineli Tüfekler",
+          "priceBand": "$1.200 – $6.500 / silah"
+        },
+        {
+          "name": "FIRTINA / YAVUZ 155mm Obüs Namluları ve Top Sistemleri",
+          "priceBand": "$250K – $4M+ / sistem"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm & 120mm Sıcak Dövme Boş Metal Gövde",
+          "matchedProductId": "01",
+          "buyPriceBand": "$230 – $300 / adet"
+        },
+        {
+          "name": "Küçük/Orta Kalibre Pirinç Kovan ve Çekirdek (Ek Kapasite)",
+          "matchedProductId": "02",
+          "buyPriceBand": "$0,14 – $0,19 / adet"
+        },
+        {
+          "name": "Mühimmat Şerit Bağlantı Elemanları (M13/M27/M9 Link)",
+          "matchedProductId": "04",
+          "buyPriceBand": "$0,045 – $0,070 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Sandıkları ve Tüpleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$19 – $32 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi (Kayar Otomat CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$34 – $56 / adet"
+        },
+        {
+          "name": "Taktik Silah Mekanik Aksesuarları (El Kundağı, Ray, Şarjör)",
+          "matchedProductId": "EK-06",
+          "buyPriceBand": "$40 – $68 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$1,42 Milyar (2025 Savunma Geliri · +%18 büyüme)",
+        "orderBacklog": "$1,5 Milyar+ yeni kapasite yatırım programı (2026) ve çok yıllı TSK + ihracat siparişleri",
+        "exportShare": "40'tan fazla ülkeye mühimmat ve silah ihracatı; Avrupa ve müttefik ordularla artan 155mm kontratları.",
+        "productSalesNotes": "2026'da açıklanan 54 katlık 155mm kapasite artışı, dolum hatlarını besleyecek yan sanayi boş gövde, şerit link, tapa gövdesi ve taşıma kutusu ihtiyacını katlamaktadır."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "04",
+        "EK-06"
+      ],
+      "entryDifficulty": "Orta Bariyer (6–10 Ay · İhale & Yeterlilik Odaklı)",
+      "entryDifficultyLevel": "orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "MSB Üretim İzni (silah/mühimmat gövdesi için)",
+        "AQAP 2110",
+        "NATO STANAG"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "MKE Tedarikçi Sistemi & İhale Takibi",
+          "details": "Satınalma portalı kaydı ve teknik şartname incelemesi."
+        },
+        {
+          "phase": "Ay 3–5",
+          "title": "Kapı Açıcı Kalemlerde Teklif",
+          "details": "Mühimmat kutusu, şerit link ve silah aksesuarlarında doğrudan ihale katılımı."
+        },
+        {
+          "phase": "Ay 6–8",
+          "title": "Numune Muayene & Poligon Kabulü",
+          "details": "MKE kalite kontrol ve atış/düşme testlerinden geçiş."
+        },
+        {
+          "phase": "Ay 9–12",
+          "title": "Stratejik Alt Yüklenicilik",
+          "details": "Boş gövde ve mekanik tapa gövdesinde çok yıllık fason tedarik."
+        }
+      ]
+    },
+    {
+      "id": "tr-07",
+      "slug": "bmc-savunma",
+      "name": "BMC Savunma Sanayi A.Ş.",
+      "shortName": "BMC Savunma",
+      "country": "Türkiye",
+      "city": "İzmir / Ankara",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Ana Muharebe Tankı (ALTAY) ve Taktik Tekerlekli Zırhlı Araçlar",
+      "summary": "Türkiye'nin kara araçları ve zırhlı platform liderlerinden biridir. SSI tarafından 2025 Kara Araçları İhracat Ödülü'ne layık görülmüştür. Ankara'daki yeni zırhlı araç fabrikasında ALTAY Ana Muharebe Tankı seri üretimi ile Kirpi II, Vuran ve Altuğ 8x8 üretimini yürütmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "ALTAY Yeni Nesil Ana Muharebe Tankı",
+          "priceBand": "$11M – $16M / tank (tahmini)"
+        },
+        {
+          "name": "KİRPİ II (4x4 MRAP) Mayına Karşı Korumalı Zırhlı Araç",
+          "priceBand": "$650K – $1,1M / araç"
+        },
+        {
+          "name": "VURAN (4x4) Çok Amaçlı Zırhlı Araç",
+          "priceBand": "$550K – $900K / araç"
+        },
+        {
+          "name": "ALTUĞ 8x8 Zırhlı Muharebe Aracı",
+          "priceBand": "$3M – $5,5M / araç"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Zırhlı Araç Hidrolik Silindirleri ve Valf Blokları",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$670 – $1.050 / set"
+        },
+        {
+          "name": "Askeri Hidrolik, Yakıt ve Hava Filtreleri",
+          "matchedProductId": "16",
+          "buyPriceBand": "$28 – $48 / adet"
+        },
+        {
+          "name": "Modüler Balistik Koruma Plakaları (STANAG 4569)",
+          "matchedProductId": "18",
+          "buyPriceBand": "$155 – $240 / plaka"
+        },
+        {
+          "name": "Zırhlı Araç Kablo Demetleri (Harness)",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "MIL-STD-38999 Araç İçi Konnektörler",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,50 – $9,50 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$700M – $1,2 Milyar (Tahmini toplam grup/savunma bandı)",
+        "orderBacklog": "250 adetlik ALTAY tankı programı + TSK ve müttefik ülkelere 2.000+ adetlik Kirpi/Vuran filo desteği",
+        "exportShare": "2025 Kara Araçları İhracat Şampiyonu; Orta Doğu, Afrika, Balkanlar ve Orta Asya'da aktif filolar.",
+        "productSalesNotes": "İzmir ve Ankara üretim hatlarındaki seri araç imalatı kadar, sahada aktif binlerce Kirpi/Vuran aracının periyodik filtre, hidrolik silindir ve balistik panel yenilemesi sürekli yedek parça pazarı oluşturur."
+      },
+      "doorOpenerProductIds": [
+        "16",
+        "20",
+        "EK-03"
+      ],
+      "entryDifficulty": "Orta Bariyer (5–10 Ay · İzmir/Ankara Lojistik Yakınlığı Avantajlı)",
+      "entryDifficultyLevel": "orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "AQAP 2110",
+        "STANAG 4569 (zırh için)",
+        "ISO 16889 (filtre için)"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "BMC Tedarikçi Kaydı",
+          "details": "İzmir Pınarbaşı ve Ankara fabrikaları satınalma birimleriyle ilk temas."
+        },
+        {
+          "phase": "Ay 3–5",
+          "title": "Yedek Parça & Yerlileştirme Teklifleri",
+          "details": "İthal hidrolik filtre, silindir ve kablaj kalemlerinde yerli muadil teklifi."
+        },
+        {
+          "phase": "Ay 6–8",
+          "title": "Basınç/Ömür & Araç Üstü Test",
+          "details": "Prototip parçaların zırhlı araç üzerinde saha doğrulaması."
+        },
+        {
+          "phase": "Ay 9–12",
+          "title": "OEM & Bakım-İdame Tedariki",
+          "details": "Seri üretim bandı ve filo bakım paketlerine dahil olma."
+        }
+      ]
+    },
+    {
+      "id": "tr-08",
+      "slug": "stm",
+      "name": "STM Savunma Teknolojileri Mühendislik ve Ticaret A.Ş.",
+      "shortName": "STM",
+      "country": "Türkiye",
+      "city": "Ankara",
+      "region": "turkiye",
+      "regionLabel": "Türkiye",
+      "sectorFocus": "Taktik Vurucu İHA (KARGU/ALPAGU/BOYGA) ve Askeri Deniz Platformları",
+      "summary": "Taktik mini/vurucu İHA sistemleri ve askeri gemi mühendisliğinde (MİLGEM, İSTİF sınıfı fırkateyn, denizaltı modernizasyonu) öncü savunma şirketidir. KARGU kamikaze İHA ailesi 10'dan fazla ülkeye ihraç edilmiş, portföyüne fiber optik ve sürü kabiliyetli taktik dronlar eklenmiştir.",
+      "inHouseProducts": [
+        {
+          "name": "KARGU / ALPAGU / BOYGA Taktik Vurucu İHA Sistemleri",
+          "priceBand": "$15K – $55K / dron"
+        },
+        {
+          "name": "TOGAN Keşif ve Gözetleme Mini İHA",
+          "priceBand": "$25K – $60K / sistem"
+        },
+        {
+          "name": "MİLGEM / İSTİF Sınıfı Fırkateyn & Korvet Projeleri",
+          "priceBand": "$250M – $500M+ / gemi"
+        },
+        {
+          "name": "Denizaltı Modernizasyonu ve STM500 Mini Denizaltı",
+          "priceBand": "$100M – $350M+ / proje"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Çin Dışı (NDAA Uyumlu) Taktik İHA BLDC Motorları",
+          "matchedProductId": "06",
+          "buyPriceBand": "$20 – $34 / adet"
+        },
+        {
+          "name": "Karbon Fiber İHA Pervaneleri ve Yedek Yapısal Kollar",
+          "matchedProductId": "12",
+          "buyPriceBand": "$38 – $70 / adet"
+        },
+        {
+          "name": "Taktik İHA & Deniz Platformu Kablo Demetleri",
+          "matchedProductId": "20",
+          "buyPriceBand": "$420 – $620 / set"
+        },
+        {
+          "name": "5 Eksen CNC Aviyonik & Görev Bilgisayarı Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$185 – $300 / set"
+        },
+        {
+          "name": "MIL-STD-38999 Konnektörler (Gemi ve İHA)",
+          "matchedProductId": "19",
+          "buyPriceBand": "$55 – $100 / adet"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,50 – $9,50 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "$500M – $850M (Tahmini yıllık proje ve ihracat bandı)",
+        "orderBacklog": "Portekiz, Malezya, Pakistan, Ukrayna deniz projeleri + 10+ ülke KARGU ihracat kontratları",
+        "exportShare": "Askeri denizcilikte Avrupa (Portekiz) ve Asya'ya ihracat; taktik İHA'da yüksek adetli sarf siparişleri.",
+        "productSalesNotes": "Taktik kamikaze dronların tek kullanımlık doğası gereği BLDC motor, karbon pervane ve kablo demetinde sürekli yenilenen seri lot siparişleri oluşturmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "06",
+        "12",
+        "20"
+      ],
+      "entryDifficulty": "Düşük-Orta Bariyer (3–7 Ay · Taktik İHA Ekosisteminde Hızlı Geçiş)",
+      "entryDifficultyLevel": "dusuk-orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "NDAA uyumluluk / menşe izlenebilirliği",
+        "IPC/WHMA-A-620",
+        "AQAP 2110"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "STM Tedarikçi Kaydı & Taktik İHA Ekibi Teması",
+          "details": "Yerli BLDC motor, karbon pervane ve kablaj numune dosyalarının sunulması."
+        },
+        {
+          "phase": "Ay 3–4",
+          "title": "Uçuş & İtki/Akustik Testi",
+          "details": "KARGU/TOGAN sınıfı platformlarda uçuş ve titreşim doğrulaması."
+        },
+        {
+          "phase": "Ay 5–7",
+          "title": "Pilot Seri Sipariş",
+          "details": "İlk birkaç yüz adetlik İHA alt bileşen teslimatı."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Çerçeve Sarf Tedariki",
+          "details": "İhracat paketleriyle paralel yıllık düzenli sevkiyat."
+        }
+      ]
+    }
+  ]
+}

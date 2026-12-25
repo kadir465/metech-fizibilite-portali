@@ -1,0 +1,857 @@
+{
+  "meta": {
+    "title": "Avrupa & NATO Savunma Sanayii Hedef Şirketler Fizibilite Veri Seti (Paket 2/2)",
+    "dataDate": "Aralık 2026",
+    "currency": "EUR / USD / GBP",
+    "totalCompanies": 8,
+    "disclaimer": "Toplam ciro ve bakiye sipariş verileri 2025 tam yıl ve 2026 ilk yarı/3. çeyrek resmi şirket finansal raporlarına dayanır; ürün satış ve dış alım fiyat bantları sektör ön fizibilite tahminidir."
+  },
+  "companies": [
+    {
+      "id": "eu-01",
+      "slug": "rheinmetall-ag",
+      "name": "Rheinmetall AG",
+      "shortName": "Rheinmetall",
+      "country": "Almanya",
+      "city": "Düsseldorf",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "155mm Topçu Mühimmatı, Zırhlı Araçlar (Lynx/Boxer) ve Hava Savunma",
+      "summary": "Avrupa'nın en hızlı büyüyen kara sistemleri ve NATO standartlı topçu mühimmatı devidir. Sivil iş kolunu elden çıkararak tamamen savunmaya odaklanmıştır. 2025'te €9,94 milyar ciro ve €63,8 milyar rekor sipariş birikimine ulaşmış, 2026 için €14–14,5 milyar ciro öngörmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "155mm NATO Topçu Mühimmatı (Assegai / DM121)",
+          "priceBand": "$3.200 – $5.000 / adet"
+        },
+        {
+          "name": "Lynx KF41 & Boxer Zırhlı Muharebe Araçları",
+          "priceBand": "$5M – $10M / araç"
+        },
+        {
+          "name": "Skynex / Skyranger 30–35mm Hava Savunma Sistemleri",
+          "priceBand": "$40M – $150M / sistem"
+        },
+        {
+          "name": "120mm Tank Mühimmatı ve L55 Tank Namlusu",
+          "priceBand": "$4.500 – $9.500 / mühimmat"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm & 120mm Sıcak Dövme Boş Metal Gövde (Ek Kapasite)",
+          "matchedProductId": "01",
+          "buyPriceBand": "$250 – $330 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Burun Konisi (CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$40 – $65 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Konteynerleri & Tüpleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$22 – $36 / adet"
+        },
+        {
+          "name": "Zırhlı Araç Hidrolik Silindirleri ve Valf Blokları",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$700 – $1.100 / set"
+        },
+        {
+          "name": "5 Eksen CNC Aviyonik, Kule & Radar Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$200 – $320 / set"
+        },
+        {
+          "name": "Askeri Hidrolik, Yakıt ve Hava Filtreleri",
+          "matchedProductId": "16",
+          "buyPriceBand": "$30 – $50 / adet"
+        },
+        {
+          "name": "Mühimmat Şerit Bağlantı Elemanları (Link)",
+          "matchedProductId": "04",
+          "buyPriceBand": "$0,05 – $0,08 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "€9,94 Milyar (2025 · +%29) · 2026 Hedefi: €14,0–14,5 Milyar",
+        "orderBacklog": "€63,8 Milyar bakiye sipariş (2025 sonu itibarıyla rekor · +%36)",
+        "exportShare": "Faaliyet kâr marjı %18,5 (2026 hedefi ~%19); Almanya, NATO ve Avrupa ordularıyla çok yıllı çerçeve kontratlar.",
+        "productSalesNotes": "Yıllık 700.000+ adet 155mm mermi üretim kapasitesine çıkarken dövme gövde, mekanik tapa gövdesi, konteyner ve zırhlı araç hidrolik/CNC bileşenlerinde Avrupa dışı müttefik taşeronlara açık yüksek talep vardır."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "EK-01",
+        "04"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (9–18 Ay · AQAP & EN 10204 3.1 Şartı)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AQAP 2110",
+        "NATO NCAGE",
+        "EN 10204 3.1 Malzeme Sertifikası",
+        "UN/ADR"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "Rheinmetall Supplier Network Kaydı",
+          "details": "NCAGE kodu, ISO/AQAP belgeleri ve CNC/pres kapasite dosyasının portala yüklenmesi."
+        },
+        {
+          "phase": "Ay 3–6",
+          "title": "Kapı Açıcı RFQ Süreci",
+          "details": "Konteyner, şerit link veya 5 eksen CNC muhafazada Avrupa fiyatının %25–30 altında teklif verilmesi."
+        },
+        {
+          "phase": "Ay 7–11",
+          "title": "Tesis Denetimi & FAI Onayı",
+          "details": "Alman kalite ekibinin tesis denetimi ve ilk numune (FAI) kabulü."
+        },
+        {
+          "phase": "Ay 12–18",
+          "title": "Çerçeve İhracat Anlaşması",
+          "details": "EUR bazlı çok yıllık lot siparişleri ve 155mm gövde/tapa ihalelerine katılım."
+        }
+      ]
+    },
+    {
+      "id": "eu-02",
+      "slug": "nammo-as",
+      "name": "Nammo AS",
+      "shortName": "Nammo",
+      "country": "Norveç / Finlandiya",
+      "city": "Raufoss (12 Ülkede 27 Tesis)",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Topçu/Orta Kalibre Mühimmat, Katı Yakıtlı Roket Motorları ve Omuzdan Atılan Sistemler",
+      "summary": "Norveç devleti ve Fin Patria ortaklığındaki kuzey Avrupa mühimmat ve roket motoru devidir. 2025'te NOK 14,41 milyar (~€1,25 milyar) ciro ve NOK 55 milyar (~€4,7 milyar) rekor sipariş stokuna ulaşmıştır; gelirinin %98'i NATO ve müttefik ülkelerdendir.",
+      "inHouseProducts": [
+        {
+          "name": "155mm IM HE-ER / Uzun Menzilli Topçu Mühimmatı",
+          "priceBand": "$3.500 – $5.500 / adet"
+        },
+        {
+          "name": "25mm / 30mm / 35mm Orta Kalibre Mühimmat (F-35 APEX dahil)",
+          "priceBand": "$120 – $450 / adet"
+        },
+        {
+          "name": "M72 LAW Omuzdan Atılan Tanksavar ve Taktik Roket Motorları",
+          "priceBand": "$2.500 – $120K / sistem"
+        },
+        {
+          "name": "5.56mm / 7.62mm / 12.7mm Kurşunsuz Askeri Fişekler",
+          "priceBand": "$0,60 – $5,50 / adet"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm & 120mm Sıcak Dövme Boş Metal Gövdeler",
+          "matchedProductId": "01",
+          "buyPriceBand": "$250 – $330 / adet"
+        },
+        {
+          "name": "Roket Gövde Boruları ve Grafit/Kompozit Nozullar",
+          "matchedProductId": "08",
+          "buyPriceBand": "$600 – $950 / set"
+        },
+        {
+          "name": "Küçük & Orta Kalibre Pirinç Kovan ve Çekirdek",
+          "matchedProductId": "02",
+          "buyPriceBand": "$0,15 – $0,21 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Burun Konisi",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$38 – $62 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Konteynerleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$22 – $35 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "NOK 14,41 Milyar (~€1,25 Milyar · 2025)",
+        "orderBacklog": "NOK 54,98 Milyar (~€4,7 Milyar · 2025 sonu rekor sipariş stoku)",
+        "exportShare": "Gelirlerinin %98'i NATO ve müttefik ülkelere; İskandinavya, AB ve ABD'de aktif kapasite yatırımları.",
+        "productSalesNotes": "F-35 25mm APEX mühimmatı, NATO 155mm çerçeve anlaşmaları ve roket itki projeleri nedeniyle metal gövde, kovan, roket tüpü ve konteynerde çok yıllık yüksek hacimli tedarik yapmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "EK-05",
+        "02"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (9–16 Ay · İskandinav Kalite & İzlenebilirlik)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AQAP 2110",
+        "AS9100 (roket bileşenleri için)",
+        "NATO STANAG",
+        "REACH/RoHS"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "Tedarikçi Ön Yeterlilik",
+          "details": "Nammo tedarik birimine NCAGE, metalurjik/NDT yetkinlik ve çevre uyum dosyalarının sunulması."
+        },
+        {
+          "phase": "Ay 4–7",
+          "title": "Pilot Parça Teklifi",
+          "details": "Mühimmat taşıma kutusu, CNC tapa gövdesi veya kovan alt tedarikinde teklif."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Denetim ve Numune Kabulü",
+          "details": "Tesis kalite denetimi ve lot izlenebilirlikli ilk parti testi."
+        },
+        {
+          "phase": "Ay 13–18",
+          "title": "Çok Yıllı NATO Çerçeve Kontratı",
+          "details": "Avrupa/İskandinavya tesislerine düzenli aylık sevkiyat."
+        }
+      ]
+    },
+    {
+      "id": "eu-03",
+      "slug": "knds-group",
+      "name": "KNDS (KMW + Nexter Defense Systems)",
+      "shortName": "KNDS",
+      "country": "Fransa / Almanya",
+      "city": "Amsterdam / Münih / Paris",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Leopard 2 Tankı, CAESAR Obüsü, PzH 2000 ve 155mm Mühimmat",
+      "summary": "Alman Krauss-Maffei Wegmann (KMW) ile Fransız Nexter'in birleşmesiyle kurulan Avrupa kara savunma devidir. 2025'te €4,4 milyar ciro ve €33,1 milyar rekor sipariş birikimine ulaşmıştır; 40'tan fazla orduya tank, obüs ve mühimmat tedarik etmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "Leopard 2A8 Ana Muharebe Tankı",
+          "priceBand": "$15M – $25M / tank"
+        },
+        {
+          "name": "CAESAR 155mm Kundağı Motorlu Obüs",
+          "priceBand": "$4M – $7M / sistem"
+        },
+        {
+          "name": "PzH 2000 / RCH 155 Kundağı Motorlu Obüsler",
+          "priceBand": "$10M – $18M / sistem"
+        },
+        {
+          "name": "155mm LU211 / BONUS Akıllı Topçu Mühimmatları",
+          "priceBand": "$3.000 – $35.000 / adet"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm Sıcak Dövme Boş Metal Gövde",
+          "matchedProductId": "01",
+          "buyPriceBand": "$250 – $330 / adet"
+        },
+        {
+          "name": "Zırhlı Araç & Obüs Hidrolik Silindirleri / Valf Blokları",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$700 – $1.100 / set"
+        },
+        {
+          "name": "Askeri Hidrolik, Yakıt ve Hava Filtreleri",
+          "matchedProductId": "16",
+          "buyPriceBand": "$30 – $50 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi (CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$38 – $65 / adet"
+        },
+        {
+          "name": "Kule / Obüs Çapraz Makaralı Hassas Rulmanlar",
+          "matchedProductId": "14",
+          "buyPriceBand": "$115 – $195 / adet"
+        },
+        {
+          "name": "Zırhlı Araç Kablo Demetleri ve MIL-STD Konnektörler",
+          "matchedProductId": "20",
+          "buyPriceBand": "$450 – $650 / set"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "€4,4 Milyar (2025)",
+        "orderBacklog": "€33,1 Milyar bakiye sipariş (2025 sonu · ~7,5 yıllık ciro güvencesi)",
+        "exportShare": "24 Avrupa ülkesi dahil 40+ orduya aktif teslimat; 2026'da Fransa ve Almanya'da ek 155mm ve tank kapasite yatırımları.",
+        "productSalesNotes": "Leopard 2A8, CAESAR ve 155mm mühimmat hatlarındaki çok yıllık sipariş yığılması nedeniyle hidrolik, filtre, rulman, boş gövde ve kablaj alt yüklenicilerine yüksek hacimli iş çıkmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "16",
+        "20",
+        "EK-03"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (9–18 Ay · AB Tedarikçi Onay Süreci)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AQAP 2110",
+        "NATO NCAGE",
+        "ISO 4413 (hidrolik)",
+        "IPC-A-620"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "KNDS Almanya/Fransa Tedarik Portalı",
+          "details": "Kurumsal yeterlilik dosyası ve Avrupa ihracat referanslarının sunulması."
+        },
+        {
+          "phase": "Ay 4–7",
+          "title": "Alt Sistem / Bakım Parçası Teklifleri",
+          "details": "Hidrolik filtre, silindir/valf bloğu veya kablo demetinde ilk RFQ katılımı."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Kalite Denetimi & Numune Onayı",
+          "details": "Basınç/ömür test raporları ve FAI kabulü."
+        },
+        {
+          "phase": "Ay 13–18",
+          "title": "Seri Platform Tedariki",
+          "details": "CAESAR/Leopard bakım ve yeni üretim hatlarına düzenli sevkiyat."
+        }
+      ]
+    },
+    {
+      "id": "eu-04",
+      "slug": "bae-systems",
+      "name": "BAE Systems plc",
+      "shortName": "BAE Systems",
+      "country": "Birleşik Krallık",
+      "city": "Londra / Farnborough (İngiltere, ABD, İsveç)",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Savaş Uçakları, Zırhlı Araçlar (CV90/AMPY), Denizaltı, Elektronik ve Mühimmat",
+      "summary": "Avrupa'nın en büyük savunma şirketidir. 2025'te £30,7 milyar (+%10) satış ve £83,6 milyar rekor sipariş birikimine ulaşmıştır. İngiltere-Türkiye arasındaki 20 adetlik Eurofighter Typhoon anlaşması (£4,6 milyar pay) ve CV90/155mm programlarıyla küresel tedarik ağını büyütmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "Eurofighter Typhoon Savaş Uçağı (Konsorsiyum Payı)",
+          "priceBand": "$100M – $130M+ / uçak"
+        },
+        {
+          "name": "CV90 & AMPV Zırhlı Muharebe Araçları",
+          "priceBand": "$4M – $8M / araç"
+        },
+        {
+          "name": "155mm Obüs Mühimmatı ve M777 / Archer Top Sistemleri",
+          "priceBand": "$3.000 – $5.000 / mermi"
+        },
+        {
+          "name": "Type 26 Fırkateyn ve Elektronik Harp / Aviyonik Sistemleri",
+          "priceBand": "$200M – $1B+ / platform"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Havacılık Özel Bağlantı Elemanları (NAS/MS Titanyum-Inconel)",
+          "matchedProductId": "EK-02",
+          "buyPriceBand": "$2,80 – $4,80 / adet"
+        },
+        {
+          "name": "5 Eksen CNC Aviyonik ve Elektronik Harp Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$200 – $320 / set"
+        },
+        {
+          "name": "155mm Boş Metal Gövde (İngiltere/Avrupa Ek Kapasite)",
+          "matchedProductId": "01",
+          "buyPriceBand": "$250 – $330 / adet"
+        },
+        {
+          "name": "MIL-STD-38999 Havacılık & Deniz Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$60 – $105 / adet"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$6,00 – $10,00 / adet"
+        },
+        {
+          "name": "CV90 / Zırhlı Araç Hidrolik Silindir ve Filtreleri",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$700 – $1.100 / set"
+        },
+        {
+          "name": "Havacılık, Deniz ve Kara Platformu Kablo Demetleri",
+          "matchedProductId": "20",
+          "buyPriceBand": "$440 – $660 / set"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "£30,7 Milyar (~$40,5 Milyar · 2025 · +%10)",
+        "orderBacklog": "£83,6 Milyar (~$110 Milyar · 2025 sonu rekor sipariş birikimi)",
+        "exportShare": "2025 yeni sipariş alımı £36,8 Milyar; 2026'da %7–9 satış büyümesi öngörüsü; Türkiye ile endüstriyel işbirliği/offset potansiyeli yüksek.",
+        "productSalesNotes": "İngiltere'deki 155mm mühimmat kapasite 8 kat artışı, İsveç'te rekor CV90 üretimi ve Türkiye Eurofighter paketi, Türk AS9100 tedarikçileri için doğrudan offset ve alt yüklenicilik penceresi açmaktadır."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "15",
+        "20"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (12–18 Ay · AS9100 & SC21 / Offset Avantajı)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "AS9100 Rev D",
+        "AQAP 2110",
+        "NADCAP",
+        "NATO NCAGE",
+        "Cyber Essentials / Bilgi Güvenliği"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "BAE Systems Global Supplier Portal & Offset Teması",
+          "details": "İngiltere ve Türkiye savunma işbirliği/offset kanalları üzerinden yetkinlik kaydı."
+        },
+        {
+          "phase": "Ay 4–8",
+          "title": "Tier-2 Entegrasyon (İngiltere/İsveç)",
+          "details": "Doğrudan BAE veya Tier-1 ortaklarına 5 eksen CNC kasa, EMI conta ve kablaj teklifi."
+        },
+        {
+          "phase": "Ay 9–14",
+          "title": "AS9102 FAI & Kalite Onayı",
+          "details": "Saha denetimi ve tam izlenebilirlikli ilk parti kabulü."
+        },
+        {
+          "phase": "Ay 15–20",
+          "title": "Çok Yıllı Global Tedarik",
+          "details": "CV90, Typhoon ve mühimmat programlarına uzun vadeli ihracat."
+        }
+      ]
+    },
+    {
+      "id": "eu-05",
+      "slug": "mbda-systems",
+      "name": "MBDA Missile Systems",
+      "shortName": "MBDA",
+      "country": "Fransa / İngiltere / İtalya / Almanya",
+      "city": "Le Plessis-Robinson (Paris)",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Hava Savunma, Seyir, Havadan Havaya ve Tanksavar Füzeleri",
+      "summary": "Airbus, BAE Systems ve Leonardo ortaklığındaki Avrupa'nın lider füze sistemleri üreticisidir. 2025'te €5,8 milyar ciro, €13,2 milyar yeni sipariş ve €44,4 milyar rekor sipariş birikimine ulaşmıştır. 2023–2025 arasında füze üretimini ikiye katlamış, 2026'da %40 daha artırmayı ve 2026–2030 arasında €5 milyar yatırım yapmayı planlamaktadır.",
+      "inHouseProducts": [
+        {
+          "name": "ASTER 15 / 30 Hava Savunma Füzeleri",
+          "priceBand": "$1,5M – $3M / füze"
+        },
+        {
+          "name": "METEOR Görüş Ötesi Havadan Havaya Füze",
+          "priceBand": "$2M – $2,8M / füze"
+        },
+        {
+          "name": "SCALP / Storm Shadow Seyir Füzesi",
+          "priceBand": "$2,5M – $3,5M / füze"
+        },
+        {
+          "name": "MISTRAL / Akeron MP / Brimstone Taktik Füzeleri",
+          "priceBand": "$150K – $450K / füze"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Roket Gövde Boruları ve Grafit/Kompozit Nozullar",
+          "matchedProductId": "08",
+          "buyPriceBand": "$600 – $950 / set"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Füze Burun Konileri (CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$40 – $65 / adet"
+        },
+        {
+          "name": "5 Eksen CNC Güdüm ve RF Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$200 – $320 / set"
+        },
+        {
+          "name": "Havacılık Özel Bağlantı Elemanları (NAS/MS)",
+          "matchedProductId": "EK-02",
+          "buyPriceBand": "$2,80 – $4,80 / adet"
+        },
+        {
+          "name": "MIL-STD-38999 Füze/Lançer Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$60 – $105 / adet"
+        },
+        {
+          "name": "Askeri Füze Taşıma & Depolama Konteynerleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$25 – $40 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "€5,8 Milyar (2025)",
+        "orderBacklog": "€44,4 Milyar bakiye sipariş (2025 sonu · ~7,6 yıllık iş yükü)",
+        "exportShare": "2025'te €13,2 Milyar yeni sipariş; 2026–2030 dönemi için €5 Milyar Avrupa sanayi yatırım planı.",
+        "productSalesNotes": "2026'da füze üretiminde planlanan ek %40 artış nedeniyle 5 eksen CNC muhafaza, kompozit tüp, bağlantı elemanı ve taşıma konteyneri tarafında tedarik zinciri kapasitesi kritik darboğazdadır."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "10",
+        "EK-02"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (12–18 Ay · Çok Uluslu Havacılık Kalifikasyonu)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "AS9100 / EN 9100",
+        "AQAP 2110",
+        "NADCAP",
+        "NATO NCAGE",
+        "EN 10204 3.1"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "MBDA Supplier Portal Kaydı",
+          "details": "EN 9100/AS9100 belgeleri ve 5 eksen CNC / kompozit kapasite sunumu."
+        },
+        {
+          "phase": "Ay 4–8",
+          "title": "Alt Yüklenici (Tier-2) Girişi",
+          "details": "MBDA'nın İtalya, İngiltere veya Fransa Tier-1 ortaklarına muhafaza/bağlantı elemanı tedariki."
+        },
+        {
+          "phase": "Ay 9–14",
+          "title": "FAI & NDT Kalifikasyonu",
+          "details": "Mikron toleranslı CNC ve kompozit numune doğrulaması."
+        },
+        {
+          "phase": "Ay 15–20",
+          "title": "Çok Yıllı Füze Programı Kontratı",
+          "details": "Mistral, Aster veya Meteor alt bileşenlerinde düzenli sevkiyat."
+        }
+      ]
+    },
+    {
+      "id": "eu-06",
+      "slug": "czechoslovak-group-csg",
+      "name": "Czechoslovak Group (CSG)",
+      "shortName": "CSG",
+      "country": "Çekya",
+      "city": "Prag (Avrupa & ABD Tesisleri)",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Orta/Büyük Kalibre Topçu Mühimmatı, Küçük Kalibre (Kinetic Group) ve Tatra Araçları",
+      "summary": "Orta Avrupa'nın en hızlı büyüyen özel savunma ve mühimmat sanayi grubudur. 2025'te gelirini %71,7 artırarak €6,7 milyara çıkarmış, Ocak 2026'da Euronext Amsterdam'da halka arz olmuştur. Gelirinin %60,9'u orta ve büyük kalibre mühimmattan gelmektedir; ABD ordusunun $4,2 milyarlık mühimmat tesisi modernizasyon çerçeve kontratını almıştır.",
+      "inHouseProducts": [
+        {
+          "name": "155mm / 152mm / 122mm Topçu & Tank Mühimmatları",
+          "priceBand": "$2.500 – $4.500 / adet"
+        },
+        {
+          "name": "120mm / 81mm Havan ve 122mm Topçu Roketleri",
+          "priceBand": "$600 – $5.500 / adet"
+        },
+        {
+          "name": "Küçük Kalibre Fişekler (Fiocchi & The Kinetic Group / ABD)",
+          "priceBand": "$0,35 – $2,50 / adet"
+        },
+        {
+          "name": "Tatra Askeri Kamyonlar ve Pandur / Titus Zırhlı Araçları",
+          "priceBand": "$350K – $4,5M / araç"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "155mm & 120mm Sıcak Dövme Boş Metal Gövdeler",
+          "matchedProductId": "01",
+          "buyPriceBand": "$240 – $320 / adet"
+        },
+        {
+          "name": "Küçük ve Orta Kalibre Pirinç Kovan & Çekirdek",
+          "matchedProductId": "02",
+          "buyPriceBand": "$0,14 – $0,20 / adet"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi (Kayar Otomat CNC)",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$35 – $60 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Konteynerleri & Tüpleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$20 – $34 / adet"
+        },
+        {
+          "name": "Mühimmat Şerit Bağlantı Elemanları (Link)",
+          "matchedProductId": "04",
+          "buyPriceBand": "$0,048 – $0,075 / adet"
+        },
+        {
+          "name": "Askeri Araç Hidrolik Silindir ve Filtreleri",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$670 – $1.050 / set"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "€6,7 Milyar (2025 · +%71,7) · 2026 İlk Yarı: €3,25 Milyar (+%17,2)",
+        "orderBacklog": "€15 Milyar kesin bakiye sipariş + €27 Milyar iş geliştirme hattı (pipeline)",
+        "exportShare": "80% savunma / %16 sivil fişek (ABD Kinetic Group); Avrupa, Ukrayna, NATO ve ABD ordusuna yoğun teslimat.",
+        "productSalesNotes": "Özel sermaye hızıyla çalışan CSG (Avrupa'nın ARCA'ya en benzer hızlı büyüyen oyuncusu), dövme boş gövde, kovan, tapa gövdesi ve konteynerde Türk sanayisiyle en hızlı ticaret kurulabilecek Avrupa devidir."
+      },
+      "doorOpenerProductIds": [
+        "10",
+        "04",
+        "EK-05"
+      ],
+      "entryDifficulty": "Orta Bariyer (4–9 Ay · Özel Sektör Hızlı Karar Mekanizması)",
+      "entryDifficultyLevel": "orta",
+      "keyCertifications": [
+        "ISO 9001",
+        "AQAP 2110",
+        "NATO STANAG",
+        "SAAMI / C.I.P. (kovan için)",
+        "UN/ADR"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "CSG Defence / MSM Group Doğrudan Temas",
+          "details": "Aylık hazır üretim kapasitesi ve rekabetçi EUR/USD birim fiyat teklifi sunumu."
+        },
+        {
+          "phase": "Ay 3–5",
+          "title": "Hızlı Numune & Ölçü Onayı",
+          "details": "Konteyner, şerit link veya CNC tapa gövdesinde hızlı FAI teslimatı."
+        },
+        {
+          "phase": "Ay 6–8",
+          "title": "İlk İhracat Lotu",
+          "details": "Çekya/Slovakya/İspanya dolum hatlarına pilot sevkiyat."
+        },
+        {
+          "phase": "Ay 9–12",
+          "title": "Yüksek Hacimli Çerçeve Anlaşma",
+          "details": "155mm boş gövde ve kovan-çekirdekte düzenli yıllık kontrat."
+        }
+      ]
+    },
+    {
+      "id": "eu-07",
+      "slug": "saab-ab",
+      "name": "Saab AB",
+      "shortName": "Saab",
+      "country": "İsveç",
+      "city": "Stockholm / Linköping / Karlskoga",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Carl-Gustaf / NLAW / RBS 70 Mühimmatları, Gripen Savaş Uçağı, GlobalEye ve Radar",
+      "summary": "İsveç'in NATO üyesi küresel savunma ve havacılık devidir. 2025'te SEK 79 milyar (~€7,2 milyar) satış gerçekleştirmiş, 2026 ilk 9 ayda %27,5 organik büyüme ile 30 Eylül 2026 itibarıyla SEK 364,2 milyar (~€32 milyar) rekor sipariş birikimine ulaşmıştır (bakiye siparişin %72'si uluslararası).",
+      "inHouseProducts": [
+        {
+          "name": "Carl-Gustaf M4 / AT4 / NLAW Omuzdan Atılan Sistem ve Mühimmatları",
+          "priceBand": "$3.500 – $45.000 / atım-sistem"
+        },
+        {
+          "name": "RBS 70 NG Hava Savunma Füze Sistemi",
+          "priceBand": "$120K – $250K / füze"
+        },
+        {
+          "name": "Gripen E/F Savaş Uçağı ve GlobalEye Erken İhbar Uçağı",
+          "priceBand": "$85M – $350M / uçak"
+        },
+        {
+          "name": "Giraffe 4A / Sea Giraffe Radarları ve A26 Denizaltıları",
+          "priceBand": "$10M – $400M+ / sistem"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "Roket Gövde Boruları ve Kompozit/Grafit Nozullar (Dynamics)",
+          "matchedProductId": "08",
+          "buyPriceBand": "$580 – $920 / set"
+        },
+        {
+          "name": "5 Eksen CNC Radar, Aviyonik ve Optik Muhafazalar",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$200 – $320 / set"
+        },
+        {
+          "name": "Mekanik Tapa Gövdesi ve Boş Burun Konileri",
+          "matchedProductId": "EK-05",
+          "buyPriceBand": "$38 – $62 / adet"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$6,00 – $10,00 / adet"
+        },
+        {
+          "name": "MIL-STD-38999 Konnektörler ve Kablo Demetleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$60 – $105 / adet"
+        },
+        {
+          "name": "Askeri Mühimmat Taşıma Konteynerleri",
+          "matchedProductId": "10",
+          "buyPriceBand": "$22 – $36 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "SEK 79 Milyar (~€7,2 Milyar · 2025) · 2026 9A: SEK 65,2 Milyar (+%27,5)",
+        "orderBacklog": "SEK 364,2 Milyar (~€32 Milyar · 30 Eylül 2026 rekoru)",
+        "exportShare": "Bakiye siparişin %72'si uluslararası pazarlar; 2023–2027 yıllık bileşik büyüme hedefi %22'ye yükseltildi.",
+        "productSalesNotes": "Özellikle Dynamics (Carl-Gustaf, AT4, NLAW, RBS 70) iş kolundaki patlayıcı talep, kompozit boru, mekanik gövde, konteyner ve 5 eksen CNC muhafazada çok yıllık dış kaynak ihtiyacını büyütmektedir."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "10",
+        "15"
+      ],
+      "entryDifficulty": "Yüksek Bariyer (9–16 Ay · İskandinav Kalite & ESG Uyumu)",
+      "entryDifficultyLevel": "yuksek",
+      "keyCertifications": [
+        "ISO 9001",
+        "AS9100",
+        "AQAP 2110",
+        "ISO 14001 (çevre)",
+        "NATO NCAGE"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–3",
+          "title": "Saab Tedarikçi Portalı & ESG Uyumu",
+          "details": "AS9100/ISO 14001 belgeleri ve CNC/kompozit kapasite profilinin sunulması."
+        },
+        {
+          "phase": "Ay 4–7",
+          "title": "Dynamics / Surveillance RFQ Süreci",
+          "details": "Radar muhafazası, EMI conta veya taşıma konteynerinde teklif."
+        },
+        {
+          "phase": "Ay 8–12",
+          "title": "Saha Denetimi & FAI",
+          "details": "Kalite denetimi ve ilk parti doğrulaması."
+        },
+        {
+          "phase": "Ay 13–18",
+          "title": "Çok Yıllı Çerçeve Tedarik",
+          "details": "İsveç ve Avrupa üretim hatlarına düzenli ihracat."
+        }
+      ]
+    },
+    {
+      "id": "eu-08",
+      "slug": "leonardo-spa",
+      "name": "Leonardo S.p.A.",
+      "shortName": "Leonardo",
+      "country": "İtalya",
+      "city": "Roma",
+      "region": "avrupa",
+      "regionLabel": "Avrupa & NATO",
+      "sectorFocus": "Helikopterler, Savunma Elektroniği, Hava Yapısalları ve Kara Araçları (IDV)",
+      "summary": "İtalya'nın ulusal havacılık ve savunma devidir. 2025'te €19,5 milyar (+%11) gelir elde etmiş, Iveco Defence Vehicles (IDV) satın alımıyla 2026 ilk yarısında sipariş birikimini ~€59 milyara çıkarmıştır. 2026 tam yıl ciro hedefi €22,1 milyar, yeni sipariş hedefi €28,2 milyardır. Ayrıca Baykar ile İHA alanında stratejik ortak girişim yürütmektedir.",
+      "inHouseProducts": [
+        {
+          "name": "AW139 / AW149 / AW249 Askeri ve Sivil Helikopterler",
+          "priceBand": "$15M – $35M / helikopter"
+        },
+        {
+          "name": "M-346 Eğitim/Taarruz Uçağı ve Eurofighter/F-35 Yapısalları",
+          "priceBand": "$25M – $45M / uçak"
+        },
+        {
+          "name": "Kronos / Grifo Radarları ve OTO Melara Deniz Topları",
+          "priceBand": "$3M – $20M / sistem"
+        },
+        {
+          "name": "IDV (Iveco Defence) Zırhlı & Lojistik Kara Araçları",
+          "priceBand": "$400K – $4M / araç"
+        }
+      ],
+      "outsourcedProcurement": [
+        {
+          "name": "5 Eksen CNC Aviyonik ve Radar Alüminyum Muhafazaları",
+          "matchedProductId": "EK-01",
+          "buyPriceBand": "$195 – $315 / set"
+        },
+        {
+          "name": "Havacılık Özel Bağlantı Elemanları (NAS/MS Titanyum-Inconel)",
+          "matchedProductId": "EK-02",
+          "buyPriceBand": "$2,70 – $4,70 / adet"
+        },
+        {
+          "name": "Helikopter & Araç Kablo Demetleri (AS9100 / IPC-620)",
+          "matchedProductId": "20",
+          "buyPriceBand": "$430 – $640 / set"
+        },
+        {
+          "name": "MIL-STD-38999 Havacılık & Kara Araç Konnektörleri",
+          "matchedProductId": "19",
+          "buyPriceBand": "$58 – $102 / adet"
+        },
+        {
+          "name": "Zırhlı Araç (IDV) Hidrolik Silindir ve Filtreleri",
+          "matchedProductId": "EK-03",
+          "buyPriceBand": "$680 – $1.080 / set"
+        },
+        {
+          "name": "Helikopter & Zırhlı Araç Balistik Koruma Plakaları",
+          "matchedProductId": "18",
+          "buyPriceBand": "$160 – $245 / plaka"
+        },
+        {
+          "name": "EMI/EMC Contaları ve Titreşim İzolatörleri",
+          "matchedProductId": "15",
+          "buyPriceBand": "$5,80 – $9,80 / adet"
+        },
+        {
+          "name": "Askeri Helikopter ve Kara Aracı Hidrolik/Yakıt Filtreleri",
+          "matchedProductId": "16",
+          "buyPriceBand": "$30 – $50 / adet"
+        }
+      ],
+      "salesMetrics": {
+        "annualRevenueBand": "€19,5 Milyar (2025 · +%11) · 2026 Hedefi: €22,1 Milyar",
+        "orderBacklog": "~€59 Milyar bakiye sipariş (2026 1. Yarı · IDV konsolidasyonu dahil)",
+        "exportShare": "2026 yeni sipariş hedefi €28,2 Milyar; Türkiye (Baykar ortaklığı ve Akdeniz lojistik yakınlığı) ile güçlü endüstriyel köprü.",
+        "productSalesNotes": "İtalya'ya coğrafi yakınlık (deniz/kara nakliyesi 2–3 gün) ve IDV kara araçları + helikopter + elektronik kollarındaki dev üretim hacmi, Türk CNC, kablaj ve hidrolik tedarikçilerine Avrupa içinde en erişilebilir kapılardan birini sunar."
+      },
+      "doorOpenerProductIds": [
+        "EK-01",
+        "20",
+        "16"
+      ],
+      "entryDifficulty": "Orta-Yüksek Bariyer (8–14 Ay · Coğrafi Yakınlık & TR İşbirliği Avantajı)",
+      "entryDifficultyLevel": "orta-yuksek",
+      "keyCertifications": [
+        "AS9100 / EN 9100",
+        "AQAP 2110",
+        "IPC/WHMA-A-620 Class 3",
+        "NATO NCAGE"
+      ],
+      "supplierRoadmap": [
+        {
+          "phase": "Ay 1–2",
+          "title": "Leonardo LEAP Tedarikçi Portalı",
+          "details": "AS9100/ISO belgeleri ve İzmir/Marmara liman yakınlığı avantajıyla kayıt."
+        },
+        {
+          "phase": "Ay 3–6",
+          "title": "Elektronik & IDV Kara Araçları RFQ",
+          "details": "5 eksen CNC muhafaza, kablo demeti ve hidrolik/filtre teklifleri."
+        },
+        {
+          "phase": "Ay 7–10",
+          "title": "Denetim ve FAI Onayı",
+          "details": "İtalya kalite ekibinin saha denetimi ve ilk seri numune onayı."
+        },
+        {
+          "phase": "Ay 11–16",
+          "title": "Çok Yıllı Avrupa Çerçeve Sözleşmesi",
+          "details": "Helikopter, radar ve IDV araç hatlarına düzenli EUR ihracatı."
+        }
+      ]
+    }
+  ]
+}

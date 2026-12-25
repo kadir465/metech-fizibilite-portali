@@ -1,0 +1,34 @@
+{
+  "goal": {
+    "title": "Kurumsal Tasarım Sistemi ve Etkileşim Revizyonu",
+    "line": "Tipografi, renk tokenları, 4 katmanlı kart, yatırım rotası ve simülatör."
+  },
+  "tasks": {
+    "architect": "Font/zemin tokenları, theme.ts, yatırım rotası filtresi ve common bileşenler",
+    "ui-catalog": "ProductCard 4 katman, HomePage 3 rota + 2 sütun, ExecutiveSummary/FilterBar/Navbar",
+    "ui-detail": "Sticky alt nav, Lightbox zoom, 5 sütun akış, Canlı Simülatör, MarketMap",
+    "data-curator": "CompaniesPage, CompanyDetailPage TR/EU renk ayrımı ve ComparePage mono",
+    "verifier": "tsc, build, emoji ve 6 bölüm kontrol listesi doğrulaması",
+    "monitor": "Swarm akışını ve tıkanmaları izle"
+  },
+  "threads": [
+    {
+      "id": "t-tokens",
+      "title": "Tasarım Tokenları ve Tema Sistemi",
+      "goal": "Inter + JetBrains Mono, #EBF0F5 zemin ve src/utils/theme.ts.",
+      "tasks": ["architect"]
+    },
+    {
+      "id": "t-ui-revamp",
+      "title": "Katalog, Detay ve Şirket Arayüzleri",
+      "goal": "Çakışmasız kartlar, yatırım rotaları, zoom lightbox ve canlı simülatör.",
+      "tasks": ["ui-catalog", "ui-detail", "data-curator"]
+    },
+    {
+      "id": "t-verify",
+      "title": "Doğrulama ve Derleme",
+      "goal": "Tüm 6 bölümün kontrolü, sıfır hata derleme ve emoji yasağı.",
+      "tasks": ["verifier", "monitor"]
+    }
+  ]
+}

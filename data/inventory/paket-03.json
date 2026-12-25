@@ -1,0 +1,930 @@
+{
+  "packageMeta": {
+    "packageId": "paket-03",
+    "packageNumber": 3,
+    "title": "PAKET 3: AŞINAN VE ÖMÜRLÜ YEDEK PARÇALAR (ÜRÜN 11–15)",
+    "productRange": "11-15",
+    "productCount": 5,
+    "summary": "Bu üçüncü paket, platform satıldıktan sonra bile şarj döngüsü, mekanik yorulma, sürtünme veya yaşlanma nedeniyle düzenli olarak yenilenen yüksek tekrarlı yedek parça ürünlerini kapsar. Tüm finansal veriler makine proforma teklifi öncesi Ön Fizibilite Tahmin Bandı (USD) formatındadır.",
+    "currency": "USD",
+    "estimateLabel": "Ön Fizibilite Tahmini",
+    "estimateNote": "Makine proforma teklifi öncesi Ön Fizibilite Tahmin Bandı (USD)",
+    "sourceFile": "docs/raw/paket-03-raw.md"
+  },
+  "products": [
+    {
+      "id": "11",
+      "slug": "taktik-endustriyel-batarya-bms",
+      "name": "Taktik ve Endüstriyel Lityum Batarya Paketleri (+Akıllı BMS)",
+      "imagePath": "/images/products/11-taktik-endustriyel-batarya-bms.jpeg",
+      "category": "Aşınan ve Ömürlü Yedek Parçalar",
+      "revenueModel": "Periyodik Yenileme / Sarf",
+      "investmentScale": "Düşük-Orta Sermaye",
+      "estimateLabel": "Ön Fizibilite Tahmini",
+      "blocks": {
+        "kpi": {
+          "capex": {
+            "label": "Tahmini CAPEX (Sabit Yatırım)",
+            "min": 350000,
+            "max": 850000,
+            "currency": "USD",
+            "display": "$350.000 – $850.000"
+          },
+          "workingCapital6Months": {
+            "label": "İşletme Sermayesi (İlk 6 Ay)",
+            "min": 250000,
+            "max": 650000,
+            "currency": "USD",
+            "display": "$250.000 – $650.000"
+          },
+          "targetGrossMargin": {
+            "label": "Hedef Brüt Kâr Marjı",
+            "min": 25,
+            "max": 38,
+            "unit": "percent",
+            "display": "%25 – %38"
+          },
+          "monthlyCapacity": {
+            "label": "Aylık Seri Üretim Kapasitesi",
+            "min": 400,
+            "max": 4000,
+            "unit": "paket",
+            "display": "400 – 4.000 paket"
+          },
+          "paybackPeriod": {
+            "label": "Tahmini Geri Dönüş Süresi",
+            "min": 12,
+            "max": 20,
+            "unit": "Ay",
+            "display": "12 – 20 Ay"
+          }
+        },
+        "overviewAndMarketRationale": {
+          "technicalRole": "Taktik İHA'lar, insansız kara araçları (İKA), asker taşıma/haberleşme telsizleri ve fabrika depo robotları (AMR/AGV) için yüksek deşarj oranlı (Li-Ion 21700/18650, LiPo veya yarı-katı hâl) hücrelerin akıllı batarya yönetim sistemi (BMS) ve zorlu ortam muhafazası ile birleştirildiği enerji paketleridir.",
+          "whyThisProduct": "Her batarya paketi yoğun kullanımda 6 ile 24 ay içinde kapasite kaybeder ve tamamen yenilenmek zorundadır. Tek bir savunma veya lojistik müşterisi kazanıldığında, yeni araç üretilmese bile yıllarca kesintisiz yenileme siparişi getirir. Çift kullanımlı (hem savunma hem sivil robotik/lojistik) olması nakit akışını güvenceye alır."
+        },
+        "productionProfile": {
+          "coreMachines": "Otomatik hücre iç direnç (IR) ve voltaj eşleştirme (sorting) makinesi, CNC kontrollü yüksek hassasiyetli punta ve fiber lazer kaynak istasyonları, çok kanallı yüksek akımlı şarj/deşarj kapasite test ve yaşlandırma (aging) kabinleri, akıllı BMS yazılım yükleme ve CAN/SMBus haberleşme test fikstürleri, daralan makaron/potting/IP67 sızdırmazlık montaj hattı, iklimlendirme (-30°C / +60°C) test dolabı, ultrasonik kaynak/kutu kapama makinesi.",
+          "minFacilityArea": {
+            "minSqm": 400,
+            "maxSqm": 900,
+            "display": "400 – 900 m² (Yangın/termal kaçak korumalı hücre depolama alanı + ESD temiz montaj hattı)."
+          },
+          "criticalTeam": "2 Gömülü Elektronik / BMS Tasarım Mühendisi, 1 Enerji/Mekanik Mühendisi, 1 Kalite/Test Mühendisi, 6–12 kaynak ve montaj operatörü.",
+          "productionFlow": [
+            "Onaylı marka hücrelerin (Samsung, Molicel, LG, Murata vb.) giriş kontrolü ve IR eşleştirmesi",
+            "Hücre tutucu bloklara dizilim",
+            "Otomatik nikel/bakır bara lazer kaynağı",
+            "Yerli tasarım akıllı BMS kartı ve sıcaklık sensörleri entegrasyonu",
+            "IP65/67 koruyucu muhafaza ve konnektör montajı",
+            "%100 otomatik tam şarj/deşarj döngü ve haberleşme testi",
+            "UN38.3 uyumlu paketleme"
+          ]
+        },
+        "financialScenario": {
+          "basis": "6S/12S Taktik İHA ve 48V AMR Batarya + BMS Karma Ortalama",
+          "currency": "USD",
+          "unit": "paket",
+          "scenarios": [
+            {
+              "name": "Atölye Başlangıç",
+              "monthlyUnits": 400,
+              "unitCost": {
+                "min": 240,
+                "max": 300,
+                "display": "$240 – $300"
+              },
+              "unitSalePrice": {
+                "min": 340,
+                "max": 440,
+                "display": "$340 – $440"
+              },
+              "monthlyRevenue": {
+                "min": 136000,
+                "max": 176000,
+                "display": "$136.000 – $176.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 40000,
+                "max": 56000,
+                "display": "$40.000 – $56.000"
+              }
+            },
+            {
+              "name": "Orta Ölçek Seri",
+              "monthlyUnits": 1500,
+              "unitCost": {
+                "min": 210,
+                "max": 265,
+                "display": "$210 – $265"
+              },
+              "unitSalePrice": {
+                "min": 310,
+                "max": 400,
+                "display": "$310 – $400"
+              },
+              "monthlyRevenue": {
+                "min": 465000,
+                "max": 600000,
+                "display": "$465.000 – $600.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 150000,
+                "max": 202500,
+                "display": "$150.000 – $202.500"
+              }
+            },
+            {
+              "name": "Tam Kapasite",
+              "monthlyUnits": 4000,
+              "unitCost": {
+                "min": 185,
+                "max": 235,
+                "display": "$185 – $235"
+              },
+              "unitSalePrice": {
+                "min": 285,
+                "max": 365,
+                "display": "$285 – $365"
+              },
+              "monthlyRevenue": {
+                "min": 1140000,
+                "max": 1460000,
+                "display": "$1.140.000 – $1.460.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 400000,
+                "max": 520000,
+                "display": "$400.000 – $520.000"
+              }
+            }
+          ]
+        },
+        "marketAndCompetition": {
+          "turkeyBuyers": "ASELSAN, STM, Baykar, HAVELSAN (Barkan İKA), Elektroland, Titra, Milvus Robotics, Bluepath Robotics, Altınay, yerli AMR ve tarım dronu üreticileri.",
+          "globalMarketAndFirms": "Avrupa ve ABD NDAA uyumlu İHA/İKA üreticileri, lojistik otomasyon/AMR firmaları, güvenlik ve arama-kurtarma ekipman üreticileri (Bren-Tronics ve Ultralife'ın yüksek fiyatlı paketlerine alternatif arayan alıcılar).",
+          "competitorsAndDifferentiation": "Türkiye'de ASPİLSAN büyük ölçekli kamu projelerinde güçlüdür; ancak hızlı teslimat, düşük minimum sipariş adedi, müşteriye özel geometri/konnektör uyarlaması ve soğuk hava (-30°C) deşarj performansına sahip akıllı BMS (DroneCAN / CANopen / SMBus) + hücre paketi sunan çevik üreticilere pazar açığı oldukça geniştir."
+        },
+        "certificationRisksRoadmap": {
+          "permitsAndStandards": "UN 38.3 (Lityum batarya hava/kara taşımacılığı sertifikası), IEC 62133, MIL-STD-810 (titreşim/şok/sıcaklık), ISO 9001, ADR tehlikeli madde lojistiği uyumu.",
+          "keyRisks": "Hücre hammadde maliyetinin toplam maliyetin %55–65'ini oluşturması nedeniyle yüksek işletme sermayesi ihtiyacı, depolama ve test sırasında yangın güvenliği riski.",
+          "roadmap": [
+            {
+              "period": "Ay 1–2",
+              "description": "Hücre sıralama, lazer kaynak ve çok kanallı test cihazlarının temini, kendi akıllı BMS kartının tasarımı."
+            },
+            {
+              "period": "Ay 3–4",
+              "description": "3–4 standart taktik/AMR paket modelinin prototiplenmesi, termal ve yüksek akım deşarj testleri."
+            },
+            {
+              "period": "Ay 5–6",
+              "description": "UN 38.3 ve IEC 62133 akredite testlerinin tamamlanması, yerli İHA ve AMR üreticilerine saha denemesi."
+            },
+            {
+              "period": "Ay 7–9",
+              "description": "Çerçeve yenileme anlaşmalarıyla düzenli seri sevkiyata geçiş."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "12",
+      "slug": "karbon-fiber-iha-pervane-kol",
+      "name": "Karbon Fiber İHA Pervaneleri ve Yedek Yapısal Kollar",
+      "imagePath": "/images/products/12-karbon-fiber-iha-pervane-kol.jpeg",
+      "category": "Aşınan ve Ömürlü Yedek Parçalar",
+      "revenueModel": "Periyodik Yenileme / Sarf",
+      "investmentScale": "Düşük-Orta Sermaye",
+      "estimateLabel": "Ön Fizibilite Tahmini",
+      "blocks": {
+        "kpi": {
+          "capex": {
+            "label": "Tahmini CAPEX (Sabit Yatırım)",
+            "min": 300000,
+            "max": 750000,
+            "currency": "USD",
+            "display": "$300.000 – $750.000"
+          },
+          "workingCapital6Months": {
+            "label": "İşletme Sermayesi (İlk 6 Ay)",
+            "min": 120000,
+            "max": 300000,
+            "currency": "USD",
+            "display": "$120.000 – $300.000"
+          },
+          "targetGrossMargin": {
+            "label": "Hedef Brüt Kâr Marjı",
+            "min": 35,
+            "max": 50,
+            "unit": "percent",
+            "display": "%35 – %50"
+          },
+          "monthlyCapacity": {
+            "label": "Aylık Seri Üretim Kapasitesi",
+            "min": 2000,
+            "max": 20000,
+            "unit": "adet",
+            "display": "2.000 – 20.000 adet"
+          },
+          "paybackPeriod": {
+            "label": "Tahmini Geri Dönüş Süresi",
+            "min": 12,
+            "max": 22,
+            "unit": "Ay",
+            "display": "12 – 22 Ay"
+          }
+        },
+        "overviewAndMarketRationale": {
+          "technicalRole": "Taktik çok rotorlu İHA'lar, VTOL platformlar, ağır yük kargo/tarım dronları ve sabit kanatlı mini İHA'lar için prepreg karbon fiberden yüksek basınçlı sıcak kalıplama (compression molding) ile üretilen sabit/katlanabilir pervaneler ile yüksek rijitlikli karbon kol/iniş takımı yedek parçalarıdır.",
+          "whyThisProduct": "Dron eğitimlerinde, sert inişlerde, tozlu/taşlı arazide ve operasyonel uçuşlarda en sık kırılan ve değişen mekanik parça pervane ve kol setidir. Bir dron üreticisi sattığı her cihazın yanında mutlaka 2–4 yedek pervane seti verir. Kalıp yatırımı bir kez yapıldığında birim üretim maliyeti çok düşer ve kâr marjı %45'in üzerine çıkar."
+        },
+        "productionProfile": {
+          "coreMachines": "Hassas çelik pervane kalıplarını işlemek için 5 eksen CNC (ilk aşamada kalıplar dışarıda yaptırılabilir), sıcak plakalı çok gözlü hidrolik kompozit kürleme presleri (50–150 ton), prepreg karbon kesim makinesi (CNC bıçaklı kesici), derin dondurucu (-18°C prepreg saklama odası), CNC kenar tıraşlama ve göbek delik işleme tezgâhı, yüksek hassasiyetli statik ve dinamik pervane balans makinesi, çekme/eğilme ve devir/itki dayanım test düzeneği.",
+          "minFacilityArea": {
+            "minSqm": 350,
+            "maxSqm": 700,
+            "display": "350 – 700 m² (Toz kontrollü temiz serim odası + preshane + zımpara/balans odası)."
+          },
+          "criticalTeam": "1 Aerodinamik/Kompozit Mühendisi, 1 Üretim Mühendisi, 6–12 prepreg serim, pres ve balans teknisyeni.",
+          "productionFlow": [
+            "CNC bıçakla prepreg karbon katmanlarının kesimi",
+            "Isıtılmış çelik kalıba katmanlı serim ve iç köpük/çekirdek yerleştirme",
+            "Sıcak hidrolik preste kürleme (15–30 dk döngü)",
+            "CNC kenar çapak alma ve göbek işleme",
+            "Koruyucu UV/erozyon önleyici vernik",
+            "Hassas dinamik balans ayarı ve ağırlık eşleştirme",
+            "Çift (CW/CCW) set hâlinde paketleme"
+          ]
+        },
+        "financialScenario": {
+          "basis": "15–28 inç Taktik/Kargo Karbon Pervane Çifti veya Kol Seti Bazlı",
+          "currency": "USD",
+          "scenarios": [
+            {
+              "name": "Başlangıç (4–6 Kalıp)",
+              "monthlyUnits": 2000,
+              "unitCost": {
+                "min": 28,
+                "max": 38,
+                "display": "$28 – $38"
+              },
+              "unitSalePrice": {
+                "min": 50,
+                "max": 70,
+                "display": "$50 – $70"
+              },
+              "monthlyRevenue": {
+                "min": 100000,
+                "max": 140000,
+                "display": "$100.000 – $140.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 44000,
+                "max": 64000,
+                "display": "$44.000 – $64.000"
+              }
+            },
+            {
+              "name": "Orta Ölçek Seri",
+              "monthlyUnits": 7000,
+              "unitCost": {
+                "min": 23,
+                "max": 31,
+                "display": "$23 – $31"
+              },
+              "unitSalePrice": {
+                "min": 44,
+                "max": 60,
+                "display": "$44 – $60"
+              },
+              "monthlyRevenue": {
+                "min": 308000,
+                "max": 420000,
+                "display": "$308.000 – $420.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 147000,
+                "max": 203000,
+                "display": "$147.000 – $203.000"
+              }
+            },
+            {
+              "name": "Tam Kapasite İhracat",
+              "monthlyUnits": 20000,
+              "unitCost": {
+                "min": 19,
+                "max": 26,
+                "display": "$19 – $26"
+              },
+              "unitSalePrice": {
+                "min": 38,
+                "max": 52,
+                "display": "$38 – $52"
+              },
+              "monthlyRevenue": {
+                "min": 760000,
+                "max": 1040000,
+                "display": "$760.000 – $1.040.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 380000,
+                "max": 520000,
+                "display": "$380.000 – $520.000"
+              }
+            }
+          ]
+        },
+        "marketAndCompetition": {
+          "turkeyBuyers": "Baykar (mini/taktik VTOL), STM, Titra, DASAL, Zyrone Dynamics, Lentatek, Robit, yerli tarım/ilaçlama ve kargo dronu üreticileri.",
+          "globalMarketAndFirms": "ABD ve Avrupa NDAA uyumlu dron üreticileri (Mejzlik'in yüksek fiyatlı ve uzun terminli pervanelerine alternatif arayan sistem entegratörleri), Avrupa tarım ve endüstriyel denetim dronu üreticileri.",
+          "competitorsAndDifferentiation": "Ucuz Çin karbon pervaneleri (T-Motor vb.) ağırlık tutarsızlığı ve balans bozukluğu yüzünden titreşim yaratır; Çekya menşeli Mejzlik ise çok pahalıdır. Türkiye'de düşük akustik gürültülü (sessiz uçuş profilli), yüksek verimli ve %100 dinamik balans sertifikalı karbon pervane ailesi üreterek hem yerel pazara hem Avrupa/ABD'ye çok hızlı ihracat yapılabilir."
+        },
+        "certificationRisksRoadmap": {
+          "permitsAndStandards": "ISO 9001, AS9100 (havacılık pazarı için avantaj), malzeme izlenebilirliği (Japon Toray/Avrupa prepreg karbon sertifikaları), dinamik balans ve aşırı devir (overspeed) patlama testi.",
+          "keyRisks": "Kalıp tasarımında aerodinamik/titreşim hatası çıkması, prepreg hammaddenin soğuk zincir raf ömrü yönetimi, kalıp aşınması.",
+          "roadmap": [
+            {
+              "period": "Ay 1–3",
+              "description": "En çok talep gören 5–6 standart boyutta (ör. 15\", 18\", 22\", 28\", 32\") aerodinamik profil tasarımı ve çelik kalıp imalatı."
+            },
+            {
+              "period": "Ay 4–5",
+              "description": "Sıcak pres, soğuk oda ve dinamik balans cihazının kurulumu, ilk numune baskıları."
+            },
+            {
+              "period": "Ay 6–7",
+              "description": "İtki/verimlilik/akustik test raporlarının çıkarılması ve yerli İHA üreticileriyle uçuş denemeleri."
+            },
+            {
+              "period": "Ay 8–10",
+              "description": "Ürün gamına katlanabilir pervane ve standart karbon kol borularının eklenerek seri satışa geçilmesi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "13",
+      "slug": "robot-tutucu-parmak-kavrama-pedi",
+      "name": "Robot Tutucu Parmak Uçları, Kavrama Pedleri ve Modüler Aşınma Kitleri",
+      "imagePath": "/images/products/13-robot-tutucu-parmak-kavrama-pedi.jpeg",
+      "category": "Aşınan ve Ömürlü Yedek Parçalar",
+      "revenueModel": "Sürekli Aşınma / Yedek Parça",
+      "investmentScale": "Düşük Sermaye",
+      "estimateLabel": "Ön Fizibilite Tahmini",
+      "blocks": {
+        "kpi": {
+          "capex": {
+            "label": "Tahmini CAPEX (Sabit Yatırım)",
+            "min": 200000,
+            "max": 550000,
+            "currency": "USD",
+            "display": "$200.000 – $550.000"
+          },
+          "workingCapital6Months": {
+            "label": "İşletme Sermayesi (İlk 6 Ay)",
+            "min": 80000,
+            "max": 200000,
+            "currency": "USD",
+            "display": "$80.000 – $200.000"
+          },
+          "targetGrossMargin": {
+            "label": "Hedef Brüt Kâr Marjı",
+            "min": 40,
+            "max": 55,
+            "unit": "percent",
+            "display": "%40 – %55"
+          },
+          "monthlyCapacity": {
+            "label": "Aylık Seri Üretim Kapasitesi",
+            "min": 1500,
+            "max": 15000,
+            "unit": "set",
+            "display": "1.500 – 15.000 set"
+          },
+          "paybackPeriod": {
+            "label": "Tahmini Geri Dönüş Süresi",
+            "min": 10,
+            "max": 18,
+            "unit": "Ay",
+            "display": "10 – 18 Ay"
+          }
+        },
+        "overviewAndMarketRationale": {
+          "technicalRole": "Endüstriyel robot kolları (ABB, FANUC, KUKA, Yaskawa, Universal Robots), cobot'lar, mühimmat dolum/paketleme robotları ve bomba imha/İKA robotlarının uç efektörlerinde (gripper) yer alan; yüksek sürtünmeli, ısıya/yağa/kimyasala dayanıklı değiştirilebilir metal çeneler, elastomer kavrama pedleri, vakum vantuzları ve hızlı değiştirme parmak kitleridir.",
+          "whyThisProduct": "Bir fabrika robot kolu 10 yıl çalışır ama ucundaki kavrama pedi, parmak ucu veya vakum vantuzu günde binlerce döngü yaptığı için her 1–3 ayda bir aşınır ve yenilenir. Çok düşük makine sermayesi ile kurulabilir; savunma fabrikalarından otomotiv, beyaz eşya, gıda ve lojistik tesislerine kadar binlerce aktif robotun bulunduğu devasa bir yedek parça pazarına doğrudan satış yapılır."
+        },
+        "productionProfile": {
+          "coreMachines": "3 ve 5 eksen dik işleme CNC merkezleri (alüminyum/sertleştirilmiş çelik çene gövdeleri için), sıvı silikon (LSR) ve yüksek aşınma dayanımlı poliüretan/Viton kauçuk enjeksiyon ve döküm presleri, vulkanizasyon (metal-kauçuk yapıştırma) fırınları, endüstriyel yüksek mukavemetli kompozit/PA12 3D yazıcılar (özel hızlı prototip parmaklar için), yüzey sertleştirme/eloksal (dış kaynak veya mini hat), sürtünme katsayısı ve aşınma ömür test düzeneği.",
+          "minFacilityArea": {
+            "minSqm": 250,
+            "maxSqm": 500,
+            "display": "250 – 500 m² temiz imalat atölyesi."
+          },
+          "criticalTeam": "1 Mekatronik/Tasarım Mühendisi, 1 Polimer/Malzeme Mühendisi, 4–8 CNC ve elastomer kalıplama teknisyeni.",
+          "productionFlow": [
+            "Schunk/SMC/Zimmer/OnRobot uyumlu standart arayüzlü metal çenelerin CNC işlenmesi",
+            "Metal yüzey kumlama ve yapıştırma astarı",
+            "Özel formüllü yüksek sürtünmeli poliüretan, silikon veya Viton kavrama pedinin metale vulkanize/enjeksiyon kaplanması",
+            "Çapak temizliği ve Shore A sertlik/boyut kontrolü",
+            "Hızlı değiştirilebilir yedek kitler hâlinde paketleme"
+          ]
+        },
+        "financialScenario": {
+          "basis": "Standart CNC Çene + Aşınma Dayanımlı Kavrama Pedi / Vantuz Seti Bazlı",
+          "currency": "USD",
+          "unit": "set",
+          "scenarios": [
+            {
+              "name": "Atölye Başlangıç",
+              "monthlyUnits": 1500,
+              "unitCost": {
+                "min": 22,
+                "max": 30,
+                "display": "$22 – $30"
+              },
+              "unitSalePrice": {
+                "min": 42,
+                "max": 60,
+                "display": "$42 – $60"
+              },
+              "monthlyRevenue": {
+                "min": 63000,
+                "max": 90000,
+                "display": "$63.000 – $90.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 30000,
+                "max": 45000,
+                "display": "$30.000 – $45.000"
+              }
+            },
+            {
+              "name": "Orta Ölçek Seri",
+              "monthlyUnits": 5000,
+              "unitCost": {
+                "min": 18,
+                "max": 25,
+                "display": "$18 – $25"
+              },
+              "unitSalePrice": {
+                "min": 38,
+                "max": 52,
+                "display": "$38 – $52"
+              },
+              "monthlyRevenue": {
+                "min": 190000,
+                "max": 260000,
+                "display": "$190.000 – $260.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 100000,
+                "max": 135000,
+                "display": "$100.000 – $135.000"
+              }
+            },
+            {
+              "name": "Tam Kapasite İhracat",
+              "monthlyUnits": 15000,
+              "unitCost": {
+                "min": 15,
+                "max": 21,
+                "display": "$15 – $21"
+              },
+              "unitSalePrice": {
+                "min": 32,
+                "max": 45,
+                "display": "$32 – $45"
+              },
+              "monthlyRevenue": {
+                "min": 480000,
+                "max": 675000,
+                "display": "$480.000 – $675.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 255000,
+                "max": 360000,
+                "display": "$255.000 – $360.000"
+              }
+            }
+          ]
+        },
+        "marketAndCompetition": {
+          "turkeyBuyers": "Tüm robotik sistem entegratörleri (Altınay, Integro, Tezmaksan, Robokobi, Enelkon), otomotiv ana/yan sanayi fabrikaları (TOGG, Ford Otosan, Tofaş, Oyak Renault, Mercedes-Benz Türk), beyaz eşya devleri (Arçelik, Vestel, BSH), savunma mühimmat/otomasyon hatları ve EOD bomba imha robotu üreticileri (ASELSAN, Elektroland).",
+          "globalMarketAndFirms": "Avrupa otomotiv ve otomasyon bakım-onarım (MRO) distribütörleri, Schunk / Zimmer / Piab / Festo yedek parça muadili arayan endüstriyel fabrikalar ve e-ticaret B2B otomasyon platformları.",
+          "competitorsAndDifferentiation": "Avrupalı markaların (Schunk, Piab, Zimmer) orijinal yedek parmak ve pedleri çok pahalı ve teslimat süreleri 4–8 haftadır. Türkiye'deki fabrikalara %40–50 daha uygun fiyatlı, 48 saatte teslim edilen, yüksek aşınma ömürlü ve doğrudan orijinal tutuculara takılabilen yedek kitler sunmak çok hızlı müşteri sadakati yaratır; mikro ihracat yoluyla Avrupa'ya da kolayca satılabilir."
+        },
+        "certificationRisksRoadmap": {
+          "permitsAndStandards": "ISO 9001, gıda/ilaç hatları için FDA/EC1935 silikon sertifikası, elektronik/mühimmat hatları için ESD (antistatik) malzeme uygunluk raporu. Özel askeri izin gerektirmez; giriş bariyeri en düşük ürünlerden biridir.",
+          "keyRisks": "Çok fazla özel parça geometrisi (SKU çeşitliliği) nedeniyle kalıp ve stok karmaşası oluşması (çözüm: en yaygın 30–40 standart tutucu arayüzüne ve modüler geçmeli ped sistemine odaklanmak).",
+          "roadmap": [
+            {
+              "period": "Ay 1–2",
+              "description": "Piyasadaki en yaygın 20 endüstriyel tutucu modelinin (Schunk PGN-plus, Zimmer GPP, OnRobot, SMC vb.) bağlantı standartlarının kataloglanması, CNC ve kauçuk/poliüretan pres kurulumu."
+            },
+            {
+              "period": "Ay 3–4",
+              "description": "Standart yedek parmak, ESD ped, yağa dayanıklı ped ve ağır yük kavrama kitlerinin üretimi ve aşınma testleri."
+            },
+            {
+              "period": "Ay 5–6",
+              "description": "Türkiye'deki 50 büyük fabrika ve robotik entegratöre deneme kitleri göndererek yıllık bakım/yedek parça tedarik sözleşmeleri imzalanması."
+            },
+            {
+              "period": "Ay 7–9",
+              "description": "Online B2B konfigüratör ve Avrupa MRO distribütör ağı üzerinden ihracata açılım."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "14",
+      "slug": "hassas-capraz-makarali-rulman",
+      "name": "Hassas Rulmanlar ve Çapraz Makaralı Robot Eklem Yatakları",
+      "imagePath": "/images/products/14-hassas-capraz-makarali-rulman.jpeg",
+      "category": "Aşınan ve Ömürlü Yedek Parçalar",
+      "revenueModel": "Platform + Periyodik Bakım Yenileme",
+      "investmentScale": "Büyük Sermaye",
+      "estimateLabel": "Ön Fizibilite Tahmini",
+      "blocks": {
+        "kpi": {
+          "capex": {
+            "label": "Tahmini CAPEX (Sabit Yatırım)",
+            "min": 3500000,
+            "max": 7500000,
+            "currency": "USD",
+            "display": "$3.500.000 – $7.500.000"
+          },
+          "workingCapital6Months": {
+            "label": "İşletme Sermayesi (İlk 6 Ay)",
+            "min": 800000,
+            "max": 1800000,
+            "currency": "USD",
+            "display": "$800.000 – $1.800.000"
+          },
+          "targetGrossMargin": {
+            "label": "Hedef Brüt Kâr Marjı",
+            "min": 35,
+            "max": 50,
+            "unit": "percent",
+            "display": "%35 – %50"
+          },
+          "monthlyCapacity": {
+            "label": "Aylık Seri Üretim Kapasitesi",
+            "min": 1000,
+            "max": 10000,
+            "unit": "adet",
+            "display": "1.000 – 10.000 adet"
+          },
+          "paybackPeriod": {
+            "label": "Tahmini Geri Dönüş Süresi",
+            "min": 28,
+            "max": 42,
+            "unit": "Ay",
+            "display": "28 – 42 Ay"
+          }
+        },
+        "overviewAndMarketRationale": {
+          "technicalRole": "Endüstriyel ve insansı robot eklemlerinde, harmonik redüktör çıkışlarında, silah kulelerinde (UKSS), radar döner platformlarında ve elektro-optik gimballarda aynı anda radyal, eksenel ve devrilme momenti yüklerini sıfır boşlukla taşıyan yüksek hassasiyetli (P4/P2 sınıfı) çapraz makaralı (crossed roller) ve ince kesitli (thin-section) rulmanlardır.",
+          "whyThisProduct": "Standart sanayi rulmanlarının aksine bu sınıf tamamen Japonya (THK, IKO, NSK), Almanya (INA/Schaeffler) ve ABD (Kaydon) tekelindedir. Türkiye'de savunma ve robotik firmaları bu rulmanlar için 6–12 ay teslim süresi beklemekte ve birim başına yüzlerce dolar ödemektedir. Hem yeni üretilen her eklem/tarette hem de ağır çalışma saatleri sonrası bakım yenilemelerinde yüksek kârlı, stratejik bir ithal ikame fırsatıdır."
+        },
+        "productionProfile": {
+          "coreMachines": "Hassas CNC tornalar (ham bilezik işleme), kontrollü atmosferli sürekli sertleştirme ve kriyojenik (sıfır altı) ısıl işlem fırınları, ultra hassas iç/dış çap ve yüzey taşlama makineleri (mikron altı yuvarlaklık toleransı), kanal süperfinishing (honlama) makineleri, temiz oda (ISO Class 7) rulman montaj ve özel gres dolum hattı, yuvarlaklık (roundness) ölçüm cihazı (Talyrond sınıfı), yüzey pürüzlülük ve titreşim/gürültü (anderometer) test istasyonları, CMM ve metalografi laboratuvarı.",
+          "minFacilityArea": {
+            "minSqm": 1500,
+            "maxSqm": 2500,
+            "display": "1.500 – 2.500 m² (Sıcaklık sabitlenmiş hassas taşlama holü + ısıl işlem + temiz montaj odası)."
+          },
+          "criticalTeam": "2 Rulman/Mekanik Tasarım Mühendisi, 2 Metalurji/Isıl İşlem Mühendisi, 2 Metroloji/Kalite Mühendisi, 12–20 hassas taşlama ve montaj teknisyeni.",
+          "productionFlow": [
+            "Vakum gazı alınmış yüksek temizlikte rulman çeliği (100Cr6 / 52100 veya 440C paslanmaz) dövme/torna",
+            "Sertleştirme, kriyojenik stabilizasyon ve menevişleme",
+            "Kaba ve mikron altı hassas iç/dış/kanal taşlama",
+            "Süperfinishing ayna yüzey işleme",
+            "Ultrasonik temizlik",
+            "Silindirik makara ve kafes/ayırıcı seçmeli montajı (ön yükleme/preload ayarı)",
+            "Tork, salgı ve gürültü testi",
+            "Vakumlu koruyucu paketleme"
+          ]
+        },
+        "financialScenario": {
+          "basis": "Robot Eklemi / Taret / Gimbal için Çapraz Makaralı Rulman Karma Ortalama",
+          "currency": "USD",
+          "scenarios": [
+            {
+              "name": "Pilot Seri",
+              "monthlyUnits": 1000,
+              "unitCost": {
+                "min": 75,
+                "max": 105,
+                "display": "$75 – $105"
+              },
+              "unitSalePrice": {
+                "min": 135,
+                "max": 190,
+                "display": "$135 – $190"
+              },
+              "monthlyRevenue": {
+                "min": 135000,
+                "max": 190000,
+                "display": "$135.000 – $190.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 60000,
+                "max": 85000,
+                "display": "$60.000 – $85.000"
+              }
+            },
+            {
+              "name": "Orta Ölçek Seri",
+              "monthlyUnits": 4000,
+              "unitCost": {
+                "min": 62,
+                "max": 85,
+                "display": "$62 – $85"
+              },
+              "unitSalePrice": {
+                "min": 120,
+                "max": 165,
+                "display": "$120 – $165"
+              },
+              "monthlyRevenue": {
+                "min": 480000,
+                "max": 660000,
+                "display": "$480.000 – $660.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 232000,
+                "max": 320000,
+                "display": "$232.000 – $320.000"
+              }
+            },
+            {
+              "name": "Tam Kapasite İhracat",
+              "monthlyUnits": 10000,
+              "unitCost": {
+                "min": 52,
+                "max": 72,
+                "display": "$52 – $72"
+              },
+              "unitSalePrice": {
+                "min": 105,
+                "max": 145,
+                "display": "$105 – $145"
+              },
+              "monthlyRevenue": {
+                "min": 1050000,
+                "max": 1450000,
+                "display": "$1.050.000 – $1.450.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 530000,
+                "max": 730000,
+                "display": "$530.000 – $730.000"
+              }
+            }
+          ]
+        },
+        "marketAndCompetition": {
+          "turkeyBuyers": "ASELSAN (UKSS, radar, elektro-optik ASELFLIR), ILITRON, RMA Robotik, Duran Mekatronik, Altınay Savunma, Samsun Yurt Savunma (UNIROBOTICS), TUSAŞ, ROKETSAN, makine/CNC döner tabla üreticileri.",
+          "globalMarketAndFirms": "Avrupa ve ABD robotik/otomasyon üreticileri, Çin dışı hassas rulman arayan savunma ve havacılık alt yüklenicileri, medikal görüntüleme (CT/MRI döner gantry) cihaz üreticileri.",
+          "competitorsAndDifferentiation": "Türkiye'de ORS gibi büyük rulman üreticileri ağırlıklı olarak otomotiv ve standart bilyalı rulmanlara odaklanır; robotik ve savunmanın ihtiyaç duyduğu ince kesitli ve çapraz makaralı (CRB/RB/RU/RE serileri) niş segmentte yerli üretim boşluğu çok büyüktür. İlk aşamada hassas silindirik makaraları (roller) uzman Avrupalı/Japon tedarikçiden alıp bilezik işleme, taşlama, süperfinishing ve ön yüklemeli montajı içeride yapmak yatırım riskini ve süresini ciddi ölçüde azaltır."
+        },
+        "certificationRisksRoadmap": {
+          "permitsAndStandards": "ISO 9001, AS9100 (havacılık/savunma için), DIN 620 / ISO 492 P5–P4–P2 hassasiyet sınıfı metroloji belgeleri, malzeme ultrasonik temizlik raporları.",
+          "keyRisks": "Ultra hassas taşlama tezgâhlarının yüksek maliyeti ve teslim süresi (8–14 ay), mikron seviyesinde termal genleşme kontrolü, rulman çeliği metalurjik temizlik standardı.",
+          "roadmap": [
+            {
+              "period": "Ay 1–6",
+              "description": "En yüksek talep gören 10–15 çapraz makaralı ve ince kesitli kodun (RB/RU/CRBF serisi) seçimi, taşlama tezgâhları ve metroloji laboratuvarı siparişi."
+            },
+            {
+              "period": "Ay 7–14",
+              "description": "İklimlendirilmiş hassas taşlama holünün kurulumu, ısıl işlem süreç doğrulaması ve ilk P4 sınıfı prototiplerin üretimi."
+            },
+            {
+              "period": "Ay 15–20",
+              "description": "Hızlandırılmış ömür/yorulma (L10) testleri ve yerli savunma/robotik firmalarının platformlarında saha kalifikasyonu."
+            },
+            {
+              "period": "Ay 21–24",
+              "description": "Ana yüklenici onaylı tedarikçi listesine giriş ve seri üretim."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "15",
+      "slug": "emi-emc-conta-titresim-izolatoru",
+      "name": "EMI/EMC Contaları, Titreşim İzolatörleri ve Askeri IP68 Keçeler",
+      "imagePath": "/images/products/15-emi-emc-conta-titresim-izolatoru.jpeg",
+      "category": "Aşınan ve Ömürlü Yedek Parçalar",
+      "revenueModel": "Platform + Bakım Yenileme Sarfı",
+      "investmentScale": "Düşük-Orta Sermaye",
+      "estimateLabel": "Ön Fizibilite Tahmini",
+      "blocks": {
+        "kpi": {
+          "capex": {
+            "label": "Tahmini CAPEX (Sabit Yatırım)",
+            "min": 400000,
+            "max": 1000000,
+            "currency": "USD",
+            "display": "$400.000 – $1.000.000"
+          },
+          "workingCapital6Months": {
+            "label": "İşletme Sermayesi (İlk 6 Ay)",
+            "min": 150000,
+            "max": 350000,
+            "currency": "USD",
+            "display": "$150.000 – $350.000"
+          },
+          "targetGrossMargin": {
+            "label": "Hedef Brüt Kâr Marjı",
+            "min": 38,
+            "max": 52,
+            "unit": "percent",
+            "display": "%38 – %52"
+          },
+          "monthlyCapacity": {
+            "label": "Aylık Seri Üretim Kapasitesi",
+            "min": 15000,
+            "max": 150000,
+            "unit": "adet",
+            "display": "15.000 – 150.000 adet"
+          },
+          "paybackPeriod": {
+            "label": "Tahmini Geri Dönüş Süresi",
+            "min": 14,
+            "max": 22,
+            "unit": "Ay",
+            "display": "14 – 22 Ay"
+          }
+        },
+        "overviewAndMarketRationale": {
+          "technicalRole": "Radar, haberleşme, aviyonik, zırhlı araç ve İHA elektronik muhafazalarının elektromanyetik girişimden (EMI/EMC) korunmasını ve IP68 su/toz sızdırmazlığını sağlayan iletken elastomer (gümüş-alüminyum / nikel-grafit katkılı silikon veya florosilikon) contalar, metal örgü contalar ile hassas optik/elektronik birimleri şok ve titreşimden koruyan paslanmaz çelik tel halatlı (wire rope) ve elastomer titreşim izolatörleridir.",
+          "whyThisProduct": "Askeri elektronik kutusu bakım için her açıldığında veya belirli servis aralıklarında EMI contaları ve IP68 keçeler yenilenir; zırhlı araçlar, deniz platformları ve fabrika robotlarındaki titreşim takozları ise sıcaklık, yağ ve yorulma nedeniyle periyodik değişir. Fiziksel olarak çok küçük, hafif ve ihracatı kolay olan bu kalemlerde birim gram başına katma değer olağanüstü yüksektir (Parker Chomerics, Laird, Hutchinson gibi yabancı devler çok yüksek kâr marjlarıyla satmaktadır)."
+        },
+        "productionProfile": {
+          "coreMachines": "İletken elastomer karışım mikseri (two-roll mill), vakumlu kompresyon ve transfer kauçuk kalıplama presleri (50–200 ton), hassas silikon profil ekstrüzyon hattı, CNC lazer/su jeti/bıçaklı conta kesim makinesi (form-in-place dispensing robotu opsiyonel), paslanmaz tel halat sarım ve alüminyum bara sıkma presleri (wire rope izolatörler için), kürleme ve post-curing fırınları, hacimsel özdirenç (ohm-cm) ölçer, çekme-basma-kalıcı deformasyon test cihazları, temel titreşim sarsıcı (shaker) test düzeneği.",
+          "minFacilityArea": {
+            "minSqm": 400,
+            "maxSqm": 800,
+            "display": "400 – 800 m² (Temiz polimer hazırlama + pres/ekstrüzyon + kesim ve test alanı)."
+          },
+          "criticalTeam": "2 Polimer/Kimya Mühendisi, 1 Mekanik/Titreşim Analiz Mühendisi, 1 Kalite Mühendisi, 6–12 pres ve kesim operatörü.",
+          "productionFlow": [
+            "Silikon/florosilikon hamurunun iletken metal tozlarıyla (Ag/Al, Ni/C) homojen harmanlanması",
+            "Vakumlu kalıp presleme veya ekstrüzyon profil çekimi",
+            "Sıcak kürleme",
+            "Hassas CNC kesim veya tel halat izolatör mekanik montajı",
+            "Elektriksel iletkenlik, Shore A sertlik, çekme ve sızdırmazlık kalite testi",
+            "Lot numaralı antistatik paketleme"
+          ]
+        },
+        "financialScenario": {
+          "basis": "İletken EMI Conta, IP68 Keçe ve Tel Halat Titreşim İzolatörü Karma Ortalama",
+          "currency": "USD",
+          "scenarios": [
+            {
+              "name": "Atölye Başlangıç",
+              "monthlyUnits": 15000,
+              "unitCost": {
+                "min": 3.50,
+                "max": 5.00,
+                "display": "$3,50 – $5,00"
+              },
+              "unitSalePrice": {
+                "min": 6.50,
+                "max": 9.50,
+                "display": "$6,50 – $9,50"
+              },
+              "monthlyRevenue": {
+                "min": 97500,
+                "max": 142500,
+                "display": "$97.500 – $142.500"
+              },
+              "monthlyGrossProfit": {
+                "min": 45000,
+                "max": 67500,
+                "display": "$45.000 – $67.500"
+              }
+            },
+            {
+              "name": "Orta Ölçek Seri",
+              "monthlyUnits": 50000,
+              "unitCost": {
+                "min": 2.90,
+                "max": 4.20,
+                "display": "$2,90 – $4,20"
+              },
+              "unitSalePrice": {
+                "min": 5.80,
+                "max": 8.50,
+                "display": "$5,80 – $8,50"
+              },
+              "monthlyRevenue": {
+                "min": 290000,
+                "max": 425000,
+                "display": "$290.000 – $425.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 145000,
+                "max": 215000,
+                "display": "$145.000 – $215.000"
+              }
+            },
+            {
+              "name": "Tam Kapasite İhracat",
+              "monthlyUnits": 150000,
+              "unitCost": {
+                "min": 2.40,
+                "max": 3.50,
+                "display": "$2,40 – $3,50"
+              },
+              "unitSalePrice": {
+                "min": 5.00,
+                "max": 7.20,
+                "display": "$5,00 – $7,20"
+              },
+              "monthlyRevenue": {
+                "min": 750000,
+                "max": 1080000,
+                "display": "$750.000 – $1.080.000"
+              },
+              "monthlyGrossProfit": {
+                "min": 390000,
+                "max": 555000,
+                "display": "$390.000 – $555.000"
+              }
+            }
+          ]
+        },
+        "marketAndCompetition": {
+          "turkeyBuyers": "ASELSAN, TUSAŞ, Baykar, ROKETSAN, HAVELSAN, FNSS, Otokar, BMC, Nurol Makina, Karel, Meteksan Savunma, tüm savunma elektronik muhafaza ve CNC kutu üreticileri.",
+          "globalMarketAndFirms": "Avrupa savunma, havacılık, telekomünikasyon, demiryolu ve tıbbi cihaz üreticileri (Parker Chomerics, Laird, Stockwell Elastomerics ve Enidine/ITT ürünlerine daha kısa terminli ve uygun fiyatlı muadil arayan tedarikçiler).",
+          "competitorsAndDifferentiation": "Türkiye'de standart lastik/O-ring üreticisi çoktur; ancak MIL-DTL-83528 uyumlu gerçek iletken EMI/EMC silikon-florosilikon hamurunu yerli formüle edip test raporuyla satabilen üretici sayısı yok denecek kadar azdır. Ana yüklenicilerin çoğunluğu bu ürünleri yüksek bedeller ve 12–20 haftalık teslim süreleriyle yurt dışından ithal etmektedir."
+        },
+        "certificationRisksRoadmap": {
+          "permitsAndStandards": "ISO 9001, AS9100, MIL-DTL-83528 (İletken Elastomer EMI Conta standardı), MIL-STD-810 (tuz sisi, yakıt/kimyasal direnç, titreşim, şok), MIL-STD-461 ekranlama etkinliği (dB) doğrulama testleri.",
+          "keyRisks": "Gümüş kaplı alüminyum / nikel kaplı grafit iletken tozlarının ithalat maliyeti ve formülasyonda iletkenlik ile mekanik yırtılma dayanımı arasındaki dengenin tutturulması.",
+          "roadmap": [
+            {
+              "period": "Ay 1–3",
+              "description": "Polimer formülasyon Ar-Ge'si, iletken toz tedarikçilerinin belirlenmesi, vakumlu pres, ekstrüder ve CNC kesim kurulumu."
+            },
+            {
+              "period": "Ay 4–6",
+              "description": "MIL-DTL-83528 Tip A/B/C/L muadili standart levha/O-ring/profil contaların ve 5–6 standart tel halat izolatör modelinin üretimi."
+            },
+            {
+              "period": "Ay 7–9",
+              "description": "Akredite EMC laboratuvarında (ör. TÜBİTAK BİLGEM / üniversite) ekranlama (dB) ve titreşim sönümleme sertifika testlerinin alınması."
+            },
+            {
+              "period": "Ay 10–12",
+              "description": "ASELSAN/TUSAŞ/Baykar tedarikçi portalları ve CNC muhafaza alt yüklenicileri üzerinden seri siparişlere geçiş."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "validation": {
+    "allFiveProductsHaveSixStandardBlocks": true,
+    "allImagePathsMatchSlugPattern": true,
+    "imagePathPattern": "/images/products/<id>-<slug>.png",
+    "revenueAndPairedProfitArithmeticExact": true,
+    "workspaceUntouched": true,
+    "sourceInconsistenciesAndNotes": [
+      {
+        "severity": "warning",
+        "scope": "KPI Hedef Brüt Kâr Marjı vs. Senaryo Tablosu (Ürün 14)",
+        "detail": "Tüm 5 üründe (15 senaryo satırı) aylık ciro (adet × birim fiyat) ve aylık brüt kâr (eşleşmiş min–min ve max–max: adet × [satış − maliyet]) aritmetik olarak birebir tutarlıdır. Ürün 14 Tam Kapasite İhracat satırında türetilen brüt marj %50,5 / %50,3 ile KPI üst bandını (%35–%50) hafif aşmaktadır. Ürün 12 Tam Kapasite İhracat (%50,0 / %50,0 vs. KPI %35–%50) ve Ürün 15 Tam Kapasite İhracat alt sınırı (%52,0 / %51,4 vs. KPI %38–%52) tam üst sınırdadır."
+      },
+      {
+        "severity": "info",
+        "scope": "Gelir Modeli etiketleri (Paket 3 çeşitliliği)",
+        "detail": "Paket 3 kaynak etiketleri birebir korundu: 'Periyodik Yenileme / Sarf' (11, 12), 'Sürekli Aşınma / Yedek Parça' (13), 'Platform + Periyodik Bakım Yenileme' (14), 'Platform + Bakım Yenileme Sarfı' (15). Faz 4 filtre normalizasyonunda AGENTS.md bölüm 2/3A'daki 3 ana kategoriyle eşlenmelidir."
+      },
+      {
+        "severity": "info",
+        "scope": "Yatırım Ölçeği etiketleri vs. AGENTS.md filtreleri",
+        "detail": "Paket 3 etiketleri: 'Düşük Sermaye' (13), 'Düşük-Orta Sermaye' (11, 12, 15), 'Büyük Sermaye' (14). AGENTS.md bölüm 3A'daki 'Düşük / Orta / Büyük' filtreleri için Faz 4 eşlemesi netleştirilmelidir."
+      },
+      {
+        "severity": "info",
+        "scope": "Birimler ('paket', 'set', 'adet') ve Ürün 12 birim ifadesi",
+        "detail": "Ürün 11 kapasite birimi 'paket' (400 – 4.000 paket; financialScenario.unit: 'paket'), Ürün 13 birimi 'set' (1.500 – 15.000 set; financialScenario.unit: 'set'), diğerleri (12, 14, 15) 'adet'tir. Ürün 12 senaryo başlığı 'Karbon Pervane Çifti veya Kol Seti Bazlı' derken KPI ve tablo 'adet' kullanmaktadır (akış metninde 'Çift (CW/CCW) set hâlinde paketleme' geçer); Faz 4'te fiyatlama birimi netleştirilmelidir."
+      },
+      {
+        "severity": "info",
+        "scope": "KPI kart sayısı (5 vs 4)",
+        "detail": "paket-01.json ve paket-02.json ile tutarlı biçimde Paket 3'te de 5. KPI satırı olarak 'İşletme Sermayesi (İlk 6 Ay)' yer almaktadır; KPI bloğunda birebir korundu."
+      }
+    ]
+  }
+}

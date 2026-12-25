@@ -1,0 +1,1324 @@
+{
+  "meta": {
+    "title": "Savunma Sanayii ve Robotik Bayilik, Partnerlik ve İş Ekosistemi Veri Seti",
+    "dataDate": "Aralık 2026",
+    "totalPartners": 22,
+    "internationalCount": 12,
+    "domesticCount": 10,
+    "disclaimer": "Tüm başvuru ve duyuru adresleri ilgili firmaların resmi web sitelerinden doğrulanmıştır. Bayilik marjları, demo/stok şartları ve onay süreleri başvuru yapılan ülke ve döneme göre ilgili firma tarafından güncellenebilir."
+  },
+  "partners": [
+    {
+      "id": "ptr-01",
+      "slug": "universal-robots",
+      "name": "Universal Robots A/S",
+      "shortName": "Universal Robots",
+      "country": "Danimarka",
+      "city": "Odense (Küresel / TR Ofisi Mevcut)",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Cobot Distribütörlüğü, Sistem Entegratörü & UR+ Ekosistemi",
+      "whatTheyDo": "Endüstriyel kolaboratif robot (cobot) pazarının dünya lideridir (UR3e, UR5e, UR10e, UR20, UR30 serileri). Makine besleme, kaynak, paletleme, montaj ve kalite kontrol alanlarında insanla yan yana çalışan esnek robot kolları üretir.",
+      "whySeekingPartners": "Doğrudan fabrika satışı yapmak yerine 900'den fazla yerel distribütör ve sistem entegratörü üzerinden büyür. Ayrıca UR+ Marketplace kapsamında kendi robotlarına takılacak yeni tutucu (gripper), sensör ve mekanik aksesuar geliştiren donanım ortakları arar.",
+      "expectations": [
+        "Yerel sanayi müşterilerine demo, saha keşfi, entegrasyon ve satış sonrası teknik destek sunabilmek",
+        "UR+ donanım ortağı olunacaksa UR robotlarıyla mekanik, elektriksel ve yazılımsal (URCap) tam uyumlu ürün geliştirmek",
+        "Bölgesel yıllık satış/kurulum hedeflerine ve UR Academy sertifikasyon takvimine uymak",
+        "Müşteri sahasında ISO 10218 / ISO TS 15066 cobot güvenlik risk analizlerini doğru uygulamak"
+      ],
+      "qualificationCriteria": [
+        "Aktif mühendislik/otomasyon şirketi ve en az 2 sertifikalı robot/mekatronik mühendisi",
+        "Demo robot yatırımı veya uygulama geliştirme atölyesi (UR+ için test düzeneği)",
+        "UR Academy (Çekirdek ve İleri Seviye) teknik eğitimlerini tamamlama taahhüdü",
+        "Teknik dokümantasyon, CE uygunluğu ve satış sonrası yedek parça/servis organizasyonu"
+      ],
+      "constraintsAndRisks": [
+        "UR+ donanım ürünleri UR mühendislik laboratuvarından 'Test Completion Report' almadan onaylanmaz ve UR+ logosu kullanılamaz",
+        "Türkiye'de mevcut güçlü distribütör ağı bulunduğundan doğrudan ülke distribütörlüğü yerine 'Sistem Entegratörü' veya 'UR+ Uç Birim/Aksesuar Ortağı' olarak girmek çok daha gerçekçidir",
+        "Demo robot ve ilk stok alımı için başlangıç işletme sermayesi ($40K–$120K bandı) gerekir"
+      ],
+      "howToPartnerSummary": "Kendi üreteceğimiz robot tutucu parmak/ped kitlerini (13) ve mekanik aktarma/flanş setlerini (EK-04) UR+ ekosistemine sertifikalı aksesuar olarak sokmak veya savunma/otomotiv fabrikalarına anahtar teslim UR cobot hücresi kuran yetkili entegratör olmak en hızlı giriş yoludur.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Resmi Partner Portalı Başvurusu",
+          "details": "Partner tipi (Distribütör, Entegratör veya UR+ Geliştirici) ve hedef sektör bilgileriyle çevrimiçi form doldurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Bölgesel Kanal Yöneticisi Görüşmesi",
+          "details": "Türkiye/EMEA bölge yöneticisiyle teknik ekip, demo kapasitesi ve iş planı değerlendirilir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Eğitim & Laboratuvar Doğrulaması",
+          "details": "Mühendisler UR Academy sertifikasyonunu alır; UR+ ürünleri için teknik uyumluluk testi tamamlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Sözleşme & Ekosistem Yayını",
+          "details": "Partner anlaşması imzalanır, portal erişimi ve ortak pazarlama/lead yönlendirme açılır."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.universal-robots.com/",
+      "announcementSourceUrl": "https://www.universal-robots.com/partner/partner-program/",
+      "announcementSourceLabel": "Universal Robots Resmi Partner Programı",
+      "relatedProductIds": [
+        "13",
+        "14",
+        "17",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-02",
+      "slug": "mobile-industrial-robots-mir",
+      "name": "Mobile Industrial Robots (MiR)",
+      "shortName": "MiR",
+      "country": "Danimarka",
+      "city": "Odense",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "AMR Distribütör, Sistem Entegratörü & MiRGo Üst Modül Ortağı",
+      "whatTheyDo": "Fabrika içi lojistik, depo otomasyonu ve ağır yük taşıma (100 kg'dan 1.350 kg'a kadar) için otonom mobil robotlar (AMR) ve filo yönetim yazılımları (MiR Fleet) üreten küresel liderdir (Teradyne grubu).",
+      "whySeekingPartners": "Otonom fabrika içi lojistik hızla büyürken her tesise özel üst modül (konveyör, kaldırma aparatı, raf taşıyıcı) ve saha kurulumu gerekir. MiR bunu yerel distribütörler, entegratörler ve MiRGo donanım ortaklarıyla çözer.",
+      "expectations": [
+        "Müşteri fabrikasında Wi-Fi/haritalama, filo kurulumu ve ERP/WMS entegrasyonu yapabilme",
+        "MiRGo ortağı olunacaksa MiR AMR şasilerine tak-çalıştır uyumlu mekanik üst modül (raf, kanca, konveyör, aktarma mekanizması) üretmek",
+        "7/24 fabrika içi lojistik duruşlarına karşı hızlı yerel teknik servis ve yedek parça desteği vermek"
+      ],
+      "qualificationCriteria": [
+        "Endüstriyel otomasyon veya intralojistik projelerinde kanıtlanmış mühendislik ekibi",
+        "MiR Academy teknik ve satış sertifikasyonlarını tamamlayacak en az 2 yetkili personel",
+        "Demo AMR yatırımı ve müşteri sahasında pilot (PoC) yürütebilme finansal kapasitesi"
+      ],
+      "constraintsAndRisks": [
+        "Bölgesel distribütörlük ve entegratörlük yetkileri sertifikasyon yenileme ve yıllık satış/kurulum performansına bağlıdır",
+        "Üst modül (MiRGo) geliştirirken güvenlik standartlarına (ISO 3691-4) ve CE direktiflerine tam uyum zorunludur"
+      ],
+      "howToPartnerSummary": "Doğrudan AMR satışı/entegrasyonu yanında, kendi mekanik atölyemizde MiR şasileri için özel ağır yük kaldırma/aktarma üst modülleri (EK-04, 17, 20) tasarlayıp MiRGo kataloğuna girmek tüm dünyadaki MiR bayilerine ihracat kapısı açar.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Partner / MiRGo Başvuru Formu",
+          "details": "Şirket profili, hedef ülke ve iş birliği modeli (Distribütör, Entegratör veya MiRGo) seçilerek başvurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "EMEA Kanal Değerlendirmesi",
+          "details": "MiR bölge ekibiyle mevcut müşteri portföyü ve mühendislik altyapısı görüşülür."
+        },
+        {
+          "stepNumber": "03",
+          "title": "MiR Academy Sertifikasyonu",
+          "details": "Teknik ekip kurulum, güvenlik ve filo yönetimi eğitimlerini tamamlar."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Yetkilendirme ve Saha Projeleri",
+          "details": "Resmi partner statüsü aktif edilir ve müşteri proje yönlendirmeleri başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://mobile-industrial-robots.com/",
+      "announcementSourceUrl": "https://mobile-industrial-robots.com/contacts/become-a-partner",
+      "announcementSourceLabel": "MiR Resmi Partner Başvuru Sayfası",
+      "relatedProductIds": [
+        "17",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-03",
+      "slug": "abb-robotics",
+      "name": "ABB Robotics",
+      "shortName": "ABB Robotics",
+      "country": "İsviçre / İsveç",
+      "city": "Zürih / Västerås (TR Merkezi: İstanbul)",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Channel Partner & ABB Value Provider Programı",
+      "whatTheyDo": "Dünyanın en büyük endüstriyel robot kolu, cobot (GoFa, SWIFTI), AMR ve fabrika otomasyon sistemleri üreticilerinden biridir.",
+      "whySeekingPartners": "Otomotiv, savunma, metal işleme ve lojistik sektörlerinde müşteriye özel anahtar teslim robotik hücre kurulumlarını, saha mühendisliğini ve bakım servislerini sertifikalı yerel Value Provider ortakları üzerinden yürütür.",
+      "expectations": [
+        "Kaynak, makine besleme, montaj, taşlama veya paletleme gibi belirli bir uygulamada derin saha uzmanlığı",
+        "RobotStudio simülasyon yazılımı ile proje tekliflendirme ve çevrimdışı programlama yapabilme",
+        "ABB kalite, iş güvenliği ve servis seviyesi (SLA) standartlarını müşteri sahasında eksiksiz uygulama"
+      ],
+      "qualificationCriteria": [
+        "Kurumsal mühendislik yapısı, makine/elektrik tasarım ve pano/kablaj montaj kabiliyeti",
+        "ABB Robotics teknik eğitimlerinden geçmiş sertifikalı mühendis kadrosu",
+        "Mali yeterlilik ve yıllık ortak iş planı/hedef taahhüdü"
+      ],
+      "constraintsAndRisks": [
+        "Üst kademe olan 'ABB Value Provider' unvanı ve logosu ancak sıkı teknik denetim, referans proje değerlendirmesi ve periyodik eğitimlere katılım şartıyla verilir",
+        "İlk giriş genellikle 'Registered Partner' seviyesinden başlar; yetkinlik kanıtlandıkça kademe ve iskonto oranı artar"
+      ],
+      "howToPartnerSummary": "Önce Registered Partner olarak ABB Robotics Türkiye ile tanışıp savunma/metal işleme tesislerine CNC besleme ve taşlama hücreleri kurmak, bu hücrelerde kendi tutucu pedlerimizi (13) ve kablo demetlerimizi (20) standartlaştırmak güçlü bir iş modelidir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Channel Partner Başvurusu",
+          "details": "ABB Robotics resmi kanal partneri sayfasından şirket ve uzmanlık alanı kaydı yapılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Uygunluk ve Teknik Görüşme",
+          "details": "ABB Türkiye robotik kanal ekibiyle teknik kapasite ve hedef sektör görüşmesi yapılır."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Registered Partner & Eğitim",
+          "details": "Başlangıç partnerliği açılır; ekip RobotStudio ve saha kurulum eğitimlerini tamamlar."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Value Provider Denetimi",
+          "details": "Başarılı kurulumlar ve denetim sonrası yetkili ABB Value Provider sertifikası alınır."
+        }
+      ],
+      "officialWebsiteUrl": "https://new.abb.com/products/robotics",
+      "announcementSourceUrl": "https://www.abb.com/global/en/areas/robotics/channel-partners",
+      "announcementSourceLabel": "ABB Robotics Channel Partners Sayfası",
+      "relatedProductIds": [
+        "13",
+        "14",
+        "17",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-04",
+      "slug": "kuka-robotics",
+      "name": "KUKA Robotics (KUKA Deutschland GmbH)",
+      "shortName": "KUKA Robotics",
+      "country": "Almanya",
+      "city": "Augsburg (TR Ofisi: İstanbul)",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Resmi KUKA System Partner Programı",
+      "whatTheyDo": "Ağır yük endüstriyel robot kolları (KR serisi), hassas cobotlar (LBR iiwa / iisy) ve otonom mobil platformlar (KMP) üreten Alman robotik devidir.",
+      "whySeekingPartners": "Müşterilerden gelen anahtar teslim otomasyon taleplerini doğrudan kendi kurmak yerine, sektörel uzmanlığa sahip resmi KUKA System Partner ağına yönlendirir ve birlikte proje geliştirir.",
+      "expectations": [
+        "my.KUKA portalında güncel şirket profili, uzmanlık alanları ve müşteri başarı hikâyeleri yayınlamak",
+        "KUKA.Sim simülasyon yazılımı ile hücre tasarımı ve anahtar teslim mekanik/elektrik entegrasyon yapmak",
+        "Özel KUKA Partner Days, teknik eğitimler ve yeni ürün (iiQKA işletim sistemi) güncellemelerine katılmak"
+      ],
+      "qualificationCriteria": [
+        "Endüstriyel otomasyon/robotik entegrasyonunda yetkin mekanik, elektrik ve PLC/robot programlama ekibi",
+        "KUKA College resmi teknik eğitimlerini tamamlamış sertifikalı personel",
+        "Proje yönetimi, CE makine emniyeti ve saha servis organizasyonu"
+      ],
+      "constraintsAndRisks": [
+        "KUKA System Partner logosu, özel garanti uzatımları ve öncelikli müşteri yönlendirmesi (lead forwarding) yalnızca aktif proje hacmi ve kalite standartlarını koruyan ortaklara açık tutulur",
+        "Demo robot erişimi ve özel yazılım (KUKA.Sim / KUKA.Xpert) koşulları sözleşme seviyesine göre belirlenir"
+      ],
+      "howToPartnerSummary": "Ağır sanayi ve savunma metal işlemede (ör. 155mm gövde CNC besleme veya zırhlı araç kaynak/taşlama hücreleri) KUKA System Partner olarak konumlanmak, yüksek bütçeli anahtar teslim projelere doğrudan KUKA yönlendirmesiyle erişim sağlar.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "KUKA System Partner Kaydı",
+          "details": "kuka.com üzerinden resmi System Partner başvuru formu doldurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "KUKA Türkiye Teknik Değerlendirmesi",
+          "details": "Hedef sektörler, mühendislik kadrosu ve iş geliştirme planı görüşülür."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Eğitim ve Gelişim Planı",
+          "details": "KUKA College eğitimleri tamamlanır ve ortak gelişim planı oluşturulur."
+        },
+        {
+          "stepNumber": "04",
+          "title": "my.KUKA Partner Profili Yayını",
+          "details": "Resmi partner statüsü aktifleşir, proje talepleri öncelikli olarak yönlendirilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.kuka.com/",
+      "announcementSourceUrl": "https://www.kuka.com/en-de/industries/kuka-system-partners",
+      "announcementSourceLabel": "KUKA System Partner Programı Resmi Sayfası",
+      "relatedProductIds": [
+        "13",
+        "14",
+        "17",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-05",
+      "slug": "fanuc-robotics",
+      "name": "FANUC Corporation (FANUC Europe / Türkiye)",
+      "shortName": "FANUC",
+      "country": "Japonya",
+      "city": "Oshino / Lüksemburg (TR Merkezi: İstanbul)",
+      "region": "yurt-disi",
+      "sector": "otomasyon-karma",
+      "cooperationType": "Yetkili Sistem Entegratörü (ASI) & İş Ortakları Ağı",
+      "whatTheyDo": "Dünyanın en yüksek kurulu tabanına sahip endüstriyel robot, cobot (CRX serisi), CNC kontrol ünitesi ve ROBODRILL/ROBOSHOT makine üreticisidir.",
+      "whySeekingPartners": "CNC tezgâh yükleme-boşaltma, havacılık/savunma hassas işleme ve robotik montaj projelerini müşteriye özel entegre edecek Yetkili Sistem Entegratörleri (ASI / ACSI) ve üçüncü parti aksesuar ortakları (Device Partners) arar.",
+      "expectations": [
+        "FANUC robotları ve/veya CNC sistemleri için anahtar teslim otomasyon hücresi tasarlayıp devreye almak",
+        "ROBOGUIDE simülasyon yazılımı ile çevrim süresi ve fizibilite analizi sunmak",
+        "FANUC Akademi standartlarında teknik yeterlilik ve uzun vadeli müşteri memnuniyeti sağlamak"
+      ],
+      "qualificationCriteria": [
+        "Robotik veya CNC otomasyon alanında aktif mühendislik ve imalat atölyesi",
+        "FANUC Akademi sertifikalı programlama ve bakım mühendisleri",
+        "Mali güvenilirlik, sigorta ve endüstriyel güvenlik standartlarına uyum"
+      ],
+      "constraintsAndRisks": [
+        "Yetkili Sistem Entegratörü (ASI) unvanı için referans kurulumlar, teknik denetim ve belirli bir yıllık robot/CNC entegrasyon hacmi beklenir",
+        "FANUC standartları yüksek mühendislik disiplini gerektirir; satış odaklı değil çözüm odaklı firmaları kabul eder"
+      ],
+      "howToPartnerSummary": "Hem savunma CNC tezgâhlarına (5 eksen/torna) otomatik parça yükleyen robotik hücreler kurmak hem de CRX cobot serisi için mekanik tutucu/uç birim ortağı (Device Partner) olmak iki koldan yüksek sinerji üretir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "FANUC Türkiye / Bölge Teması",
+          "details": "Resmi entegratör ağı sayfası ve FANUC Türkiye üzerinden iş ortaklığı talebi iletilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Mühendislik ve Tesis İncelemesi",
+          "details": "Entegrasyon ekibi, atölye kapasitesi ve hedef sanayi kolları değerlendirilir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "FANUC Akademi Sertifikasyonu",
+          "details": "Ekip ROBOGUIDE, robot programlama ve güvenlik eğitimlerini tamamlar."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Yetkili Entegratör Onayı",
+          "details": "Partner sözleşmesi imzalanır ve FANUC İş Ortakları Ağı dizininde yer alınır."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.fanuc.eu/tr-tr",
+      "announcementSourceUrl": "https://www.fanucamerica.com/integrators",
+      "announcementSourceLabel": "FANUC Authorized System Integrator (ASI) Programı",
+      "relatedProductIds": [
+        "13",
+        "14",
+        "20",
+        "EK-01",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-06",
+      "slug": "onrobot",
+      "name": "OnRobot A/S",
+      "shortName": "OnRobot",
+      "country": "Danimarka",
+      "city": "Odense",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Global Distribütör & Uygulama Partneri",
+      "whatTheyDo": "Tüm büyük robot ve cobot markalarıyla (UR, ABB, KUKA, FANUC, Doosan vb.) tek arayüzden çalışan elektrikli/vakum tutucular, kuvvet-tork sensörleri ve uç birim (EOAT) donanımları üretir.",
+      "whySeekingPartners": "'Tek Durak Otomasyon (One-Stop-Shop)' yaklaşımıyla farklı ülkelerde fabrika müşterilerine hızlı demo, teknik satış ve kurulum desteği verecek yetkili yerel distribütörler ve entegratörler arar.",
+      "expectations": [
+        "Bölgedeki robot entegratörlerine ve son kullanıcı fabrikalara aktif teknik satış ve demo yapmak",
+        "OnRobot D:PLOY yazılım platformu ile hızlı devreye alma projeleri yürütmek",
+        "Düzenli satış pipeline paylaşımı ve temel satış sonrası teknik destek sunmak"
+      ],
+      "qualificationCriteria": [
+        "Endüstriyel otomasyon veya robotik sektöründe aktif ticari şirket",
+        "Mekanik/mekatronik teknik satış ve uygulama mühendisi",
+        "Demo kiti (tutucu/sensör seti) bulundurma ve müşteri ziyareti yapabilme kabiliyeti"
+      ],
+      "constraintsAndRisks": [
+        "Partner portal erişimi, bayi fiyat listeleri ve proje koruma mekanizması kurumsal onay sonrası açılır",
+        "Demo ekipman alımı ve bölgesel yıllık satış hedefi görüşmelerde netleştirilir"
+      ],
+      "howToPartnerSummary": "Robot tutucu bayiliği yaparken sahadaki fabrikaların en çok aşınan sarf ihtiyacı olan özel CNC çeneleri ve vulkanize kavrama pedlerini (13) kendi atölyemizde üreterek hem bayilik marjı hem de yüksek marjlı yerli yedek parça geliri elde edebiliriz.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Become a Partner Formu",
+          "details": "onrobot.com üzerinden şirket bilgileri ve hedef bölge ile başvuru yapılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Kanal Yöneticisi Görüşmesi",
+          "details": "Bölge satış yöneticisi ile pazar potansiyeli ve demo kiti kapsamı konuşulur."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Online Eğitim & Portal Açılışı",
+          "details": "Learn OnRobot platformunda teknik/satış eğitimleri tamamlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Yetkili Satış Başlangıcı",
+          "details": "Sözleşme sonrası bayi fiyatlarıyla tekliflendirme ve saha satışları başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://onrobot.com/",
+      "announcementSourceUrl": "https://onrobot.com/en/become-a-partner",
+      "announcementSourceLabel": "OnRobot Resmi Partner Başvuru Sayfası",
+      "relatedProductIds": [
+        "13",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-07",
+      "slug": "schunk",
+      "name": "SCHUNK SE & Co. KG",
+      "shortName": "SCHUNK",
+      "country": "Almanya",
+      "city": "Lauffen am Neckar (TR Ofisi: İstanbul)",
+      "region": "yurt-disi",
+      "sector": "otomasyon-karma",
+      "cooperationType": "Dağıtım Ortağı (DIS) & Robot PLUS Entegrasyon Partnerliği",
+      "whatTheyDo": "CNC takım/iş parçası bağlama sistemleri (5.400+ ürün), pnömatik/elektrikli robot tutucular (6.300+ ürün), lineer direkt eksenler ve insansı robot elleri (TACTILIA Robotics) alanında Alman teknoloji lideridir.",
+      "whySeekingPartners": "Hem savunma/havacılık CNC fabrikalarına sıfır noktalı bağlama (workholding) çözümleri ulaştırmak hem de Robot PLUS portföyü için yerel dağıtım ve otomasyon entegrasyon ağını genişletmek ister.",
+      "expectations": [
+        "CNC talaşlı imalat ve robotik otomasyon müşterilerine mühendislik danışmanlığıyla satış yapabilmek",
+        "SCHUNK DIS (Distribution Information System) portalı üzerinden sipariş ve teknik destek süreçlerini yönetmek",
+        "Yüksek Alman mühendislik standartlarında teknik teklif ve saha uygulaması sunmak"
+      ],
+      "qualificationCriteria": [
+        "Talaşlı imalat (CNC) veya robotik otomasyon alanında güçlü müşteri ağı ve teknik satış ekibi",
+        "Makine mühendisliği temelli uygulama desteği verebilecek kadro",
+        "Kurumsal finansal yeterlilik ve düzenli stok/sipariş disiplini"
+      ],
+      "constraintsAndRisks": [
+        "SCHUNK Türkiye doğrudan ofisle çalıştığı için bayilik/partnerlik şartları mevcut bölge dağılımına ve sektörel niş uzmanlığa (ör. savunma CNC bağlama veya robotik EOAT) göre seçici verilir",
+        "DIS dağıtım portalı erişimi yalnızca onaylı kurumsal dağıtım ortaklarına tanımlanır"
+      ],
+      "howToPartnerSummary": "Savunma sanayiinde 5 eksen CNC muhafaza (EK-01) ve tapa gövdesi (EK-05) üreten tesislere hem SCHUNK bağlama/tutucu sistemleri tedarik edip hem de aşınan özel çene/ped kitlerini (13) yerel olarak üretmek yüksek kârlı bir köprü oluşturur.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Kurumsal İş Ortaklığı Teması",
+          "details": "SCHUNK Türkiye ve global dağıtım ağı üzerinden şirket profili ve hedef niş iletilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Sektörel Yetkinlik Görüşmesi",
+          "details": "CNC bağlama veya Robot PLUS uç birim odağında teknik ve ticari değerlendirme yapılır."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Teknik Eğitim & DIS Erişimi",
+          "details": "Ürün mühendisliği eğitimleri tamamlanır ve DIS portal yetkisi tanımlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Ortak Müşteri Projeleri",
+          "details": "SCHUNK Engineering desteğiyle savunma/otomasyon projelerinde ortak teklif verilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://schunk.com/",
+      "announcementSourceUrl": "https://schunk.com/dis",
+      "announcementSourceLabel": "SCHUNK Distribution Information System (DIS)",
+      "relatedProductIds": [
+        "13",
+        "EK-01",
+        "EK-04",
+        "EK-05"
+      ]
+    },
+    {
+      "id": "ptr-08",
+      "slug": "boston-dynamics",
+      "name": "Boston Dynamics Inc.",
+      "shortName": "Boston Dynamics",
+      "country": "ABD",
+      "city": "Waltham, Massachusetts",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Certified Reseller, Integration, Technology & Service Partner",
+      "whatTheyDo": "Zorlu arazi, endüstriyel denetim, KBRN/bomba imha ve taktik keşif görevlerinde kullanılan dört ayaklı Spot robotu, Orbit filo yazılımı ve depo/insansı robot (Stretch, Atlas) sistemlerinin küresel öncüsüdür.",
+      "whySeekingPartners": "Spot robotunun enerji, savunma, tesis güvenliği ve ağır sanayide yaygınlaşması için yerel satış temsilcileri (Reseller), saha entegratörleri, sensör/faydalı yük geliştiren teknoloji ortakları ve bakım servis ortakları arar.",
+      "expectations": [
+        "Spot kurulum, Autowalk haritalama, Orbit filo yönetimi ve saha kurtarma operasyonlarında adanmış teknik ekip",
+        "Boston Dynamics University (BDU) eğitim müfredatını (Güvenlik, Otonom Denetim, Taktik Operasyonlar veya API/SDK) tamamlamak",
+        "Müşteri ortamına özel faydalı yük (kamera, LiDAR, gaz sensörü, tutucu) entegrasyonu yapabilmek"
+      ],
+      "qualificationCriteria": [
+        "Savunma, enerji, altyapı veya ağır sanayide güçlü B2B erişim ve kurumsal geçmiş",
+        "Python SDK / API ve saha robotiği konusunda yetkin mühendislik takımı",
+        "Demo Spot ünitesi (NFR — Not For Resale) yatırımı ve ABD ihracat kontrol (EAR) uyumu"
+      ],
+      "constraintsAndRisks": [
+        "ABD ihracat kontrol kuralları ve Boston Dynamics etik kullanım politikası (silahlandırma yasağı; yalnızca keşif, denetim, EOD/KBRN destek amaçlı kullanım) katı biçimde uygulanır",
+        "Giriş maliyeti (demo Spot + kol + eğitim) diğer robotik markalara göre yüksektir ($100K+)"
+      ],
+      "howToPartnerSummary": "Spot üzerine takılan mekanik faydalı yük montaj kitleri, IP68 kablaj/konnektör arayüzleri (19, 20) veya koruyucu muhafazalar (EK-01) geliştiren 'Technology Partner' veya enerji/sanayi denetim odaklı 'Certified Integration Partner' rolü en stratejik hedeftir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Resmi Partner Başvurusu",
+          "details": "bostondynamics.com/partners sayfasından partner tipi (Reseller, Integration, Technology, Service) seçilerek başvurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Ticari & Uyum İncelemesi",
+          "details": "Bölge satış ekibi ile hedef kullanım senaryoları ve ihracat/etik uyum kontrolü yapılır."
+        },
+        {
+          "stepNumber": "03",
+          "title": "BDU Eğitimi & NFR Demo",
+          "details": "Ekip Boston Dynamics University sertifikasyonunu alır ve demo ünite devreye alınır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Sertifikalı Partner Yayını",
+          "details": "Resmi partner dizininde yayınlanır ve bölgesel kurumsal projeler üstlenilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://bostondynamics.com/",
+      "announcementSourceUrl": "https://bostondynamics.com/partners/",
+      "announcementSourceLabel": "Boston Dynamics Resmi Partner Programı",
+      "relatedProductIds": [
+        "13",
+        "15",
+        "19",
+        "20",
+        "EK-01"
+      ]
+    },
+    {
+      "id": "ptr-09",
+      "slug": "elite-robots",
+      "name": "Elite Robots (EMEA Merkezi: Almanya)",
+      "shortName": "Elite Robots",
+      "country": "Çin / Almanya (EMEA)",
+      "city": "Suzhou / Neu-Ulm (Almanya)",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Cobot Distribütör, Sistem Entegratörü & OEM Partnerliği",
+      "whatTheyDo": "3 kg'dan 30 kg'a kadar taşıma kapasiteli, IP65/IP68 korumalı yeni nesil kolaboratif robotlar (CS ve EC serisi) üretir; 50'den fazla ülkede 20.000+ kurulu robot tabanına sahiptir.",
+      "whySeekingPartners": "Avrupa ve Türkiye'de Batılı cobot markalarına göre daha rekabetçi fiyatlı alternatif arayan fabrikalara ulaşmak için ülke distribütörleri, sistem entegratörleri ve kendi makinesine cobot gömen OEM ortakları arar.",
+      "expectations": [
+        "Distribütörler için bölgesel teknik satış ekibi, demo yetkinliği ve ilk hat servis/yedek parça desteği",
+        "Entegratörler için robotlu hücre tasarımı, PLC haberleşmesi ve saha devreye alma",
+        "OEM ortakları için kendi ürettikleri makine/ekipmana Elite cobot entegre edip paket satış yapma"
+      ],
+      "qualificationCriteria": [
+        "Aktif otomasyon/makine ticaret şirketi ve yetkin robot mühendisleri",
+        "EMEA (Almanya) ekibinin vereceği çevrimiçi veya yerinde FAE eğitimlerine katılım",
+        "Bölgesel pazarlama ve satış sonrası destek taahhüdü"
+      ],
+      "constraintsAndRisks": [
+        "Bölgesel yedek parça stoğu ve ilk müdahale servis sorumlulukları sözleşmeyle yazılı olarak tanımlanır",
+        "Çin menşeli donanım olduğu için NDAA kısıtı bulunan ABD/NATO doğrudan askeri projelerinde değil, sivil/endüstriyel fabrika ve yerli üretim hatlarında konumlandırılmalıdır"
+      ],
+      "howToPartnerSummary": "UR/ABB'ye kıyasla çok daha düşük giriş maliyetiyle cobot bayiliği/entegratörlüğü başlatmak, hızlı nakit akışı yaratırken kendi ürettiğimiz mekanik tutucu pedlerini (13) paket içinde satmak için ideal bir giriş basamağıdır.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Online Partner Başvurusu",
+          "details": "eliterobots.com/partner sayfasından iş birliği tipi (Distribütör/Entegratör/OEM) ve ülke seçilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "EMEA (Almanya) Ekibiyle Görüşme",
+          "details": "Bölge satış ve FAE ekibiyle ticari şartlar ve demo ünite koşulları netleştirilir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Teknik Eğitim & FAE Desteği",
+          "details": "Mühendislere çevrimiçi/yerinde programlama ve bakım eğitimi verilir."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Sözleşme & Bölgesel Satış",
+          "details": "Resmi yetki belgesiyle Türkiye ve çevre illerde satış ve entegrasyon başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.eliterobots.com/",
+      "announcementSourceUrl": "https://www.eliterobots.com/partner",
+      "announcementSourceLabel": "Elite Robots Resmi Partner Sayfası",
+      "relatedProductIds": [
+        "13",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-10",
+      "slug": "unitree-robotics",
+      "name": "Unitree Robotics",
+      "shortName": "Unitree Robotics",
+      "country": "Çin",
+      "city": "Hangzhou",
+      "region": "yurt-disi",
+      "sector": "robotik",
+      "cooperationType": "Global B2B Distribütör & Yetkili Satıcı Programı",
+      "whatTheyDo": "Dört ayaklı robot köpekler (Go2, B2, B2-W), insansı robotlar (G1, H1), robot kollar, yüksek torklu eklem motorları ve tutucular üreten dünyanın en hızlı büyüyen bacaklı robot üreticisidir.",
+      "whySeekingPartners": "Üniversiteler, Ar-Ge merkezleri, endüstriyel denetim firmaları ve ticari müşterilerden gelen yoğun küresel talebi yerel dilde, gümrük ve servis desteğiyle karşılayacak ülke distribütörleri kabul eder.",
+      "expectations": [
+        "Aktif B2B ticari şirket yapısı ve hedef ülkede net pazar/müşteri planı",
+        "Seçilen model konfigürasyonuna göre başlangıç deneme siparişi (MOQ) verebilme",
+        "Yerel ithalat, gümrükleme ve son kullanıcı teslim/temel eğitim süreçlerini üstlenme"
+      ],
+      "qualificationCriteria": [
+        "İthalat yetkisine sahip tüzel şirket (vergi levhası, şirket profili)",
+        "Robotik/elektronik donanım satışı ve temel teknik destek verebilecek ekip",
+        "Başlangıç deneme siparişi finansal kapasitesi"
+      ],
+      "constraintsAndRisks": [
+        "Münhasırlık (tek yetkili ülke bayiliği), garanti kapsamı ve yedek parça koşulları standart değil; satış hacmine göre yazılı sözleşmeyle belirlenir",
+        "Çin menşeli olduğu için kritik askeri tesisler yerine sivil sanayi denetimi, üniversite Ar-Ge, güvenlik devriyesi ve özel sektör projelerine satılmalıdır"
+      ],
+      "howToPartnerSummary": "Hızlı dönüş alınan (3 iş günü) ve giriş bariyeri en düşük küresel robot distribütörlüklerinden biridir; Türkiye'deki üniversiteler, teknoparklar ve sanayi tesisleri için çok hızlı nakit akışı oluşturabilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Distribütör Formu Gönderimi",
+          "details": "shop.unitree.com üzerindeki resmi distribütör başvuru formu doldurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "3 İş Günü İçinde Satış Dönüşü",
+          "details": "Unitree global satış ekibi (sales_global@unitree.cc) fiyat listesi ve MOQ şartlarını iletir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Deneme Siparişi & Sözleşme",
+          "details": "İlk parti demo/satış siparişi geçilir, garanti ve yedek parça şartları sözleşmeye bağlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Bölgesel Satış & Teknik Destek",
+          "details": "Kurumsal müşterilere teslimat ve üst modül/sensör entegrasyonuyla katma değerli satış yapılır."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.unitree.com/",
+      "announcementSourceUrl": "https://shop.unitree.com/pages/become-a-distributor",
+      "announcementSourceLabel": "Unitree Resmi Distribütör Başvuru Sayfası",
+      "relatedProductIds": [
+        "13",
+        "15",
+        "20"
+      ]
+    },
+    {
+      "id": "ptr-11",
+      "slug": "emesent",
+      "name": "Emesent Pty Ltd",
+      "shortName": "Emesent",
+      "country": "Avustralya",
+      "city": "Brisbane",
+      "region": "yurt-disi",
+      "sector": "otomasyon-karma",
+      "cooperationType": "3 Kademeli Yetkili Bayilik Programı (Referral / Targeted / Strategic)",
+      "whatTheyDo": "GPS sinyali olmayan (yer altı, tünel, kapalı bina, taktik saha) ortamlarda İHA ve kara robotlarına (Teledyne FLIR Defense, Boston Dynamics Spot vb.) takılan otonom 3D LiDAR haritalama ve navigasyon sistemi (Hovermap) üretir.",
+      "whySeekingPartners": "Savunma/güvenlik, madencilik, tünelcilik ve enerji sektörlerinde yerel saha demosu ve eğitim verebilecek sertifikalı bayilerle küresel satış ağını büyütür.",
+      "expectations": [
+        "Referral (Yönlendirme) kademesinde: Müşteri fırsatı kaydı (%10 komisyon, stok/demo şartı yok)",
+        "Targeted (Giriş Bayi) kademesinde: 1 sertifikalı satış personeli (ciro zorunluluğu yok, %10 taban + %10 proje kayıt indirimi = %20 marj)",
+        "Strategic (Stratejik Bayi) kademesinde: İş planı, 2 sertifikalı personel, 1 demo ünitesi ve yıllık $100K+ alım (%27 marj + $500K/$1M üstünde %2,5–%5 ek prim)"
+      ],
+      "qualificationCriteria": [
+        "Drone, robotik, haritalama veya savunma/madencilik saha ekipmanları satış deneyimi",
+        "GPS'siz ortam (kapalı alan/yer altı) uygulamalarını anlayabilecek teknik satış kabiliyeti",
+        "Emesent LMS çevrimiçi satış/teknik sertifikasyonunu tamamlamak (Targeted ve Strategic için)"
+      ],
+      "constraintsAndRisks": [
+        "Ek %10 proje koruma indiriminden yararlanmak için müşteri fırsatının teklif verilmeden önce Partner Portal'a kaydedilmesi zorunludur",
+        "Üst kademe (Strategic) marjları için demo ünite yatırımı ve yıllık minimum $100K alım kotası gerekir"
+      ],
+      "howToPartnerSummary": "Sektördeki en şeffaf bayilik modeline sahiptir: Sıfır stok ve sıfır demo maliyetiyle 'Referral' veya 'Targeted' kademesinden hemen başlayıp, ilk 1–2 savunma/madencilik satışı kapandıktan sonra kârla demo ünitesi alıp 'Strategic' (%27+ marj) seviyesine geçilebilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Çevrimiçi Bayilik Başvurusu",
+          "details": "emesent.com/reseller-application formunda hedef bölge, sektör ve saha deneyimi beyan edilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Kanal Yöneticisi Değerlendirmesi",
+          "details": "Hedeflenen başlangıç kademesi (Referral / Targeted / Strategic) belirlenir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Sözleşme & LMS Sertifikasyonu",
+          "details": "Bayilik sözleşmesi imzalanır ve çevrimiçi ürün eğitimi tamamlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Fırsat Kaydı & Satış",
+          "details": "Partner Portal üzerinden proje kaydı açılarak korumalı marjla teklif verilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.emesent.com/",
+      "announcementSourceUrl": "https://www.emesent.com/reseller-application",
+      "announcementSourceLabel": "Emesent Resmi Bayilik Başvuru Formu",
+      "relatedProductIds": [
+        "12",
+        "15",
+        "20",
+        "EK-01"
+      ]
+    },
+    {
+      "id": "ptr-12",
+      "slug": "festo-turkiye",
+      "name": "Festo SE & Co. KG (Festo Türkiye)",
+      "shortName": "Festo",
+      "country": "Almanya / Türkiye",
+      "city": "Esslingen / İstanbul (Tuzla)",
+      "region": "yurt-disi",
+      "sector": "otomasyon-karma",
+      "cooperationType": "Resmi Satış Ortağı (Official Partner) Programı",
+      "whatTheyDo": "Endüstriyel pnömatik, elektrikli lineer eksenler, valf adaları, robotik tutucular ve fabrika otomasyon bileşenlerinin dünya liderlerinden biridir.",
+      "whySeekingPartners": "Türkiye'deki tüm organize sanayi bölgelerinde (OSB) makine üreticilerine ve fabrikalara aynı gün ürün, stok ve teknik danışmanlık ulaştıracak güçlü resmi satış ortakları arar.",
+      "expectations": [
+        "Belirlenen sanayi bölgesinde aktif saha satışı, teknik ürün seçimi ve düzenli stok bulundurma",
+        "Festo kurumsal kimlik, müşteri memnuniyeti ve teknik danışmanlık standartlarına uyum",
+        "Yıllık ciro planı ve düzenli teknik ürün eğitimlerine katılım"
+      ],
+      "qualificationCriteria": [
+        "Endüstriyel otomasyon, pnömatik/hidrolik veya makine yedek parça ticaretinde kurumsal yapı",
+        "Müşteri sahasında teknik çözüm önerebilecek mühendis/tekniker satış kadrosu",
+        "Depo, lojistik ve ticari kredi/teminat yeterliliği"
+      ],
+      "constraintsAndRisks": [
+        "Resmi Satış Ortağı unvanı ve marka görünürlüğü sıkı kurumsal denetime tabidir",
+        "Büyük OSB'lerde halihazırda köklü Festo bayileri bulunduğu için yeni başvurularda bölgesel boşluk veya dikey sektör (savunma/robotik) uzmanlığı kanıtlanmalıdır"
+      ],
+      "howToPartnerSummary": "Özellikle İzmir ve Ege sanayi bölgesinde otomasyon/robotik fabrikalarına Festo bileşenleri tedarik ederken, yanına kendi ürettiğimiz mekanik aktarma setleri (EK-04), hidrolik filtreler (16) ve tutucu pedlerini (13) ekleyerek komple MRO tedarikçisine dönüşülebilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Resmi Satış Ortağı Başvurusu",
+          "details": "Festo Türkiye resmi web sitesindeki satış ortağı başvuru kanalından talep iletilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Bölgesel Pazar & Finansal İnceleme",
+          "details": "Hedef OSB kapsamı, depo kapasitesi ve ticari yeterlilik incelenir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Teknik Eğitim & Sözleşme",
+          "details": "Satış ekibi Festo ürün eğitimlerini tamamlar ve resmi ortaklık sözleşmesi imzalanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Stok & Saha Operasyonu",
+          "details": "Resmi ortak logosu ve fiyat koşullarıyla bölgesel satış başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.festo.com/tr/tr/",
+      "announcementSourceUrl": "https://www.festo.com/tr/tr/e/festo-hakkinda/satis-ortagi-olun-id_1847093",
+      "announcementSourceLabel": "Festo Türkiye Resmi Satış Ortağı Olun Sayfası",
+      "relatedProductIds": [
+        "13",
+        "16",
+        "17",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-13",
+      "slug": "milvus-robotics",
+      "name": "Milvus Robotics A.Ş.",
+      "shortName": "Milvus Robotics",
+      "country": "Türkiye",
+      "city": "İstanbul",
+      "region": "yurt-ici",
+      "sector": "robotik",
+      "cooperationType": "Yerli AMR Çözüm Ortağı & Partner Programı",
+      "whatTheyDo": "Fabrika içi lojistik ve depo otomasyonu için tamamen yerli tasarım otonom mobil robotlar (SEIT 100, SEIT 500, SEIT 1500 AMR serisi) ve filo yönetim yazılımı geliştirir ve ihraç eder.",
+      "whySeekingPartners": "Türkiye'nin farklı sanayi şehirlerinde ve yurt dışı pazarlarda (Avrupa/Orta Doğu) müşteri sahasında AMR keşfi, entegrasyonu ve satışını ölçeklendirecek çözüm ortakları arar.",
+      "expectations": [
+        "Sanayi fabrikalarına intralojistik/AMR çözümü sunabilecek satış ve teknik entegrasyon yetkinliği",
+        "Müşteri sahasında keşif, rota/iş akışı analizi ve devreye alma süreçlerine destek",
+        "Uzun vadeli bölgesel büyüme ve müşteri memnuniyeti odaklı iş birliği"
+      ],
+      "qualificationCriteria": [
+        "Endüstriyel otomasyon, robotik veya fabrika ekipmanları alanında aktif B2B şirket",
+        "Teknik satış ve temel saha desteği sağlayabilecek mühendislik kapasitesi",
+        "Hedef bölgede (ör. Ege/İzmir veya ihracat pazarları) aktif sanayi müşteri ağı"
+      ],
+      "constraintsAndRisks": [
+        "Bayi marjları, özel fiyatlandırma ve uzun vadeli teşvikler standart tablo yerine başvuru sonrası karşılıklı sözleşmeyle belirlenir",
+        "AMR projelerinde karar ve saha devreye alma süreci 3–6 ay sürebilir"
+      ],
+      "howToPartnerSummary": "Yerli AMR üreticisiyle hızlı iletişim ve Türkçe destek avantajı sayesinde düşük başlangıç maliyetiyle Ege/Anadolu fabrikalarına otonom taşıma projeleri satılabilir; ayrıca SEIT robotlarına özel mekanik üst taşıyıcı aparatlar ve kablo demetleri (20, EK-04) üretilebilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Partner Programı Başvurusu",
+          "details": "milvusrobotics.com/tr/partner-programi sayfasından veya sales@milvusrobotics.com üzerinden başvurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "İş Geliştirme Görüşmesi",
+          "details": "Hedef bölge, sanayi müşteri ağı ve teknik entegrasyon kapsamı görüşülür."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Ürün Eğitimi & Sözleşme",
+          "details": "SEIT AMR serisi ve filo yazılımı eğitimi alınır, ticari marj/teşvik sözleşmesi imzalanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Ortak Müşteri Ziyaretleri",
+          "details": "Milvus teknik ekibi desteğiyle ilk fabrika PoC ve satış projeleri yürütülür."
+        }
+      ],
+      "officialWebsiteUrl": "https://milvusrobotics.com/tr",
+      "announcementSourceUrl": "https://milvusrobotics.com/tr/partner-programi",
+      "announcementSourceLabel": "Milvus Robotics Resmi Partner Programı",
+      "relatedProductIds": [
+        "17",
+        "20",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-14",
+      "slug": "akinrobotics",
+      "name": "AKINROBOTICS (AKINSOFT Robot Fabrikası)",
+      "shortName": "AKINROBOTICS",
+      "country": "Türkiye",
+      "city": "Konya",
+      "region": "yurt-ici",
+      "sector": "robotik",
+      "cooperationType": "Resmi Robotik Bayilik & Kiralama Ağı",
+      "whatTheyDo": "Türkiye'nin ilk seri üretim robot fabrikalarından biridir; insansı robotlar (Mini ADA, ADA 7), servis/karşılama robotları, dört ayaklı robotlar (ARAT), UV-C dezenfeksiyon ve tarım robotları üretir.",
+      "whySeekingPartners": "Türkiye'nin tüm illerinde ve yurt dışında robotların kurumsal satışını, fuar/etkinlik kiralama operasyonlarını ve yerel tanıtımını yürütecek bayiler arar.",
+      "expectations": [
+        "Bölgesinde aktif kurumsal satış, pazarlama ve robot kiralama/etkinlik organizasyonu yapmak",
+        "AKINROBOTICS marka standartlarına uygun showroom veya tanıtım/demo kabiliyeti sunmak",
+        "Müşteri taleplerini merkeze doğru aktarıp ilk seviye kullanıcı desteği sağlamak"
+      ],
+      "qualificationCriteria": [
+        "Aktif ticari işletme (şahıs veya sermaye şirketi) ve temiz ticari sicil",
+        "Bölgesel satış/pazarlama tecrübesi ve kurumsal müşteri çevresi",
+        "Demo/bayilik giriş yatırımı için başlangıç sermayesi"
+      ],
+      "constraintsAndRisks": [
+        "Bayilik/franchise giriş şartları, demo robot alım zorunluluğu ve bölge koruması başvuru sonrası merkez değerlendirmesinde netleşir",
+        "Ürün portföyü ağır savunma/fabrika otomasyonundan çok hizmet, etkinlik, eğitim ve ticari robotik odaklıdır"
+      ],
+      "howToPartnerSummary": "Düşük bürokrasi ile hızlı açılabilen yerli robotik bayilik modelidir; ancak savunma/ağır sanayi yerine ticari kiralama, AVM/otel/fuar ve eğitim kurumları pazarında hızlı nakit çevirmek isteyen yatırımcılar için uygundur.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Online Bayilik Başvuru Formu",
+          "details": "akinrobotics.com/bayilik-basvuru-formu üzerinden il, şirket ve yatırım profili gönderilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Merkez Değerlendirme Görüşmesi",
+          "details": "Konya merkez ekibiyle bayilik koşulları, kiralama modeli ve marjlar görüşülür."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Sözleşme & Ürün Eğitimi",
+          "details": "Bayilik sözleşmesi imzalanır ve robot kullanımı/tanıtımı eğitimi alınır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Bölgesel Satış & Kiralama",
+          "details": "Yetkili bayi olarak bölgesel satış ve etkinlik kiralama operasyonları başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.akinrobotics.com/",
+      "announcementSourceUrl": "https://www.akinrobotics.com/bayilik-basvuru-formu",
+      "announcementSourceLabel": "AKINROBOTICS Resmi Bayilik Başvuru Formu",
+      "relatedProductIds": [
+        "13",
+        "20"
+      ]
+    },
+    {
+      "id": "ptr-15",
+      "slug": "altinay-savunma-robotik",
+      "name": "Altınay Savunma Teknolojileri A.Ş. / Altınay Robotik",
+      "shortName": "Altınay Savunma",
+      "country": "Türkiye",
+      "city": "İstanbul (Teknopark İstanbul / Tuzla)",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "Savunma & Havacılık Alt Sistem Tedarik / İş Ortaklığı",
+      "whatTheyDo": "Savunma, havacılık ve robotik alanında hareket kontrol sistemleri, insansız sistemler, kritik aktüatörler, silah taşıma/fırlatma sistemleri ve TAAC ortaklığıyla uçak/helikopter iniş takımı ve uçuş kontrol mekanizmaları geliştirir (AS9100D, Milli/NATO Gizli TGB ve NATO onaylı tedarikçi).",
+      "whySeekingPartners": "Hızla büyüyen yerli ve NATO ihracat projelerinde (hareket kontrol, aktüatör, insansız platform, havacılık mekanikleri) hassas talaşlı imalat, rulman/fren, kablaj ve mekanik alt montaj yapacak güvenilir yerli yan sanayi ortaklarına ihtiyaç duyar.",
+      "expectations": [
+        "AS9100 / ISO 9001 disiplininde yüksek hassasiyetli CNC gövde, dişli/mil ve mekanik parça üretimi",
+        "Lot izlenebilirliği, zamanında teslimat ve gizlilik anlaşmalarına (NDA) tam uyum",
+        "Prototip aşamasından seri üretime hızlı revizyon esnekliği"
+      ],
+      "qualificationCriteria": [
+        "Aktif üretim/mühendislik tesisi (5 eksen CNC, kablaj veya mekanik montaj yetkinliği)",
+        "ISO 9001 (AS9100D büyük avantaj), CMM ölçüm raporu sunabilme",
+        "Savunma sanayii gizlilik ve kalite denetiminden geçebilme"
+      ],
+      "constraintsAndRisks": [
+        "Açık bir 'bayilik' programı yoktur; iş birliği doğrudan onaylı alt yüklenicilik, fason hassas imalat ve proje bazlı çözüm ortaklığı şeklindedir",
+        "Havacılık/TAAC projelerinde (ARP 4754 / DO-160 / Part 21) tolerans ve dokümantasyon şartları yüksektir"
+      ],
+      "howToPartnerSummary": "Altınay'ın hareket kontrol ve robotik sistemleri bizim 14 (Çapraz Makaralı Rulman), 17 (Elektromanyetik Fren), 20 (Kablo Demeti) ve EK-01 (5 Eksen CNC Muhafaza) ürünlerimizle birebir örtüşür; doğrudan tedarikçi/alt yüklenici başvurusu yapılabilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Kurumsal Yetkinlik Dosyası İletimi",
+          "details": "altinaysavunma.com kurumsal iletişim/tedarik kanalı üzerinden makine parkuru ve kalite belgeleri paylaşılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "NDA ve Teknik İnceleme",
+          "details": "Gizlilik sözleşmesi sonrası satınalma ve mühendislik ekibiyle parça grubu eşleştirmesi yapılır."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Deneme Parçası (FAI)",
+          "details": "İlk numune üretimi ve CMM/test doğrulaması gerçekleştirilir."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Onaylı Alt Yüklenici Statüsü",
+          "details": "Savunma ve havacılık projelerinde düzenli alt bileşen tedarikine geçilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.altinaysavunma.com/",
+      "announcementSourceUrl": "https://www.altinaysavunma.com/",
+      "announcementSourceLabel": "Altınay Savunma Resmi Kurumsal Sayfası",
+      "relatedProductIds": [
+        "13",
+        "14",
+        "17",
+        "20",
+        "EK-01",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-16",
+      "slug": "dof-robotics",
+      "name": "DOF Robotics A.Ş.",
+      "shortName": "DOF Robotics",
+      "country": "Türkiye",
+      "city": "İstanbul (Yeşilköy İhtisas Serbest Bölgesi)",
+      "region": "yurt-ici",
+      "sector": "robotik",
+      "cooperationType": "Global Satış/Proje İş Ortaklığı & Mekanik Alt Tedarik",
+      "whatTheyDo": "6 kıtada 80'den fazla ülkede 500+ kurulumu bulunan, 6 eksenli hareketli robotik simülatörler, otonom sürüş platformları ve ileri mekatronik sistemler üreten halka açık Türk robotik teknoloji şirketidir (ABD, Hollanda, Çin ve Avustralya iştirakleriyle).",
+      "whySeekingPartners": "Küresel ihracat projelerinde (eğlence, eğitim ve profesyonel simülasyon) bölgesel satış/proje iş ortakları ile 6 eksenli hareket platformlarının mekanik aktarma, hidrolik/pnömatik, CNC gövde ve kablaj üretiminde yerli yan sanayi ortakları arar.",
+      "expectations": [
+        "Satış/proje ortakları için hedef ülkede kurumsal proje geliştirme ve kurulum koordinasyonu",
+        "Üretim tedarikçileri için yüksek yüklü 6-DOF hareket platformlarına uygun hassas mekanik aktarma, CNC ve kablo demeti kalitesi",
+        "Uluslararası CE/UL standartlarına ve ihracat teslim takvimlerine uyum"
+      ],
+      "qualificationCriteria": [
+        "Ticari şirket yapısı, proje ortaklığı için bölgesel ağ veya üretim ortaklığı için CNC/mekanik/kablaj tesisi",
+        "ISO 9001 kalite yönetimi ve zamanında teslimat disiplini",
+        "İhracat odaklı teknik dokümantasyon ve servis koordinasyonu"
+      ],
+      "constraintsAndRisks": [
+        "Klasik perakende bayilikten ziyade proje bazlı uluslararası çözüm ortaklığı veya mekanik/elektromekanik tedarikçilik modeli işler",
+        "Savunma değil ağırlıklı olarak sivil robotik/simülasyon ve mekatronik pazarına yöneliktir"
+      ],
+      "howToPartnerSummary": "Özellikle EK-04 (Robotik Mekanik Aktarma Setleri), 17 (Elektromanyetik Frenler) ve 20 (Kablo Demeti) üretimini kurarken savunma onaylarını beklemeden hızlı nakit akışı yaratabileceğimiz güçlü bir yerli ihracatçı ortaktır.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Resmi İş Birliği İletişimi",
+          "details": "dofrobotics.com/contact-us (info@dofrobotics.com) üzerinden proje ortaklığı veya tedarik yetkinlik dosyası gönderilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Ön Görüşme ve Kapsam",
+          "details": "İstanbul Serbest Bölge merkeziyle satış ortaklığı veya parça tedarik kapsamı netleştirilir."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Teknik / Ticari Değerlendirme",
+          "details": "Numune parça veya hedef proje fizibilitesi değerlendirilir."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Ortaklık Sözleşmesi",
+          "details": "Proje bazlı veya yıllık çerçeve tedarik/iş birliği anlaşması imzalanır."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.dofrobotics.com/",
+      "announcementSourceUrl": "https://www.dofrobotics.com/contact-us",
+      "announcementSourceLabel": "DOF Robotics Resmi Proje & İş Birliği İletişim Sayfası",
+      "relatedProductIds": [
+        "14",
+        "17",
+        "20",
+        "EK-03",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-17",
+      "slug": "aselsan-gucumuz-bir",
+      "name": "ASELSAN — Gücümüz Bir & Millileştirme Platformu",
+      "shortName": "ASELSAN",
+      "country": "Türkiye",
+      "city": "Ankara",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "Onaylı Tedarikçi & Millileştirme İş Birliği Programı",
+      "whatTheyDo": "Türkiye'nin en büyük savunma elektroniği, radar, hava savunma (Çelik Kubbe), elektro-optik ve UKSS ana yüklenicisidir ($30,7 milyar bakiye sipariş).",
+      "whySeekingPartners": "Yurt dışından tedarik edilen kritik alt bileşenleri (MIL-STD konnektör, EMI conta, çapraz makaralı rulman, 5 eksen RF muhafaza, kablo demeti) yerli sanayiye kazandırmak için açık millileştirme çağrıları yayınlar ve stratejik iş ortakları edinir.",
+      "expectations": [
+        "Millileştirilecek ürün için teknik ve finansal fizibilite raporu sunabilmek",
+        "AS9100 / AQAP 2110 / IPC-620 Class 3 kalite ve izlenebilirlik standartlarını sağlamak",
+        "ASELSAN iş etiği, bilgi güvenliği ve teslimat takvimi kurallarına tam uyum"
+      ],
+      "qualificationCriteria": [
+        "Aktif üretim veya mühendislik şirketi ve EYDEP (Endüstriyel Yetkinlik Değerlendirme) sürecine uygunluk",
+        "İlgili parça grubuna uygun makine parkuru ve CMM/test ölçüm altyapısı",
+        "Mali yeterlilik ve süreklilik (sürdürülebilir üretim kapasitesi)"
+      ],
+      "constraintsAndRisks": [
+        "Millileştirme başvuruları sektör temsilcileri ve 'ASELSAN Milli ve Yerli Ürün Geliştirme Kurulu' onayından geçer",
+        "Kalifikasyon, çevresel test (MIL-STD-810/461) ve ilk ürün onayı (FAI) 6–14 ay sürebilir; bu süreçte işletme sermayesi disiplini şarttır"
+      ],
+      "howToPartnerSummary": "Portalımızdaki en yüksek marjlı yerlileştirme fırsatlarını (15 EMI Conta, 19 MIL-STD Konnektör, 14 Rulman, EK-01 CNC Muhafaza ve 20 Kablo Demeti) doğrudan 'Gücümüz Bir' platformundaki açık millileştirme çağrılarıyla eşleştirerek sipariş garantili fabrika kurulumu hedeflenebilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Gücümüz Bir Portal Kaydı",
+          "details": "aselsan.com/tr/tedarik-zinciri üzerinden Tedarikçi Adayı veya Millileştirme Başvuru Formu doldurulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Ön Değerlendirme & Toplantı Daveti",
+          "details": "İlgili sektör temsilcisi teknik yeterliliği inceler ve fizibilite toplantısına davet eder."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Kurul Onayı & EYDEP Denetimi",
+          "details": "Milli ve Yerli Ürün Geliştirme Kurulu onayı ve saha kalite denetimi tamamlanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Prototip, Kalifikasyon & Çerçeve Sipariş",
+          "details": "İlk numune testlerden geçince onaylı tedarikçi listesine (AVL) girilerek seri üretime geçilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.aselsan.com/tr",
+      "announcementSourceUrl": "https://www.aselsan.com/tr/tedarik-zinciri",
+      "announcementSourceLabel": "ASELSAN Resmi Tedarik Zinciri ve Millileştirme Sayfası",
+      "relatedProductIds": [
+        "14",
+        "15",
+        "17",
+        "19",
+        "20",
+        "EK-01"
+      ]
+    },
+    {
+      "id": "ptr-18",
+      "slug": "roketsan-tedarik-zinciri",
+      "name": "ROKETSAN — Tedarik Zinciri Portalı",
+      "shortName": "ROKETSAN",
+      "country": "Türkiye",
+      "city": "Ankara (Elmadağ / Lalahan)",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "Aday & Onaylı Alt Yüklenici Programı",
+      "whatTheyDo": "Füzeler, topçu roketleri, akıllı İHA mühimmatları (MAM ailesi) ve hava savunma sistemleri üreten Türkiye'nin lider roket/füze şirketidir.",
+      "whySeekingPartners": "Hızla artan ihracat ve seri üretim hacmini karşılamak için roket gövde borusu, nozul, boş burun konisi, CNC muhafaza, taşıma konteyneri ve kablo demeti üretecek onaylı yerli alt yükleniciler arar.",
+      "expectations": [
+        "Eksiksiz yasal evraklar (Ticaret Sicil Gazetesi, imza sirküleri, vergi levhası, banka bilgileri) ile şeffaf başvuru",
+        "Savunma standartlarında (AQAP 2110 / AS9100) proses kontrolü ve %100 ölçüsel/NDT doğrulama",
+        "Yüksek gizlilik (TGB) ve sıfır hata disiplini"
+      ],
+      "qualificationCriteria": [
+        "Aktif vergi numarasına sahip kurumsal üretim veya mühendislik firması",
+        "ISO 9001 (kritik parçalarda AS9100 / AQAP 2110 ve TGB)",
+        "Kalite sistem denetiminden ve ilk kalifikasyon siparişinden başarıyla geçebilecek teknik altyapı"
+      ],
+      "constraintsAndRisks": [
+        "Portal kaydı doğrudan 'Onaylı Tedarikçi' yapmaz; yalnızca 'Aday Tedarikçi' statüsü kazandırır",
+        "İlk kalifikasyon siparişi ve kalite sistem denetimi başarıyla tamamlanmadan seri çerçeve sözleşme verilmez"
+      ],
+      "howToPartnerSummary": "Konteyner (10) ve 5 eksen CNC muhafaza (EK-01) gibi daha hızlı onay alınan kapı açıcı ürünlerle 'Onaylı Tedarikçi' statüsünü kazanıp, ardından roket borusu/nozul (08) ve boş burun konisi (EK-05) gibi yüksek hacimli sarf kalemlerine geçmek en güvenli yoldur.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Tedarik Zinciri Portalı Ön Kayıt",
+          "details": "tedarikzinciriportali.roketsan.com.tr üzerinden şirket ve resmi evrak kaydı yapılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Aday Tedarikçi Değerlendirmesi",
+          "details": "Satınalma ve mühendislik birimleri makine parkuru ve yetkinlik beyanını inceler."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Kalite Sistem Denetimi",
+          "details": "Tesis kalite denetimi ve gerekirse TGB/gizlilik süreci yürütülür."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Kalifikasyon Siparişi & Onay",
+          "details": "İlk kalifikasyon siparişi sıfır hatayla teslim edilerek Onaylı Tedarikçi olunur."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.roketsan.com.tr/",
+      "announcementSourceUrl": "https://tedarikzinciriportali.roketsan.com.tr/",
+      "announcementSourceLabel": "ROKETSAN Resmi Tedarik Zinciri Portalı",
+      "relatedProductIds": [
+        "08",
+        "10",
+        "19",
+        "20",
+        "EK-01",
+        "EK-05"
+      ]
+    },
+    {
+      "id": "ptr-19",
+      "slug": "tusas-yan-sanayi",
+      "name": "TUSAŞ (TAI) — Tedarikçi Portalı & Yardımcı Sanayi Programı",
+      "shortName": "TUSAŞ",
+      "country": "Türkiye",
+      "city": "Ankara (Kahramankazan)",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "Havacılık Yardımcı Sanayi & Alt Yüklenici Programı",
+      "whatTheyDo": "KAAN Milli Muharip Uçak, HÜRJET, GÖKBEY/ATAK helikopterleri, ANKA İHA ailesi ve Airbus/Boeing uçak yapısal parçalarını üreten Türkiye'nin havacılık devidir.",
+      "whySeekingPartners": "HÜRJET, GÖKBEY ve KAAN'ın seri üretim hatlarına geçişiyle birlikte 5 eksen CNC yapısal/aviyonik parça, özel havacılık bağlantı elemanı (NAS/MS), kablaj ve kompozit alt montaj işlerini sertifikalı yardımcı sanayi ağına devretmek ister.",
+      "expectations": [
+        "Potansiyel Alt Yüklenici Bilgi ve Kabiliyet Formu'nun eksiksiz doldurulması",
+        "AS9100 Rev D havacılık kalite yönetim sistemi ve tam lot/eriyik izlenebilirliği",
+        "AS9102 standardında İlk Ürün Muayene (FAI) dosyası hazırlayabilme"
+      ],
+      "qualificationCriteria": [
+        "Hassas 5 eksen CNC, özel bağlantı elemanı, kablaj veya özel proses (kaplama/NDT) üretim altyapısı",
+        "AS9100 Rev D belgesi (özel proseslerde NADCAP uyumu)",
+        "İklim kontrollü CMM ölçüm ve dijital kalite kayıt sistemi"
+      ],
+      "constraintsAndRisks": [
+        "Havacılık toleransları ve denetim süreci savunma sektörünün en katı seviyesindedir (9–18 ay)",
+        "TEI (TUSAŞ Motor Sanayii) için ayrı bir tedarikçi ön kayıt portalı (supplierportal.tei.com.tr) bulunur"
+      ],
+      "howToPartnerSummary": "TUSAŞ Yardımcı Sanayi programına girmek yüksek disiplin ister; ancak onay alındığında sadece yerli platformlara değil Airbus/Boeing gibi küresel sivil havacılık tedarik zincirine de doğrudan referans kapısı açar.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Tedarikçi Portalı & Kabiliyet Formu",
+          "details": "tusas.com Yardımcı Sanayi sayfasındaki kabiliyet formu doldurulur ve Tedarikçi Portalı kaydı açılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Yetkinlik ve Saha Denetimi",
+          "details": "TUSAŞ kalite ve üretim mühendisleri tesisi ve AS9100 süreçlerini denetler."
+        },
+        {
+          "stepNumber": "03",
+          "title": "İlk Ürün Muayenesi (AS9102 FAI)",
+          "details": "Deneme parçası üretilir ve tüm boyutsal/malzeme raporlarıyla onaylanır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Yardımcı Sanayi Sözleşmesi",
+          "details": "HÜRJET, GÖKBEY veya aerostructures iş paketlerinde seri üretim başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.tusas.com/",
+      "announcementSourceUrl": "https://www.tusas.com/kurumsal/tedarik-musteri/tedarikci-portali",
+      "announcementSourceLabel": "TUSAŞ Resmi Tedarikçi Portalı",
+      "relatedProductIds": [
+        "15",
+        "18",
+        "19",
+        "20",
+        "EK-01",
+        "EK-02"
+      ]
+    },
+    {
+      "id": "ptr-20",
+      "slug": "stm-step-tedarikci",
+      "name": "STM Savunma — STEP Tedarikçi Portalı & İş Ekosistemi",
+      "shortName": "STM",
+      "country": "Türkiye",
+      "city": "Ankara",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "STEP Tedarikçi & Taktik İHA / Denizcilik İş Ekosistemi",
+      "whatTheyDo": "KARGU, ALPAGU ve BOYGA taktik vurucu İHA sistemleri ile MİLGEM/İSTİF sınıfı savaş gemileri ve denizaltı modernizasyonu projelerinin lider mühendislik firmasıdır.",
+      "whySeekingPartners": "10'dan fazla ülkeye ihraç edilen taktik kamikaze İHA'larda tek kullanımlık sarf bileşenleri (BLDC motor, karbon pervane, kablo demeti, CNC muhafaza) ve gemi projelerinde alt sistem tedariki için çevik yerli iş ortakları arar.",
+      "expectations": [
+        "Taktik İHA bileşenlerinde Çin dışı (NDAA uyumlu) menşe ve hızlı seri lot teslimatı",
+        "Proje bazlı mühendislik revizyonlarına hızlı uyum ve test desteği",
+        "ISO 9001 / AQAP 2110 kalite ve gizlilik standartlarına uyum"
+      ],
+      "qualificationCriteria": [
+        "STEP Tedarikçi Portalı'nda eksiksiz şirket, referans ve kapasite kaydı",
+        "Taktik İHA mekanik/elektromekanik veya deniz platformu standartlarında üretim yetkinliği",
+        "Teslimat takvimine ve kalite kabul testlerine (itki, balans, Hi-Pot) uygunluk"
+      ],
+      "constraintsAndRisks": [
+        "Taktik İHA ihalelerinde birim fiyat rekabeti ve hızlı teslimat (kısa termin) belirleyicidir",
+        "Askeri denizcilik projelerinde ise tuz sisi, titreşim ve MIL-STD sertifikasyon gereksinimleri devreye girer"
+      ],
+      "howToPartnerSummary": "Taktik İHA ekosistemi (06 BLDC Motor, 12 Karbon Pervane, 20 Kablo Demeti) savunma sanayiine giriş bariyeri en düşük ve onay süresi en kısa (3–7 ay) kulvardır; STM STEP portalı bu giriş için en hızlı kapılardan biridir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "STEP Portal Kaydı",
+          "details": "stm.com.tr/tr/tedarikci-portali üzerinden firma profili ve ürün/hizmet kategorileri girilir."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Taktik İHA / Proje Eşleştirmesi",
+          "details": "İlgili satınalma ve mühendislik ekipleri uygun iş paketleri için teklif (RFQ) açar."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Numune & Uçuş/Saha Testi",
+          "details": "Motor, pervane veya kablaj numuneleri platform üzerinde test edilir."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Seri Lot Sözleşmesi",
+          "details": "İhracat ve TSK teslimatlarıyla paralel düzenli siparişlere geçilir."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.stm.com.tr/tr",
+      "announcementSourceUrl": "https://www.stm.com.tr/tr/tedarikci-portali",
+      "announcementSourceLabel": "STM STEP Resmi Tedarikçi Portalı",
+      "relatedProductIds": [
+        "06",
+        "12",
+        "15",
+        "19",
+        "20",
+        "EK-01"
+      ]
+    },
+    {
+      "id": "ptr-21",
+      "slug": "havelsan-iseko",
+      "name": "HAVELSAN — İş Ekosistemi Portalı (İSEKO)",
+      "shortName": "HAVELSAN",
+      "country": "Türkiye",
+      "city": "Ankara",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "İSEKO İş Ekosistemi & Otonom Sistemler (İKA/SİDA) Ortaklığı",
+      "whatTheyDo": "Komuta kontrol, simülatörler, siber güvenlik, insansız kara araçları (BARKAN İKA), insansız deniz araçları (SANCAR SİDA) ve sürü otonomisi geliştiren ana savunma şirketidir.",
+      "whySeekingPartners": "İSEKO iş ekosistemi çatısı altında hem yazılım/simülasyon hem de BARKAN/SANCAR gibi insansız platformların mekanik şasi, CNC muhafaza, kablaj, EMI conta ve alt sistem üretiminde yerli iş ortaklarıyla çalışır.",
+      "expectations": [
+        "İSEKO portalı üzerinden yetkinlik, referans ve kalite belgelerinin güncel tutulması",
+        "İnsansız araç ve simülatör projelerinde yüksek güvenilirlikli mekanik/kablaj/muhafaza tedariki",
+        "Savunma bilgi güvenliği ve kalite denetim kurallarına uyum"
+      ],
+      "qualificationCriteria": [
+        "Aktif teknoloji, mühendislik veya sanayi üretim şirketi",
+        "ISO 9001 (donanım/entegrasyon işlerinde AQAP / IPC-620 / AS9100 avantajı)",
+        "İSEKO değerlendirme kriterlerini karşılayan teknik ekip ve mali yapı"
+      ],
+      "constraintsAndRisks": [
+        "HAVELSAN ağırlıklı olarak yazılım ve sistem entegrasyonu odaklıdır; fiziksel üretim tedarik fırsatları özellikle BARKAN İKA, SANCAR SİDA ve simülatör donanım paketlerinde yoğunlaşır"
+      ],
+      "howToPartnerSummary": "Otonom kara/deniz araçları (İKA/SİDA) ve simülatör kabinleri için 5 eksen CNC muhafaza (EK-01), EMI conta/izolatör (15), MIL-STD konnektör (19) ve kablo demeti (20) tedarikiyle İSEKO ekosistemine giriş yapılabilir.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "İSEKO Portal Başvurusu",
+          "details": "iseko.havelsan.com.tr adresinden iş ortağı aday kaydı oluşturulur."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Yetkinlik Sınıflandırması",
+          "details": "Firma donanım, mekanik, kablaj veya entegrasyon uzmanlık gruplarına atanır."
+        },
+        {
+          "stepNumber": "03",
+          "title": "İhale ve Proje Davetleri",
+          "details": "Uygun İKA/SİDA ve simülatör alt iş paketleri için teklif çağrısı alınır."
+        },
+        {
+          "stepNumber": "04",
+          "title": "İş Ortaklığı & Teslimat",
+          "details": "Seçilen projelerde sözleşme imzalanarak teslimat ve kabul süreci yürütülür."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.havelsan.com.tr/",
+      "announcementSourceUrl": "https://iseko.havelsan.com.tr/",
+      "announcementSourceLabel": "HAVELSAN İSEKO Resmi İş Ekosistemi Portalı",
+      "relatedProductIds": [
+        "15",
+        "19",
+        "20",
+        "EK-01",
+        "EK-04"
+      ]
+    },
+    {
+      "id": "ptr-22",
+      "slug": "otokar-tedarikci",
+      "name": "Otokar Otomotiv ve Savunma Sanayi A.Ş.",
+      "shortName": "Otokar",
+      "country": "Türkiye",
+      "city": "Sakarya (Arifiye)",
+      "region": "yurt-ici",
+      "sector": "savunma",
+      "cooperationType": "Zırhlı Kara Araçları Tedarikçi & Alt Yüklenici Ağı",
+      "whatTheyDo": "COBRA II, ARMA 6x6/8x8, TULPAR zırhlı muharebe araçları ve AKREP II gibi taktik kara araçlarını geliştirip 40'tan fazla ülkeye ihraç eden Koç Holding savunma şirketidir (Romanya başta olmak üzere Avrupa'da büyük kontratlar yürütmektedir).",
+      "whySeekingPartners": "Avrupa ve NATO ülkelerine yönelik rekor zırhlı araç ihracat teslimatları (ör. Romanya COBRA II programı) nedeniyle hidrolik silindir/valf bloğu, yüksek basınçlı filtre, balistik panel, kablo demeti, EMI conta ve özel bağlantı elemanlarında yerli yan sanayi kapasitesini büyütmektedir.",
+      "expectations": [
+        "Otomotiv ve savunma seri üretim disiplininde (IATF 16949 / ISO 9001 / AQAP) sıfır hatalı zamanında teslimat",
+        "Araç ömür döngüsü boyunca (15–20 yıl) yedek parça ve bakım-idame sürekliliği",
+        "Maliyet rekabetçiliği ve esnek lot üretimi"
+      ],
+      "qualificationCriteria": [
+        "Tedarikçi Başvuru Portalı üzerinden eksiksiz şirket, kalite belgesi ve kapasite beyanı",
+        "ISO 9001 (tercihen IATF 16949 veya AQAP 2110)",
+        "Hidrolik basınç, filtrasyon (ISO 16889), balistik (STANAG 4569) veya kablaj test raporu sunabilme"
+      ],
+      "constraintsAndRisks": [
+        "Koç Topluluğu satınalma süreçlerinde fiyat disiplini, kalite denetimi ve teslimat performansı (PPM hata oranı) çok yakından takip edilir",
+        "Seri üretim öncesi araç üstü saha ve ömür testlerinden geçiş zorunludur"
+      ],
+      "howToPartnerSummary": "Kara araçlarında ithal edilen yüksek basınçlı hidrolik filtreler (16), hidrolik silindir/valf blokları (EK-03), balistik koruma plakaları (18) ve kablo demetleri (20) ile Otokar tedarik zincirine girmek hem yeni araç üretimi hem de 40+ ülkedeki filoların yedek parça pazarına erişim sağlar.",
+      "applicationSteps": [
+        {
+          "stepNumber": "01",
+          "title": "Otokar Tedarikçi Portalı Kaydı",
+          "details": "otokar.com.tr tedarikçi başvuru portalından şirket ve üretim kabiliyeti kaydı yapılır."
+        },
+        {
+          "stepNumber": "02",
+          "title": "Satınalma & Kalite Ön İncelemesi",
+          "details": "İlgili emtia yöneticisi (hidrolik, elektrik, zırh, mekanik) teknik yeterliliği inceler."
+        },
+        {
+          "stepNumber": "03",
+          "title": "Tesis Denetimi & Numune (PPAP/FAI)",
+          "details": "Tesis denetimi sonrası ilk numune parçalar basınç/araç üstü testlerden geçirilir."
+        },
+        {
+          "stepNumber": "04",
+          "title": "Seri Tedarik & Yedek Parça",
+          "details": "Onaylı tedarikçi olarak COBRA II / ARMA / TULPAR üretim ve bakım hatlarına sevkiyat başlar."
+        }
+      ],
+      "officialWebsiteUrl": "https://www.otokar.com.tr/",
+      "announcementSourceUrl": "https://www.otokar.com.tr/tedarikci-basvuru/tedarikci-basvuru-portali",
+      "announcementSourceLabel": "Otokar Resmi Tedarikçi Başvuru Portalı",
+      "relatedProductIds": [
+        "15",
+        "16",
+        "18",
+        "19",
+        "20",
+        "EK-02",
+        "EK-03"
+      ]
+    }
+  ]
+}
