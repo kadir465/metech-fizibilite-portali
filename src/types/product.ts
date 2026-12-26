@@ -57,6 +57,14 @@ export interface MarketAnalysis {
   competitorsAndDifferentiation: string;
 }
 
+export interface CustomerPriority {
+  phase1Label: string;
+  phase1Buyers: string[];
+  phase2Label: string;
+  phase2Buyers: string[];
+  rationale: string;
+}
+
 export interface RoadmapStep {
   phase: string;
   title: string;
@@ -135,4 +143,7 @@ export interface Product {
   market: MarketAnalysis;
   compliance: ComplianceAndRoadmap;
   serialProductionCosts?: SerialProductionCosts;
+  approvalLeadTime?: string;
+  financialAssumptions?: string;
+  customerPriority?: CustomerPriority;
 }

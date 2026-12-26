@@ -31,8 +31,8 @@
           "max": 3000000
         },
         "grossMarginPct": {
-          "min": 28,
-          "max": 40
+          "min": 24,
+          "max": 34
         },
         "monthlyCapacity": {
           "min": 2000,
@@ -40,8 +40,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 24,
-          "max": 36
+          "min": 26,
+          "max": 40
         }
       },
       "technicalRole": "Topçu obüsleri (155mm NATO) ve havan sistemleri (120mm) için yüksek mukavemetli çelikten sıcak dövme ve talaşlı imalatla üretilen inert metal mühimmat gövdesidir.",
@@ -79,8 +79,8 @@
           "monthlyUnits": 2000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 170,
-            "max": 210
+            "min": 190,
+            "max": 225
           },
           "unitPriceUsd": {
             "min": 250,
@@ -91,8 +91,8 @@
             "max": 620000
           },
           "monthlyGrossProfitUsd": {
-            "min": 160000,
-            "max": 200000
+            "min": 120000,
+            "max": 170000
           }
         },
         {
@@ -100,8 +100,8 @@
           "monthlyUnits": 5000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 150,
-            "max": 185
+            "min": 176,
+            "max": 197
           },
           "unitPriceUsd": {
             "min": 240,
@@ -112,8 +112,8 @@
             "max": 1450000
           },
           "monthlyGrossProfitUsd": {
-            "min": 450000,
-            "max": 525000
+            "min": 320000,
+            "max": 465000
           }
         },
         {
@@ -121,8 +121,8 @@
           "monthlyUnits": 12000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 135,
-            "max": 165
+            "min": 162,
+            "max": 182
           },
           "unitPriceUsd": {
             "min": 230,
@@ -133,8 +133,8 @@
             "max": 3300000
           },
           "monthlyGrossProfitUsd": {
-            "min": 1140000,
-            "max": 1320000
+            "min": 816000,
+            "max": 1116000
           }
         }
       ],
@@ -165,7 +165,8 @@
         "keyRisks": [
           "Alaşımlı çelik kütük tedariki",
           "Enerji maliyeti",
-          "Isıl işlem fire oranı"
+          "Isıl işlem fire oranı",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -208,13 +209,13 @@
             "max": 3000000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1200,
-            "max": 2467,
+            "min": 1355,
+            "max": 3469,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 228000,
-            "max": 399000
+            "min": 194000,
+            "max": 243000
           }
         },
         "setupCapexItems": [
@@ -314,6 +315,28 @@
             "details": "Sıcak dövme ve ısıl işlemde ilk 6 aydaki mikro çatlak/fire payı ve enerji fiyatı sapma tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX yeni/yarı-otomatik Avrupa-Asya karma dövme presi, ısıl işlem ve ağır CNC hattı; brüt marj ise ithal boş gövde fiyatlarına karşı yerli enerji/işçilik avantajı ve özel alaşımlı çelik (60SiMn5/HF1) kütük maliyeti baz alınarak hesaplanmıştır. İlk 12–18 ay yüksek fire ve kalifikasyon maliyeti nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "ARCA Savunma",
+          "ASSAN Group",
+          "Makine ve Kimya alt yüklenicileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "ROKETSAN",
+          "Rheinmetall",
+          "Nammo",
+          "KNDS/Nexter",
+          "BAE Systems",
+          "General Dynamics Ordnance",
+          "CSG/Excalibur"
+        ],
+        "rationale": "Özel sektör dolum tesisleri ve mevcut alt yükleniciler daha hızlı deneme siparişi verir; kamu ve NATO devlerine ölçekleme onay sonrası Faz 2'de açılır."
       }
     },
     {
@@ -340,7 +363,7 @@
         },
         "grossMarginPct": {
           "min": 22,
-          "max": 35
+          "max": 31
         },
         "monthlyCapacity": {
           "min": 2000000,
@@ -348,8 +371,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 24,
-          "max": 36
+          "min": 26,
+          "max": 40
         }
       },
       "technicalRole": "9x19mm, 5.56x45mm, 7.62x51mm ve 12.7x99mm fişeklerde kullanılan C26000 pirinç boş kovan ve çekirdek bileşenleridir.",
@@ -385,8 +408,8 @@
           "monthlyUnits": 2000000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.11,
-            "max": 0.14
+            "min": 0.125,
+            "max": 0.15
           },
           "unitPriceUsd": {
             "min": 0.16,
@@ -397,8 +420,8 @@
             "max": 400000
           },
           "monthlyGrossProfitUsd": {
-            "min": 100000,
-            "max": 120000
+            "min": 70000,
+            "max": 100000
           }
         },
         {
@@ -406,8 +429,8 @@
           "monthlyUnits": 5000000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.1,
-            "max": 0.13
+            "min": 0.114,
+            "max": 0.135
           },
           "unitPriceUsd": {
             "min": 0.15,
@@ -418,8 +441,8 @@
             "max": 950000
           },
           "monthlyGrossProfitUsd": {
-            "min": 250000,
-            "max": 300000
+            "min": 180000,
+            "max": 275000
           }
         },
         {
@@ -427,8 +450,8 @@
           "monthlyUnits": 15000000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.09,
-            "max": 0.11
+            "min": 0.102,
+            "max": 0.118
           },
           "unitPriceUsd": {
             "min": 0.14,
@@ -439,8 +462,8 @@
             "max": 2550000
           },
           "monthlyGrossProfitUsd": {
-            "min": 750000,
-            "max": 900000
+            "min": 570000,
+            "max": 780000
           }
         }
       ],
@@ -471,7 +494,8 @@
         "keyRisks": [
           "Bakır/çinko emtia dalgalanmaları",
           "Kalıp aşınması",
-          "İhracat izinleri"
+          "İhracat izinleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -514,13 +538,13 @@
             "max": 2500000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1350000,
-            "max": 2960000,
+            "min": 1472728,
+            "max": 4111112,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 102000,
-            "max": 219000
+            "min": 99000,
+            "max": 127000
           }
         },
         "setupCapexItems": [
@@ -620,6 +644,29 @@
             "details": "Bakır/çinko LME fiyat dalgalanması ve yüksek hızlı preslerde başlangıç ayar firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX çok istasyonlu Avrupa-Asya karma transfer/derin çekme pres hattı ve tavlama fırını; brüt marj ise pirinç şerit (C26000) emtia maliyeti ve yüksek hacimli dolum tesisi rekabeti baz alınarak hesaplanmıştır. İlk 12–18 ay kalıp ayarı, fire ve sertifikasyon giderleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Turaç (Sterling)",
+          "Özkursan",
+          "ZSR Patlayıcı",
+          "Yavaşçalar",
+          "ARCA"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "Samsun Yurt Savunma",
+          "Nammo",
+          "Fiocchi",
+          "Sellier & Bellot",
+          "CSG",
+          "ABD/Avrupa fişek dolum tesisleri"
+        ],
+        "rationale": "Özel yerli fişek üreticileriyle hızlı numune ve parti satışı başlatılır; MKE ve uluslararası mühimmat devlerine çerçeve ihracat Faz 2'de büyütülür."
       }
     },
     {
@@ -645,8 +692,8 @@
           "max": 350000
         },
         "grossMarginPct": {
-          "min": 25,
-          "max": 38
+          "min": 23,
+          "max": 33
         },
         "monthlyCapacity": {
           "min": 1500000,
@@ -654,8 +701,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 14,
-          "max": 24
+          "min": 16,
+          "max": 28
         }
       },
       "technicalRole": "5.56mm, 7.62mm ve 12.7mm makineli tüfek mühimmatlarını şerit hâlinde birbirine bağlayan yay çeliği bağlantı elemanlarıdır.",
@@ -691,8 +738,8 @@
           "monthlyUnits": 1500000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.035,
-            "max": 0.05
+            "min": 0.042,
+            "max": 0.055
           },
           "unitPriceUsd": {
             "min": 0.055,
@@ -703,8 +750,8 @@
             "max": 112500
           },
           "monthlyGrossProfitUsd": {
-            "min": 30000,
-            "max": 37500
+            "min": 19500,
+            "max": 30000
           }
         },
         {
@@ -712,8 +759,8 @@
           "monthlyUnits": 5000000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.03,
-            "max": 0.042
+            "min": 0.037,
+            "max": 0.047
           },
           "unitPriceUsd": {
             "min": 0.05,
@@ -724,8 +771,8 @@
             "max": 340000
           },
           "monthlyGrossProfitUsd": {
-            "min": 100000,
-            "max": 130000
+            "min": 65000,
+            "max": 105000
           }
         },
         {
@@ -733,8 +780,8 @@
           "monthlyUnits": 15000000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 0.025,
-            "max": 0.035
+            "min": 0.032,
+            "max": 0.041
           },
           "unitPriceUsd": {
             "min": 0.045,
@@ -745,8 +792,8 @@
             "max": 900000
           },
           "monthlyGrossProfitUsd": {
-            "min": 300000,
-            "max": 375000
+            "min": 195000,
+            "max": 285000
           }
         }
       ],
@@ -773,7 +820,8 @@
         "keyRisks": [
           "Kalıp hataları",
           "Isıl işlem kırılganlığı",
-          "Rulo çelik kalitesi"
+          "Rulo çelik kalitesi",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -816,13 +864,13 @@
             "max": 350000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1307692,
-            "max": 3200000,
+            "min": 1619048,
+            "max": 4923077,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 36000,
-            "max": 96000
+            "min": 31000,
+            "max": 41000
           }
         },
         "setupCapexItems": [
@@ -922,6 +970,27 @@
             "details": "Isıl işlem kırılganlık ayarlaması ve yüksek hızlı kalıp deneme firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX Avrupa-Asya karma yüksek hızlı progresif pres, sac kalıpları ve östemperleme ısıl işlem altyapısı; brüt marj ise yay çeliği rulo fiyatı ve Avrupa link üreticilerine karşı işçilik avantajı baz alınarak hesaplanmıştır. İlk 12–18 ay kalıp ömrü ve ısıl işlem firesi nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Samsun Yurt Savunma",
+          "Kalekalıp",
+          "Sarsılmaz",
+          "Turaç",
+          "ARCA"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "Rheinmetall",
+          "CSG",
+          "NATO NSPA ihaleleri",
+          "Avrupa ve ABD paketleme tesisleri"
+        ],
+        "rationale": "Özel silah ve mühimmat üreticileri hızlı şeritleme testleriyle ilk ciroyu getirir; NSPA ve NATO ana yüklenici kontratları onay sonrası Faz 2'de hedeflenir."
       }
     },
     {
@@ -947,8 +1016,8 @@
           "max": 600000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 45
+          "min": 28,
+          "max": 38
         },
         "monthlyCapacity": {
           "min": 4000,
@@ -956,8 +1025,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 14,
-          "max": 24
+          "min": 16,
+          "max": 26
         }
       },
       "technicalRole": "7–15 inç taktik ve kamikaze dronlarda yüksek itki/ağırlık oranı sağlayan dıştan rotorlu BLDC elektrik motorlarıdır.",
@@ -993,8 +1062,8 @@
           "monthlyUnits": 4000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 16,
-            "max": 20
+            "min": 18.5,
+            "max": 23.5
           },
           "unitPriceUsd": {
             "min": 26,
@@ -1005,8 +1074,8 @@
             "max": 136000
           },
           "monthlyGrossProfitUsd": {
-            "min": 40000,
-            "max": 56000
+            "min": 30000,
+            "max": 42000
           }
         },
         {
@@ -1014,8 +1083,8 @@
           "monthlyUnits": 15000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 13,
-            "max": 17
+            "min": 15.5,
+            "max": 19
           },
           "unitPriceUsd": {
             "min": 22,
@@ -1026,8 +1095,8 @@
             "max": 450000
           },
           "monthlyGrossProfitUsd": {
-            "min": 135000,
-            "max": 195000
+            "min": 97500,
+            "max": 165000
           }
         },
         {
@@ -1035,8 +1104,8 @@
           "monthlyUnits": 40000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 11,
-            "max": 14
+            "min": 13.5,
+            "max": 16.5
           },
           "unitPriceUsd": {
             "min": 20,
@@ -1047,8 +1116,8 @@
             "max": 1040000
           },
           "monthlyGrossProfitUsd": {
-            "min": 360000,
-            "max": 480000
+            "min": 260000,
+            "max": 380000
           }
         }
       ],
@@ -1078,7 +1147,8 @@
         ],
         "keyRisks": [
           "Çin dışı N52SH mıknatıs terminleri",
-          "Yüksek devirde balans kaybı"
+          "Yüksek devirde balans kaybı",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -1121,13 +1191,13 @@
             "max": 600000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 3192,
-            "max": 8556,
+            "min": 3773,
+            "max": 11847,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 58000,
-            "max": 153500
+            "min": 56000,
+            "max": 88000
           }
         },
         "setupCapexItems": [
@@ -1227,6 +1297,28 @@
             "details": "Yüksek devirde balans/sarım ayıklama firesi ve mıknatıs tedarik fiyat farkı tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX yarı-otomatik stator sarım makineleri, dinamik balans ve CNC rotor çanı hattı; brüt marj ise Çin dışı (NDAA) silisli sac/neodimyum mıknatıs maliyeti ve Batılı rakiplere (KDE/Maxon) karşı yerli işçilik avantajı baz alınarak hesaplanmıştır. İlk 12 ay tedarik ve verim optimizasyonu nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Skydagger",
+          "Titra",
+          "Zyrone Dynamics",
+          "DASAL",
+          "Lentatek"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "STM",
+          "BAYKAR",
+          "Red Cat",
+          "Skydio",
+          "AeroVironment",
+          "Anduril"
+        ],
+        "rationale": "Çevik taktik ve ticari İHA üreticilerinde saha uçuş onayı çok daha kısa sürer; büyük savunma platformları ve ABD NDAA ihracatı Faz 2'de ölçeklenir."
       }
     },
     {
@@ -1252,8 +1344,8 @@
           "max": 1200000
         },
         "grossMarginPct": {
-          "min": 32,
-          "max": 46
+          "min": 26,
+          "max": 36
         },
         "monthlyCapacity": {
           "min": 300,
@@ -1261,8 +1353,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 20,
-          "max": 32
+          "min": 22,
+          "max": 34
         }
       },
       "technicalRole": "Katı yakıtlı roket ve füzelerde yanma basıncına dayanıklı gövde boruları ile yüksek sıcaklıklı egzoz nozullarıdır.",
@@ -1298,8 +1390,8 @@
           "monthlyUnits": 300,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 420,
-            "max": 550
+            "min": 503,
+            "max": 635
           },
           "unitPriceUsd": {
             "min": 680,
@@ -1310,8 +1402,8 @@
             "max": 270000
           },
           "monthlyGrossProfitUsd": {
-            "min": 78000,
-            "max": 105000
+            "min": 53100,
+            "max": 79500
           }
         },
         {
@@ -1319,8 +1411,8 @@
           "monthlyUnits": 1000,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 360,
-            "max": 470
+            "min": 443,
+            "max": 541
           },
           "unitPriceUsd": {
             "min": 620,
@@ -1331,8 +1423,8 @@
             "max": 820000
           },
           "monthlyGrossProfitUsd": {
-            "min": 260000,
-            "max": 350000
+            "min": 177000,
+            "max": 279000
           }
         },
         {
@@ -1340,8 +1432,8 @@
           "monthlyUnits": 3000,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 310,
-            "max": 400
+            "min": 377,
+            "max": 461
           },
           "unitPriceUsd": {
             "min": 550,
@@ -1352,8 +1444,8 @@
             "max": 2160000
           },
           "monthlyGrossProfitUsd": {
-            "min": 720000,
-            "max": 960000
+            "min": 519000,
+            "max": 777000
           }
         }
       ],
@@ -1382,7 +1474,8 @@
         ],
         "keyRisks": [
           "Karbon/grafit ihracat kısıtları",
-          "Kürleme sonrası delaminasyon"
+          "Kürleme sonrası delaminasyon",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -1425,13 +1518,13 @@
             "max": 1200000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 174,
-            "max": 427,
+            "min": 219,
+            "max": 628,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 149000,
-            "max": 289000
+            "min": 116000,
+            "max": 168000
           }
         },
         "setupCapexItems": [
@@ -1531,6 +1624,26 @@
             "details": "Kürleme/delaminasyon kaynaklı başlangıç firesi ve özel hammadde kur tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX Avrupa-Asya karma flow-forming/hassas CNC tezgâhları, NDT ve grafit nozul işleme hattı; brüt marj ise yüksek alaşımlı çelik/izostatik grafit hammaddesi ve ithal roket gövde fiyatları baz alınarak hesaplanmıştır. İlk 12–18 ay yüksek NDT red/fire oranı ve kalifikasyon nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "DeltaV",
+          "TÜBİTAK SAGE",
+          "Özel roket/mühimmat projesi alt yüklenicileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ROKETSAN",
+          "MKE",
+          "Nammo",
+          "MBDA",
+          "Saab",
+          "Avio"
+        ],
+        "rationale": "Ar-Ge ve küçük seri projelerde daha hızlı prototip siparişi alınır; ana roket yüklenicileri ve Avrupa ihracatı tam kalifikasyon sonrası Faz 2'ye kalır."
       }
     },
     {
@@ -1556,8 +1669,8 @@
           "max": 450000
         },
         "grossMarginPct": {
-          "min": 24,
-          "max": 36
+          "min": 22,
+          "max": 32
         },
         "monthlyCapacity": {
           "min": 5000,
@@ -1565,8 +1678,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 12,
-          "max": 22
+          "min": 14,
+          "max": 24
         }
       },
       "technicalRole": "Mühimmat ve roketlerin güvenli sevkiyatı ve depolanması için sızdırmaz çelik kutular ve polimer taşıma tüpleridir.",
@@ -1601,8 +1714,8 @@
           "monthlyUnits": 5000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 16,
-            "max": 22
+            "min": 18.5,
+            "max": 24.5
           },
           "unitPriceUsd": {
             "min": 24,
@@ -1613,8 +1726,8 @@
             "max": 165000
           },
           "monthlyGrossProfitUsd": {
-            "min": 40000,
-            "max": 55000
+            "min": 27500,
+            "max": 42500
           }
         },
         {
@@ -1622,8 +1735,8 @@
           "monthlyUnits": 15000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 14,
-            "max": 19
+            "min": 16,
+            "max": 20.5
           },
           "unitPriceUsd": {
             "min": 21,
@@ -1634,8 +1747,8 @@
             "max": 435000
           },
           "monthlyGrossProfitUsd": {
-            "min": 105000,
-            "max": 150000
+            "min": 75000,
+            "max": 127500
           }
         },
         {
@@ -1643,8 +1756,8 @@
           "monthlyUnits": 40000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 12,
-            "max": 16
+            "min": 14,
+            "max": 17
           },
           "unitPriceUsd": {
             "min": 19,
@@ -1655,8 +1768,8 @@
             "max": 1000000
           },
           "monthlyGrossProfitUsd": {
-            "min": 280000,
-            "max": 360000
+            "min": 200000,
+            "max": 320000
           }
         }
       ],
@@ -1686,7 +1799,8 @@
         ],
         "keyRisks": [
           "Çelik/polimer fiyatları",
-          "Navlun maliyetleri"
+          "Navlun maliyetleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -1729,13 +1843,13 @@
             "max": 450000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 4850,
-            "max": 12714,
+            "min": 5706,
+            "max": 17800,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 16000,
-            "max": 101500
+            "min": 26500,
+            "max": 38500
           }
         },
         "setupCapexItems": [
@@ -1835,6 +1949,30 @@
             "details": "Çelik/polimer fiyat değişimi ve ilk boya/kaynak ayar firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "3–6 ay saha/numune onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX yerli/Avrupa-Asya karma sac kesim-büküm, robotik kaynak ve elektrostatik boya/contalama hattı; brüt marj ise DKP/galvaniz çelik sac fiyatları ve ithal konteyner navlun avantajı baz alınarak hesaplanmıştır. İlk 12 ay kalıp ve UN/ADR test giderleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Turaç",
+          "Özkursan",
+          "ZSR",
+          "ASSAN",
+          "ARCA Savunma"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "ROKETSAN",
+          "ASELSAN",
+          "Rheinmetall",
+          "Nammo",
+          "MBDA",
+          "CSG",
+          "Saab"
+        ],
+        "rationale": "Patlayıcı içermeyen düşük bariyerli ürün olduğu için özel mühimmat üreticileriyle 3–6 ayda nakit akışı başlar; NATO ve Avrupa devleri Faz 2'de büyütülür."
       }
     },
     {
@@ -1860,8 +1998,8 @@
           "max": 300000
         },
         "grossMarginPct": {
-          "min": 35,
-          "max": 50
+          "min": 30,
+          "max": 42
         },
         "monthlyCapacity": {
           "min": 2000,
@@ -1869,8 +2007,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 12,
-          "max": 22
+          "min": 14,
+          "max": 24
         }
       },
       "technicalRole": "Çok rotorlu, VTOL ve kargo İHA'larda kaldırma/itki ve yapısal rijitlik sağlayan yedek kompozit parçalardır.",
@@ -1904,8 +2042,8 @@
           "monthlyUnits": 2000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 28,
-            "max": 38
+            "min": 35,
+            "max": 46
           },
           "unitPriceUsd": {
             "min": 50,
@@ -1916,8 +2054,8 @@
             "max": 140000
           },
           "monthlyGrossProfitUsd": {
-            "min": 44000,
-            "max": 64000
+            "min": 30000,
+            "max": 48000
           }
         },
         {
@@ -1925,8 +2063,8 @@
           "monthlyUnits": 7000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 23,
-            "max": 31
+            "min": 29.5,
+            "max": 36
           },
           "unitPriceUsd": {
             "min": 44,
@@ -1937,8 +2075,8 @@
             "max": 420000
           },
           "monthlyGrossProfitUsd": {
-            "min": 147000,
-            "max": 203000
+            "min": 101500,
+            "max": 168000
           }
         },
         {
@@ -1946,8 +2084,8 @@
           "monthlyUnits": 20000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 19,
-            "max": 26
+            "min": 24,
+            "max": 30.5
           },
           "unitPriceUsd": {
             "min": 38,
@@ -1958,8 +2096,8 @@
             "max": 1040000
           },
           "monthlyGrossProfitUsd": {
-            "min": 380000,
-            "max": 520000
+            "min": 280000,
+            "max": 430000
           }
         }
       ],
@@ -1985,7 +2123,8 @@
         ],
         "keyRisks": [
           "Aerodinamik/titreşim revizyonları",
-          "Prepreg raf ömrü"
+          "Prepreg raf ömrü",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -2028,13 +2167,13 @@
             "max": 300000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 983,
-            "max": 2524,
+            "min": 1188,
+            "max": 3656,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 94000,
-            "max": 174500
+            "min": 73000,
+            "max": 115000
           }
         },
         "setupCapexItems": [
@@ -2134,6 +2273,26 @@
             "details": "Prepreg raf ömrü kaybı ve ilk aerodinamik balans ayıklama firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "3–6 ay saha/numune onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX sıcak plakalı kompozit presleri, CNC kesim, soğuk oda ve dinamik balans cihazları; brüt marj ise ithal Toray/Avrupa prepreg karbon maliyeti ve Batılı pervane markalarına (Mejzlik) karşı yerli işçilik avantajı baz alınarak hesaplanmıştır. İlk 12 ay kalıp denemeleri ve prepreg fireleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Titra",
+          "DASAL",
+          "Zyrone Dynamics",
+          "Robit",
+          "Tarım/kargo İHA üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "BAYKAR",
+          "STM",
+          "Lentatek",
+          "ABD ve Avrupa NDAA uyumlu İHA üreticileri"
+        ],
+        "rationale": "Kargo/tarım ve özel İHA üreticileri yedek pervane değişiminde hızlı alım yapar; savunma VTOL/taktik platformlar ve ihracat Faz 2'de ölçeklenir."
       }
     },
     {
@@ -2159,8 +2318,8 @@
           "max": 200000
         },
         "grossMarginPct": {
-          "min": 40,
-          "max": 55
+          "min": 32,
+          "max": 44
         },
         "monthlyCapacity": {
           "min": 1500,
@@ -2168,8 +2327,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 10,
-          "max": 18
+          "min": 12,
+          "max": 20
         }
       },
       "technicalRole": "Robot kol ve EOD/İKA tutucularında yüksek sürtünme, ESD koruma ve hızlı değişim sağlayan değiştirilebilir uç kitleridir.",
@@ -2202,8 +2361,8 @@
           "monthlyUnits": 1500,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 22,
-            "max": 30
+            "min": 28.5,
+            "max": 38.5
           },
           "unitPriceUsd": {
             "min": 42,
@@ -2214,8 +2373,8 @@
             "max": 90000
           },
           "monthlyGrossProfitUsd": {
-            "min": 30000,
-            "max": 45000
+            "min": 20250,
+            "max": 32250
           }
         },
         {
@@ -2223,8 +2382,8 @@
           "monthlyUnits": 5000,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 18,
-            "max": 25
+            "min": 24.5,
+            "max": 30.5
           },
           "unitPriceUsd": {
             "min": 38,
@@ -2235,8 +2394,8 @@
             "max": 260000
           },
           "monthlyGrossProfitUsd": {
-            "min": 100000,
-            "max": 135000
+            "min": 67500,
+            "max": 107500
           }
         },
         {
@@ -2244,8 +2403,8 @@
           "monthlyUnits": 15000,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 15,
-            "max": 21
+            "min": 19.5,
+            "max": 25.5
           },
           "unitPriceUsd": {
             "min": 32,
@@ -2256,8 +2415,8 @@
             "max": 675000
           },
           "monthlyGrossProfitUsd": {
-            "min": 255000,
-            "max": 360000
+            "min": 187500,
+            "max": 292500
           }
         }
       ],
@@ -2284,7 +2443,8 @@
           "FDA/EC1935 (opsiyonel)"
         ],
         "keyRisks": [
-          "SKU çeşitliliğinin stok/kalıp yükü"
+          "SKU çeşitliliğinin stok/kalıp yükü",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -2327,13 +2487,13 @@
             "max": 200000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 796,
-            "max": 2060,
+            "min": 1000,
+            "max": 3052,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 58800,
-            "max": 113500
+            "min": 46000,
+            "max": 66300
           }
         },
         "setupCapexItems": [
@@ -2433,6 +2593,29 @@
             "details": "Çoklu SKU kalıp geçiş firesi ve müşteri özel deneme kiti tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "3–6 ay saha/numune onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX 3/5 eksen CNC dik işleme, elastomer/poliüretan kalıplama presi ve vulkanizasyon fırını; brüt marj ise Avrupalı OEM yedek parça fiyatlarına (Schunk/Zimmer/Piab) karşı yerli üretim ve hızlı teslimat avantajı baz alınarak hesaplanmıştır. İlk 12 ay kalıp/SKU çeşitliliği ve numune maliyeti nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Altınay",
+          "Integro",
+          "Tezmaksan",
+          "TOGG",
+          "Ford Otosan",
+          "Arçelik",
+          "Vestel",
+          "BSH"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "Elektroland",
+          "Avrupa MRO distribütörleri",
+          "B2B otomasyon platformları"
+        ],
+        "rationale": "Sivil otomotiv, beyaz eşya ve robot entegratörleri askeri lisans beklemeden 3–6 ayda düzenli yenileme siparişi verir; savunma ve Avrupa MRO Faz 2'dedir."
       }
     },
     {
@@ -2458,8 +2641,8 @@
           "max": 1800000
         },
         "grossMarginPct": {
-          "min": 35,
-          "max": 50
+          "min": 32,
+          "max": 45
         },
         "monthlyCapacity": {
           "min": 1000,
@@ -2467,8 +2650,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 28,
-          "max": 42
+          "min": 30,
+          "max": 44
         }
       },
       "technicalRole": "Radyal, eksenel ve moment yüklerini aynı anda taşıyan ince kesitli ve çapraz makaralı hassas yataklardır.",
@@ -2504,8 +2687,8 @@
           "monthlyUnits": 1000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 75,
-            "max": 105
+            "min": 92,
+            "max": 121
           },
           "unitPriceUsd": {
             "min": 135,
@@ -2516,8 +2699,8 @@
             "max": 190000
           },
           "monthlyGrossProfitUsd": {
-            "min": 60000,
-            "max": 85000
+            "min": 43000,
+            "max": 69000
           }
         },
         {
@@ -2525,8 +2708,8 @@
           "monthlyUnits": 4000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 62,
-            "max": 85
+            "min": 78,
+            "max": 95
           },
           "unitPriceUsd": {
             "min": 120,
@@ -2537,8 +2720,8 @@
             "max": 660000
           },
           "monthlyGrossProfitUsd": {
-            "min": 232000,
-            "max": 320000
+            "min": 168000,
+            "max": 280000
           }
         },
         {
@@ -2546,8 +2729,8 @@
           "monthlyUnits": 10000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 52,
-            "max": 72
+            "min": 64,
+            "max": 80
           },
           "unitPriceUsd": {
             "min": 105,
@@ -2558,8 +2741,8 @@
             "max": 1450000
           },
           "monthlyGrossProfitUsd": {
-            "min": 530000,
-            "max": 730000
+            "min": 410000,
+            "max": 650000
           }
         }
       ],
@@ -2586,7 +2769,8 @@
         ],
         "keyRisks": [
           "Taşlama tezgâhı terminleri",
-          "Termal genleşme kontrolü"
+          "Termal genleşme kontrolü",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -2629,13 +2813,13 @@
             "max": 1800000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1038,
-            "max": 2534,
+            "min": 1186,
+            "max": 3500,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
             "min": 85000,
-            "max": 237000
+            "max": 133000
           }
         },
         "setupCapexItems": [
@@ -2735,6 +2919,27 @@
             "details": "Mikron tolerans sapması kaynaklı taşlama firesi ve kriyojenik proses sapma tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX iklimlendirilmiş Avrupa-Asya karma hassas taşlama, süperfinishing, kriyojenik ısıl işlem ve metroloji hattı; brüt marj ise Japon/Alman/ABD muadillerine (THK/IKO/Kaydon) karşı ithal ikame fiyat avantajı baz alınarak hesaplanmıştır. İlk 18 ay yüksek mikron fire oranı ve L10 ömür testi giderleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "ILITRON",
+          "RMA Robotik",
+          "Duran Mekatronik",
+          "Makine/CNC döner tabla üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "Altınay",
+          "UNIROBOTICS",
+          "TUSAŞ",
+          "ROKETSAN",
+          "KNDS"
+        ],
+        "rationale": "Önce sivil CNC ve robotik aktüatör üreticilerinde saha performansı kanıtlanır; ardından yüksek bariyerli savunma kule ve gimbal projelerine girilir."
       }
     },
     {
@@ -2760,8 +2965,8 @@
           "max": 350000
         },
         "grossMarginPct": {
-          "min": 38,
-          "max": 52
+          "min": 32,
+          "max": 45
         },
         "monthlyCapacity": {
           "min": 15000,
@@ -2769,8 +2974,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 14,
-          "max": 22
+          "min": 16,
+          "max": 26
         }
       },
       "technicalRole": "Radar, haberleşme ve aviyonik muhafazalarda elektromanyetik ekranlama, IP68 sızdırmazlık ve şok/titreşim sönümleme sağlar.",
@@ -2806,8 +3011,8 @@
           "monthlyUnits": 15000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 3.5,
-            "max": 5.0
+            "min": 4.4,
+            "max": 6.05
           },
           "unitPriceUsd": {
             "min": 6.5,
@@ -2818,8 +3023,8 @@
             "max": 142500
           },
           "monthlyGrossProfitUsd": {
-            "min": 45000,
-            "max": 67500
+            "min": 31500,
+            "max": 51750
           }
         },
         {
@@ -2827,8 +3032,8 @@
           "monthlyUnits": 50000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 2.9,
-            "max": 4.2
+            "min": 3.75,
+            "max": 4.9
           },
           "unitPriceUsd": {
             "min": 5.8,
@@ -2839,8 +3044,8 @@
             "max": 425000
           },
           "monthlyGrossProfitUsd": {
-            "min": 145000,
-            "max": 215000
+            "min": 102500,
+            "max": 180000
           }
         },
         {
@@ -2848,11 +3053,11 @@
           "monthlyUnits": 150000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 2.4,
-            "max": 3.5
+            "min": 3.05,
+            "max": 4
           },
           "unitPriceUsd": {
-            "min": 5.0,
+            "min": 5,
             "max": 7.2
           },
           "monthlyRevenueUsd": {
@@ -2860,8 +3065,8 @@
             "max": 1080000
           },
           "monthlyGrossProfitUsd": {
-            "min": 390000,
-            "max": 555000
+            "min": 292500,
+            "max": 480000
           }
         }
       ],
@@ -2891,7 +3096,8 @@
         ],
         "keyRisks": [
           "Gümüş/nikel katkılı toz maliyetleri",
-          "İletkenlik-yırtılma dengesi"
+          "İletkenlik-yırtılma dengesi",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -2934,13 +3140,13 @@
             "max": 350000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 7721,
-            "max": 20966,
+            "min": 9223,
+            "max": 29659,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 84200,
-            "max": 181800
+            "min": 69300,
+            "max": 119200
           }
         },
         "setupCapexItems": [
@@ -3040,6 +3246,31 @@
             "details": "Değerli metal tozlu hamurlarda karışım firesi ve değerli metal fiyat oynaklığı tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX vakumlu kauçuk presi, profil ekstrüzyon, CNC kesim ve tel halat izolatör montaj hattı; brüt marj ise ithal iletken elastomer/toz (Ag-Al, Ni-C) maliyeti ve Parker Chomerics/Laird muadil fiyat bandı baz alınarak hesaplanmıştır. İlk 12–18 ay formülasyon fireleri ve akredite EMC test giderleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Karel",
+          "Meteksan Savunma",
+          "Özel CNC muhafaza üreticileri",
+          "Otokar",
+          "BMC Savunma"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "TUSAŞ",
+          "BAYKAR",
+          "ROKETSAN",
+          "HAVELSAN",
+          "FNSS",
+          "BAE Systems",
+          "Saab",
+          "Leonardo"
+        ],
+        "rationale": "CNC kutu/muhafaza üreticileri ve özel savunma elektroniği firmaları daha hızlı onay verir; ana yükleniciler ve Avrupa OEM ihracatı Faz 2'de ölçeklenir."
       }
     },
     {
@@ -3065,8 +3296,8 @@
           "max": 500000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 45
+          "min": 28,
+          "max": 40
         },
         "monthlyCapacity": {
           "min": 3000,
@@ -3074,8 +3305,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 16,
-          "max": 26
+          "min": 18,
+          "max": 28
         }
       },
       "technicalRole": "Zırhlı araç, gemi ve ağır hidrolik sistemlerde çalışma saati doldukça değişen yüksek basınçlı filtrasyon elemanlarıdır.",
@@ -3110,8 +3341,8 @@
           "monthlyUnits": 3000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 22,
-            "max": 30
+            "min": 26,
+            "max": 32.5
           },
           "unitPriceUsd": {
             "min": 36,
@@ -3122,8 +3353,8 @@
             "max": 144000
           },
           "monthlyGrossProfitUsd": {
-            "min": 42000,
-            "max": 54000
+            "min": 30000,
+            "max": 46500
           }
         },
         {
@@ -3131,8 +3362,8 @@
           "monthlyUnits": 10000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 18,
-            "max": 25
+            "min": 22,
+            "max": 27.5
           },
           "unitPriceUsd": {
             "min": 32,
@@ -3143,8 +3374,8 @@
             "max": 440000
           },
           "monthlyGrossProfitUsd": {
-            "min": 140000,
-            "max": 190000
+            "min": 100000,
+            "max": 165000
           }
         },
         {
@@ -3152,8 +3383,8 @@
           "monthlyUnits": 30000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 16,
-            "max": 22
+            "min": 18.5,
+            "max": 23
           },
           "unitPriceUsd": {
             "min": 28,
@@ -3164,8 +3395,8 @@
             "max": 1140000
           },
           "monthlyGrossProfitUsd": {
-            "min": 360000,
-            "max": 480000
+            "min": 285000,
+            "max": 450000
           }
         }
       ],
@@ -3194,7 +3425,8 @@
         ],
         "keyRisks": [
           "Mikro-cam elyaf ithalatı",
-          "Epoksi yapışma hatası"
+          "Epoksi yapışma hatası",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -3237,13 +3469,13 @@
             "max": 500000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 2000,
-            "max": 5000,
+            "min": 2304,
+            "max": 7000,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 70000,
-            "max": 152000
+            "min": 62000,
+            "max": 95000
           }
         },
         "setupCapexItems": [
@@ -3343,6 +3575,28 @@
             "details": "Epoksi yapışma/bubble-point testinden kalan başlangıç firesi ve medya ithalat kur tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX pileleme (pleating), epoksi uç yapıştırma, çekirdek boru kaynak ve ISO 16889 test düzeneği; brüt marj ise ithal mikro-cam elyaf filtre medyası ve Pall/Hydac/Donaldson muadil fiyat avantajı baz alınarak hesaplanmıştır. İlk 12 ay sızdırmazlık/patlama test firesi nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Hidromek",
+          "Çukurova",
+          "Katmerciler",
+          "Hidrolik güç ünitesi üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "BMC",
+          "Otokar",
+          "FNSS",
+          "Nurol Makina",
+          "ASFAT",
+          "TSK bakım ihaleleri",
+          "MRO distribütörleri"
+        ],
+        "rationale": "İş makinesi ve sivil hidrolik bakım pazarı 6 aydan kısa sürede nakit akışı sağlar; zırhlı araç OEM ve kamu bakım ihaleleri onay sonrası Faz 2'dedir."
       }
     },
     {
@@ -3368,8 +3622,8 @@
           "max": 450000
         },
         "grossMarginPct": {
-          "min": 32,
-          "max": 46
+          "min": 30,
+          "max": 42
         },
         "monthlyCapacity": {
           "min": 1000,
@@ -3377,8 +3631,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 16,
-          "max": 26
+          "min": 18,
+          "max": 28
         }
       },
       "technicalRole": "Enerji kesildiğinde eksenleri kilitlenerek güvenliği sağlayan elektromanyetik frenler ve aşınan sürtünme diskleridir.",
@@ -3414,8 +3668,8 @@
           "monthlyUnits": 1000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 55,
-            "max": 75
+            "min": 63,
+            "max": 82
           },
           "unitPriceUsd": {
             "min": 90,
@@ -3426,8 +3680,8 @@
             "max": 125000
           },
           "monthlyGrossProfitUsd": {
-            "min": 35000,
-            "max": 50000
+            "min": 27000,
+            "max": 43000
           }
         },
         {
@@ -3435,8 +3689,8 @@
           "monthlyUnits": 3500,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 48,
-            "max": 65
+            "min": 55,
+            "max": 68
           },
           "unitPriceUsd": {
             "min": 82,
@@ -3447,8 +3701,8 @@
             "max": 392000
           },
           "monthlyGrossProfitUsd": {
-            "min": 119000,
-            "max": 164500
+            "min": 94500,
+            "max": 154000
           }
         },
         {
@@ -3456,8 +3710,8 @@
           "monthlyUnits": 10000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 42,
-            "max": 58
+            "min": 47.5,
+            "max": 60
           },
           "unitPriceUsd": {
             "min": 75,
@@ -3468,8 +3722,8 @@
             "max": 1020000
           },
           "monthlyGrossProfitUsd": {
-            "min": 330000,
-            "max": 440000
+            "min": 275000,
+            "max": 420000
           }
         }
       ],
@@ -3497,7 +3751,8 @@
         ],
         "keyRisks": [
           "Sıcaklıkta tork kaybı",
-          "Acil fren deformasyonu"
+          "Acil fren deformasyonu",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -3540,13 +3795,13 @@
             "max": 450000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 677,
-            "max": 1750,
+            "min": 723,
+            "max": 2204,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 59500,
-            "max": 132700
+            "min": 62700,
+            "max": 94500
           }
         },
         "setupCapexItems": [
@@ -3646,6 +3901,26 @@
             "details": "Termal tork kaybı ayarlamaları ve ilk seri ömür testi firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX CNC gövde/rotor işleme, bobin sarım-emdirme, sürtünme diski taşlama ve tork test standı; brüt marj ise Alman/Japon muadillerine (Mayr/Kendrion/Ogura) karşı yerli işçilik ve termin avantajı baz alınarak hesaplanmıştır. İlk 12 ay çevrim ömrü doğrulaması ve fire oranı nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "ILITRON",
+          "YMTM Teknoloji",
+          "RMA Robotik",
+          "Dinamik Motor",
+          "Yerli servo/otomasyon üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "Altınay",
+          "UNIROBOTICS",
+          "Avrupa/ABD robotik aktüatör üreticileri"
+        ],
+        "rationale": "Yerli aktüatör ve endüstriyel motor üreticileri hızlı deneme siparişi verir; savunma UKSS/radar eksenleri ve ihracat kanalı Faz 2'de devreye girer."
       }
     },
     {
@@ -3672,7 +3947,7 @@
         },
         "grossMarginPct": {
           "min": 28,
-          "max": 42
+          "max": 38
         },
         "monthlyCapacity": {
           "min": 1500,
@@ -3680,8 +3955,8 @@
           "unitLabel": "plaka"
         },
         "paybackMonths": {
-          "min": 16,
-          "max": 26
+          "min": 18,
+          "max": 28
         }
       },
       "technicalRole": "Personel ve zırhlı araç/platformlarda balistik tehditlere karşı koruma sağlayan kompozit zırh plakalarıdır.",
@@ -3717,8 +3992,8 @@
           "monthlyUnits": 1500,
           "unitLabel": "plaka",
           "unitCostUsd": {
-            "min": 125,
-            "max": 165
+            "min": 133,
+            "max": 171
           },
           "unitPriceUsd": {
             "min": 185,
@@ -3729,8 +4004,8 @@
             "max": 375000
           },
           "monthlyGrossProfitUsd": {
-            "min": 90000,
-            "max": 127500
+            "min": 78000,
+            "max": 118500
           }
         },
         {
@@ -3738,8 +4013,8 @@
           "monthlyUnits": 4500,
           "unitLabel": "plaka",
           "unitCostUsd": {
-            "min": 110,
-            "max": 145
+            "min": 118,
+            "max": 147
           },
           "unitPriceUsd": {
             "min": 170,
@@ -3750,8 +4025,8 @@
             "max": 1035000
           },
           "monthlyGrossProfitUsd": {
-            "min": 270000,
-            "max": 382500
+            "min": 234000,
+            "max": 373500
           }
         },
         {
@@ -3759,8 +4034,8 @@
           "monthlyUnits": 12000,
           "unitLabel": "plaka",
           "unitCostUsd": {
-            "min": 95,
-            "max": 125
+            "min": 103,
+            "max": 131
           },
           "unitPriceUsd": {
             "min": 155,
@@ -3771,8 +4046,8 @@
             "max": 2520000
           },
           "monthlyGrossProfitUsd": {
-            "min": 720000,
-            "max": 1020000
+            "min": 624000,
+            "max": 948000
           }
         }
       ],
@@ -3801,7 +4076,8 @@
         ],
         "keyRisks": [
           "UHMWPE/seramik tedarik terminleri",
-          "BFS atış testi revizyonları"
+          "BFS atış testi revizyonları",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -3844,13 +4120,13 @@
             "max": 900000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 629,
-            "max": 1650,
+            "min": 645,
+            "max": 1904,
             "unitLabel": "plaka"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 171000,
-            "max": 329000
+            "min": 180500,
+            "max": 274500
           }
         },
         "setupCapexItems": [
@@ -3950,6 +4226,29 @@
             "details": "Poligon atış kabul numuneleri (tahribatlı test) ve laminasyon ayar firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX sıcak otoklav/hidrolik kompozit pres, CNC kesim ve yapıştırma hattı; brüt marj ise ithal Al2O3/SiC seramik karo ve UHMWPE kumaş hammadde payı (%55–65) baz alınarak hesaplanmıştır. İlk 12–18 ay balistik atış sertifikasyonları ve kur/hammadde oynaklığı nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Özel güvenlik ve zırhlı VIP araç dönüşüm firmaları",
+          "Katmerciler",
+          "Uluslararası taktik ekipman dağıtıcıları"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "EGM",
+          "Jandarma",
+          "TSK",
+          "Otokar",
+          "FNSS",
+          "BMC",
+          "Nurol Makina",
+          "TUSAŞ",
+          "Leonardo"
+        ],
+        "rationale": "Özel zırhlı araç dönüşüm ve ticari dağıtıcılar hızlı parti alımı yapar; kamu kolluk ihaleleri ve araç OEM entegrasyonu NIJ/STANAG onayı sonrası Faz 2'dedir."
       }
     },
     {
@@ -3975,8 +4274,8 @@
           "max": 1000000
         },
         "grossMarginPct": {
-          "min": 38,
-          "max": 55
+          "min": 32,
+          "max": 45
         },
         "monthlyCapacity": {
           "min": 3000,
@@ -3984,8 +4283,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 18,
-          "max": 30
+          "min": 20,
+          "max": 32
         }
       },
       "technicalRole": "Uçak, İHA, radar, füze ve zırhlı araçlarda EMI korumalı, IP68 yüksek titreşimli güç/veri bağlantısı sağlar.",
@@ -4021,8 +4320,8 @@
           "monthlyUnits": 3000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 38,
-            "max": 52
+            "min": 47.5,
+            "max": 63
           },
           "unitPriceUsd": {
             "min": 70,
@@ -4033,8 +4332,8 @@
             "max": 300000
           },
           "monthlyGrossProfitUsd": {
-            "min": 96000,
-            "max": 144000
+            "min": 67500,
+            "max": 111000
           }
         },
         {
@@ -4042,8 +4341,8 @@
           "monthlyUnits": 10000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 32,
-            "max": 44
+            "min": 40,
+            "max": 52
           },
           "unitPriceUsd": {
             "min": 62,
@@ -4054,8 +4353,8 @@
             "max": 900000
           },
           "monthlyGrossProfitUsd": {
-            "min": 300000,
-            "max": 460000
+            "min": 220000,
+            "max": 380000
           }
         },
         {
@@ -4063,8 +4362,8 @@
           "monthlyUnits": 25000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 28,
-            "max": 38
+            "min": 33.5,
+            "max": 44
           },
           "unitPriceUsd": {
             "min": 55,
@@ -4075,8 +4374,8 @@
             "max": 2000000
           },
           "monthlyGrossProfitUsd": {
-            "min": 675000,
-            "max": 1050000
+            "min": 537500,
+            "max": 900000
           }
         }
       ],
@@ -4106,7 +4405,8 @@
         ],
         "keyRisks": [
           "Kalıp/pin çeşitliliği maliyeti",
-          "Kaplama kalınlığı kontrolü"
+          "Kaplama kalınlığı kontrolü",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -4149,13 +4449,13 @@
             "max": 1000000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1217,
-            "max": 3467,
+            "min": 1474,
+            "max": 4728,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 196000,
-            "max": 404000
+            "min": 164000,
+            "max": 276000
           }
         },
         "setupCapexItems": [
@@ -4255,6 +4555,33 @@
             "details": "Kaplama kalınlığı/diş toleransı ayıklama firesi ve geniş kod çeşitliliği stok tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX Swiss-type kayar otomat CNC hattı, insert enjeksiyon, kaplama ve kontak test altyapısı; brüt marj ise Amphenol/Souriau ithal fiyatlarına karşı yerli CNC ve termin avantajı baz alınarak hesaplanmıştır. İlk 12–18 ay kalıp/kod çeşitliliği ve MIL-DTL-38999 kalifikasyonu nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Karel",
+          "Meteksan",
+          "Savunma kablo demeti (harness) üreticileri",
+          "Endüstriyel robotik firmaları"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "TUSAŞ",
+          "BAYKAR",
+          "ROKETSAN",
+          "HAVELSAN",
+          "BMC",
+          "Otokar",
+          "FNSS",
+          "BAE Systems",
+          "MBDA",
+          "Saab",
+          "Leonardo"
+        ],
+        "rationale": "Önce sivil/özel kablo demeti üreticilerine backshell ve standart gövde ile girilir; ana yüklenici tam konnektör onayları Faz 2'de ölçeklenir."
       }
     },
     {
@@ -4280,7 +4607,7 @@
           "max": 400000
         },
         "grossMarginPct": {
-          "min": 24,
+          "min": 28,
           "max": 36
         },
         "monthlyCapacity": {
@@ -4289,8 +4616,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 8,
-          "max": 16
+          "min": 10,
+          "max": 18
         }
       },
       "technicalRole": "Platform içi güç, kontrol, RF ve veri hatlarını EMI ekranlı ve sızdırmaz biçimde bir araya getiren özel kablo demetleridir.",
@@ -4325,8 +4652,8 @@
           "monthlyUnits": 250,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 320,
-            "max": 440
+            "min": 324,
+            "max": 429
           },
           "unitPriceUsd": {
             "min": 450,
@@ -4337,8 +4664,8 @@
             "max": 155000
           },
           "monthlyGrossProfitUsd": {
-            "min": 32500,
-            "max": 45000
+            "min": 31500,
+            "max": 47750
           }
         },
         {
@@ -4346,8 +4673,8 @@
           "monthlyUnits": 900,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 290,
-            "max": 400
+            "min": 294,
+            "max": 380
           },
           "unitPriceUsd": {
             "min": 420,
@@ -4358,8 +4685,8 @@
             "max": 522000
           },
           "monthlyGrossProfitUsd": {
-            "min": 117000,
-            "max": 162000
+            "min": 113400,
+            "max": 180000
           }
         },
         {
@@ -4367,8 +4694,8 @@
           "monthlyUnits": 2500,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 265,
-            "max": 365
+            "min": 267,
+            "max": 349
           },
           "unitPriceUsd": {
             "min": 395,
@@ -4379,8 +4706,8 @@
             "max": 1362500
           },
           "monthlyGrossProfitUsd": {
-            "min": 325000,
-            "max": 450000
+            "min": 320000,
+            "max": 490000
           }
         }
       ],
@@ -4409,7 +4736,8 @@
         ],
         "keyRisks": [
           "Sertifikalı personel devri",
-          "İthal konnektör/kablo terminleri"
+          "İthal konnektör/kablo terminleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -4452,13 +4780,13 @@
             "max": 400000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 184,
-            "max": 519,
+            "min": 166,
+            "max": 536,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 49500,
-            "max": 128800
+            "min": 80200,
+            "max": 112500
           }
         },
         "setupCapexItems": [
@@ -4558,6 +4886,30 @@
             "details": "Revizyon değişiklikleri, kısa lot fireleri ve uzun terminli konnektör stok tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "3–6 ay saha/numune onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX otomatik kablo kesme/sıyırma, crimp presleri ve Hi-Pot/süreklilik test tezgâhları; brüt marj ise Batı Avrupa harness işçilik maliyetlerine karşı yerli işçilik ve IPC-A-620 Class 3 yetkinliği baz alınarak hesaplanmıştır. İlk 12 ay personel sertifikasyon maliyeti ve ithal konnektör terminleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Altınay Robotik",
+          "Milvus Robotics",
+          "Yerli İHA ve elektrikli ticari araç üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "TUSAŞ",
+          "BAYKAR",
+          "ROKETSAN",
+          "BMC",
+          "Otokar",
+          "FNSS",
+          "KNDS",
+          "BAE Systems",
+          "Leonardo"
+        ],
+        "rationale": "Düşük yatırım ve hızlı numune döngüsüyle önce robotik ve özel İHA üreticilerinden nakit üretilir; ana yüklenici çerçeve kontratları Faz 2'de büyütülür."
       }
     },
     {
@@ -4583,8 +4935,8 @@
           "max": 550000
         },
         "grossMarginPct": {
-          "min": 32,
-          "max": 46
+          "min": 25,
+          "max": 36
         },
         "monthlyCapacity": {
           "min": 400,
@@ -4592,8 +4944,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 16,
-          "max": 26
+          "min": 18,
+          "max": 28
         }
       },
       "technicalRole": "Yüksek frekanslı RF, radar ve aviyonik kartlar için bölme duvarlı (cavity) elektromanyetik ekranlama, IP67 sızdırmaz conta kanalı ve pasif/aktif ısı dağıtımı sağlayan 5 eksen CNC işlenmiş alüminyum muhafazalardır.",
@@ -4630,8 +4982,8 @@
           "monthlyUnits": 400,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 140,
-            "max": 195
+            "min": 169,
+            "max": 213
           },
           "unitPriceUsd": {
             "min": 225,
@@ -4642,8 +4994,8 @@
             "max": 120000
           },
           "monthlyGrossProfitUsd": {
-            "min": 34000,
-            "max": 48000
+            "min": 22400,
+            "max": 34800
           }
         },
         {
@@ -4651,8 +5003,8 @@
           "monthlyUnits": 1400,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 118,
-            "max": 165
+            "min": 144,
+            "max": 179
           },
           "unitPriceUsd": {
             "min": 200,
@@ -4663,8 +5015,8 @@
             "max": 378000
           },
           "monthlyGrossProfitUsd": {
-            "min": 114800,
-            "max": 156800
+            "min": 78400,
+            "max": 127400
           }
         },
         {
@@ -4672,8 +5024,8 @@
           "monthlyUnits": 3500,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 102,
-            "max": 142
+            "min": 128,
+            "max": 160
           },
           "unitPriceUsd": {
             "min": 185,
@@ -4684,8 +5036,8 @@
             "max": 875000
           },
           "monthlyGrossProfitUsd": {
-            "min": 290500,
-            "max": 395500
+            "min": 199500,
+            "max": 315000
           }
         }
       ],
@@ -4715,7 +5067,8 @@
         ],
         "keyRisks": [
           "7075/6061 levha tedarik terminleri",
-          "İnce cidarlı işleme sırasında ısıl çarpılma fireleri"
+          "İnce cidarlı işleme sırasında ısıl çarpılma fireleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -4758,13 +5111,13 @@
             "max": 550000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 446,
-            "max": 1122,
+            "min": 550,
+            "max": 1643,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 22800,
-            "max": 106800
+            "min": 28400,
+            "max": 35400
           }
         },
         "setupCapexItems": [
@@ -4864,6 +5217,30 @@
             "details": "İnce cidarlı RF bölme duvarlarında ısıl çarpılma firesi ve yüksek talaş oranı tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX Avrupa-Asya karma 5 eksen CNC işleme merkezleri, CMM ve sızdırmazlık test ünitesi; brüt marj ise 6061/7075 alüminyum blok fiyatı ve rekabetçi yerli fason saat ücretleri baz alınarak hesaplanmıştır. İlk 12 ay ince cidarlı işleme çarpılma fireleri ve FAI maliyetleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "STM",
+          "Karel",
+          "Meteksan Savunma",
+          "İHA/uydu kasa tedarikçileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "ASELSAN",
+          "BAYKAR",
+          "TUSAŞ",
+          "HAVELSAN",
+          "Rheinmetall",
+          "BAE Systems",
+          "MBDA",
+          "Saab",
+          "Leonardo"
+        ],
+        "rationale": "Özel savunma elektroniği ve KOBİ entegratörler hızlı CNC numune onayı verir; büyük radar ve NATO çerçeve sözleşmeleri Faz 2'de alınır."
       }
     },
     {
@@ -4889,8 +5266,8 @@
           "max": 800000
         },
         "grossMarginPct": {
-          "min": 38,
-          "max": 55
+          "min": 30,
+          "max": 43
         },
         "monthlyCapacity": {
           "min": 25000,
@@ -4898,8 +5275,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 18,
-          "max": 30
+          "min": 20,
+          "max": 32
         }
       },
       "technicalRole": "Hava araçları, İHA'lar, zırhlı araçlar ve türbin/roket yapılarında yüksek titreşim ve sıcaklığa dayanıklı, izlenebilir sertifikalı özel cıvata, kendinden kilitli somun, kesme pimi ve burçlardır.",
@@ -4936,8 +5313,8 @@
           "monthlyUnits": 25000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 1.8,
-            "max": 2.6
+            "min": 2.25,
+            "max": 3
           },
           "unitPriceUsd": {
             "min": 3.2,
@@ -4948,8 +5325,8 @@
             "max": 115000
           },
           "monthlyGrossProfitUsd": {
-            "min": 35000,
-            "max": 50000
+            "min": 23750,
+            "max": 40000
           }
         },
         {
@@ -4957,8 +5334,8 @@
           "monthlyUnits": 90000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 1.5,
-            "max": 2.2
+            "min": 1.95,
+            "max": 2.5
           },
           "unitPriceUsd": {
             "min": 2.9,
@@ -4969,8 +5346,8 @@
             "max": 378000
           },
           "monthlyGrossProfitUsd": {
-            "min": 126000,
-            "max": 180000
+            "min": 85500,
+            "max": 153000
           }
         },
         {
@@ -4978,8 +5355,8 @@
           "monthlyUnits": 250000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 1.25,
-            "max": 1.85
+            "min": 1.65,
+            "max": 2.2
           },
           "unitPriceUsd": {
             "min": 2.6,
@@ -4990,8 +5367,8 @@
             "max": 950000
           },
           "monthlyGrossProfitUsd": {
-            "min": 337500,
-            "max": 487500
+            "min": 237500,
+            "max": 400000
           }
         }
       ],
@@ -5021,7 +5398,8 @@
         ],
         "keyRisks": [
           "Sert alaşım tel tedarikinde yüksek MOQ",
-          "Kalıp ve haddeleme takımlarında aşınma maliyeti"
+          "Kalıp ve haddeleme takımlarında aşınma maliyeti",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -5064,13 +5442,13 @@
             "max": 800000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 21750,
-            "max": 58929,
+            "min": 25589,
+            "max": 86843,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 43500,
-            "max": 136500
+            "min": 42000,
+            "max": 70500
           }
         },
         "setupCapexItems": [
@@ -5170,6 +5548,29 @@
             "details": "Sert alaşımlarda kalıp/takım kırılma firesi ve nadir metal fiyat dalgalanması tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX soğuk dövme presi, hassas diş haddeleme, kayar otomat CNC ve vakumlu ısıl işlem hattı; brüt marj ise ithal Ti-6Al-4V/Inconel tel maliyeti ve AS9100 sertifikalı parça primi baz alınarak hesaplanmıştır. İlk 12–18 ay yüksek hammadde MOQ'su ve lot izlenebilirlik maliyetleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "FNSS",
+          "Otokar",
+          "MRO bakım merkezleri",
+          "Savunma araç üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "TUSAŞ",
+          "BAYKAR",
+          "TEI",
+          "ROKETSAN",
+          "ASELSAN",
+          "BAE Systems",
+          "MBDA",
+          "Leonardo"
+        ],
+        "rationale": "Kara araçları ve bakım merkezlerinde daha hızlı lot onayı alınır; uçuş kritik havacılık motor ve gövde onayları (AS9100/NADCAP) Faz 2'de gelir."
       }
     },
     {
@@ -5195,8 +5596,8 @@
           "max": 700000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 44
+          "min": 28,
+          "max": 40
         },
         "monthlyCapacity": {
           "min": 150,
@@ -5204,8 +5605,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 18,
-          "max": 28
+          "min": 20,
+          "max": 30
         }
       },
       "technicalRole": "Zırhlı araç rampaları, vinç/kurtarıcı kolları, süspansiyon/denge sistemleri ve ağır iş makinelerinde yüksek basınçlı doğrusal kuvvet ve akış yönlendirme sağlar.",
@@ -5242,8 +5643,8 @@
           "monthlyUnits": 150,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 520,
-            "max": 700
+            "min": 562,
+            "max": 712
           },
           "unitPriceUsd": {
             "min": 780,
@@ -5254,8 +5655,8 @@
             "max": 157500
           },
           "monthlyGrossProfitUsd": {
-            "min": 39000,
-            "max": 52500
+            "min": 32700,
+            "max": 50700
           }
         },
         {
@@ -5263,8 +5664,8 @@
           "monthlyUnits": 550,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 460,
-            "max": 620
+            "min": 497,
+            "max": 612
           },
           "unitPriceUsd": {
             "min": 720,
@@ -5275,8 +5676,8 @@
             "max": 539000
           },
           "monthlyGrossProfitUsd": {
-            "min": 143000,
-            "max": 198000
+            "min": 122650,
+            "max": 202400
           }
         },
         {
@@ -5284,8 +5685,8 @@
           "monthlyUnits": 1500,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 410,
-            "max": 550
+            "min": 438,
+            "max": 540
           },
           "unitPriceUsd": {
             "min": 670,
@@ -5296,8 +5697,8 @@
             "max": 1350000
           },
           "monthlyGrossProfitUsd": {
-            "min": 390000,
-            "max": 525000
+            "min": 348000,
+            "max": 540000
           }
         }
       ],
@@ -5325,7 +5726,8 @@
         ],
         "keyRisks": [
           "Çapraz kanal çapak temizliği hataları",
-          "Krom kaplama çatlak/korozyon riskleri"
+          "Krom kaplama çatlak/korozyon riskleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -5368,13 +5770,13 @@
             "max": 700000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 153,
-            "max": 388,
+            "min": 150,
+            "max": 453,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 42000,
-            "max": 143000
+            "min": 67650,
+            "max": 101400
           }
         },
         "setupCapexItems": [
@@ -5474,6 +5876,31 @@
             "details": "Manifold çapraz kanal çapak/sızıntı revizyon firesi ve krom kaplama hata tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX derin delik delme, honlama, uzun yataklı CNC ve 350–500 bar test tezgâhı; brüt marj ise Avrupa hidrolik OEM fiyatlarına karşı yerli işçilik ve komple silindir+manifold entegrasyon avantajı baz alınarak hesaplanmıştır. İlk 12 ay sızdırmazlık ve krom kaplama firesi nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Hidromek",
+          "Katmerciler",
+          "Madencilik ve iş makinesi OEM'leri",
+          "Araç revizyon merkezleri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "BMC",
+          "Otokar",
+          "FNSS",
+          "Nurol Makina",
+          "ASFAT",
+          "Rheinmetall",
+          "KNDS",
+          "BAE Systems",
+          "CSG",
+          "Leonardo"
+        ],
+        "rationale": "İş makinesi ve saha revizyon pazarı hızlı satış ve nakit döngüsü üretir; zırhlı araç ana yüklenici onayları ve ihracat Faz 2'de ölçeklenir."
       }
     },
     {
@@ -5499,8 +5926,8 @@
           "max": 500000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 44
+          "min": 28,
+          "max": 40
         },
         "monthlyCapacity": {
           "min": 500,
@@ -5508,8 +5935,8 @@
           "unitLabel": "set"
         },
         "paybackMonths": {
-          "min": 15,
-          "max": 25
+          "min": 16,
+          "max": 26
         }
       },
       "technicalRole": "Kartezyen/gantry robotlar, CNC eksenleri, savunma test fikstürleri ve otomasyon hatlarında sıfır boşluklu doğrusal ve döner mekanik aktarım sağlar.",
@@ -5545,8 +5972,8 @@
           "monthlyUnits": 500,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 160,
-            "max": 220
+            "min": 173,
+            "max": 224
           },
           "unitPriceUsd": {
             "min": 240,
@@ -5557,8 +5984,8 @@
             "max": 165000
           },
           "monthlyGrossProfitUsd": {
-            "min": 40000,
-            "max": 55000
+            "min": 33500,
+            "max": 53000
           }
         },
         {
@@ -5566,8 +5993,8 @@
           "monthlyUnits": 1800,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 135,
-            "max": 190
+            "min": 148,
+            "max": 184
           },
           "unitPriceUsd": {
             "min": 215,
@@ -5578,8 +6005,8 @@
             "max": 531000
           },
           "monthlyGrossProfitUsd": {
-            "min": 144000,
-            "max": 189000
+            "min": 120600,
+            "max": 199800
           }
         },
         {
@@ -5587,8 +6014,8 @@
           "monthlyUnits": 5000,
           "unitLabel": "set",
           "unitCostUsd": {
-            "min": 115,
-            "max": 160
+            "min": 128,
+            "max": 159
           },
           "unitPriceUsd": {
             "min": 195,
@@ -5599,8 +6026,8 @@
             "max": 1325000
           },
           "monthlyGrossProfitUsd": {
-            "min": 400000,
-            "max": 525000
+            "min": 335000,
+            "max": 530000
           }
         }
       ],
@@ -5624,7 +6051,8 @@
         ],
         "keyRisks": [
           "Uzun millerde ısıl çarpılma",
-          "Yabancı standart kızak/vida markalarıyla fiyat rekabeti"
+          "Yabancı standart kızak/vida markalarıyla fiyat rekabeti",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -5667,13 +6095,13 @@
             "max": 500000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 367,
-            "max": 906,
+            "min": 347,
+            "max": 1083,
             "unitLabel": "set"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 71500,
-            "max": 150500
+            "min": 82100,
+            "max": 127300
           }
         },
         "setupCapexItems": [
@@ -5773,6 +6201,23 @@
             "details": "Uzun millerde ısıl çarpılma doğrultma/taşlama firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "3–6 ay saha/numune onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX vida/profil taşlama, indüksiyon sertleştirme ve preload ölçüm tezgâhları; brüt marj ise sertifikalı C5/C3 hassasiyetli Avrupa ürünlerine karşı yerli üretim ve hızlı özel boy kesimi avantajı baz alınarak hesaplanmıştır. İlk 12 ay ısıl çarpılma firesi ve stok çeşitliliği nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Tezmaksan",
+          "Integro",
+          "Yerli CNC ve otomasyon üreticileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "Altınay",
+          "Avrupa otomasyon MRO pazarı",
+          "Özel makine entegratörleri"
+        ],
+        "rationale": "Yerli CNC tezgâhı ve özel makine üreticileri askeri onay olmadan hızlı geçiş yapar; Avrupa MRO distribütör kanalı referans sonrası Faz 2'de büyür."
       }
     },
     {
@@ -5798,8 +6243,8 @@
           "max": 900000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 45
+          "min": 25,
+          "max": 35
         },
         "monthlyCapacity": {
           "min": 3000,
@@ -5807,8 +6252,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 18,
-          "max": 28
+          "min": 20,
+          "max": 32
         }
       },
       "technicalRole": "Mühimmat ve roket/füze platformlarında dış aerodinamik formu ve mekanik bağlantı dişlerini sağlayan, iç elektronik/dolumsuz saf metal alt bileşenlerdir.",
@@ -5844,8 +6289,8 @@
           "monthlyUnits": 3000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 28,
-            "max": 40
+            "min": 31.5,
+            "max": 43
           },
           "unitPriceUsd": {
             "min": 42,
@@ -5856,8 +6301,8 @@
             "max": 180000
           },
           "monthlyGrossProfitUsd": {
-            "min": 42000,
-            "max": 60000
+            "min": 31500,
+            "max": 51000
           }
         },
         {
@@ -5865,8 +6310,8 @@
           "monthlyUnits": 12000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 23,
-            "max": 33
+            "min": 27.5,
+            "max": 36
           },
           "unitPriceUsd": {
             "min": 38,
@@ -5877,8 +6322,8 @@
             "max": 648000
           },
           "monthlyGrossProfitUsd": {
-            "min": 180000,
-            "max": 252000
+            "min": 126000,
+            "max": 216000
           }
         },
         {
@@ -5886,8 +6331,8 @@
           "monthlyUnits": 30000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 19,
-            "max": 28
+            "min": 23.5,
+            "max": 31.5
           },
           "unitPriceUsd": {
             "min": 34,
@@ -5898,8 +6343,8 @@
             "max": 1440000
           },
           "monthlyGrossProfitUsd": {
-            "min": 450000,
-            "max": 600000
+            "min": 315000,
+            "max": 495000
           }
         }
       ],
@@ -5926,7 +6371,8 @@
         ],
         "keyRisks": [
           "Savunma izin/güvenlik süreçlerinin süresi",
-          "İnce cidarlı burun konilerinde titreşim/çarpılma"
+          "İnce cidarlı burun konilerinde titreşim/çarpılma",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -5969,13 +6415,13 @@
             "max": 900000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 2238,
-            "max": 5767,
+            "min": 2612,
+            "max": 8239,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 93500,
-            "max": 205000
+            "min": 79000,
+            "max": 129500
           }
         },
         "setupCapexItems": [
@@ -6075,6 +6521,28 @@
             "details": "İnce cidarlı burun konisinde titreşim/ölçü kaçıklığı firesi tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "12–18 ay MSB/AS9100/kalifikasyon süreci",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX çok eksenli Swiss-type kayar otomat ve 5 eksen CNC torna-freze parkuru; brüt marj ise 7075 alüminyum/pirinç/çelik çubuk maliyeti ve Avrupa talaşlı imalat saat ücretine karşı yerli avantaj baz alınarak hesaplanmıştır. İlk 12–18 ay ince cidarlı koni fireleri ve MSB/FAI süreci nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "ARCA Savunma",
+          "ASSAN",
+          "Yerli mühimmat alt yüklenicileri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "ROKETSAN",
+          "Rheinmetall",
+          "Nammo",
+          "KNDS",
+          "MBDA",
+          "CSG",
+          "Saab"
+        ],
+        "rationale": "Özel mühimmat üreticileri ve alt yükleniciler daha hızlı kapasite doldurur; kamu devleri ve NATO füze/tapa entegratörleri Faz 2'de hedeflenir."
       }
     },
     {
@@ -6100,8 +6568,8 @@
           "max": 500000
         },
         "grossMarginPct": {
-          "min": 30,
-          "max": 45
+          "min": 25,
+          "max": 35
         },
         "monthlyCapacity": {
           "min": 2000,
@@ -6109,8 +6577,8 @@
           "unitLabel": "adet"
         },
         "paybackMonths": {
-          "min": 14,
-          "max": 24
+          "min": 16,
+          "max": 26
         }
       },
       "technicalRole": "Bireysel ve destek silah platformlarında modüler aksesuar montajı, mühimmat besleme ve namlu imalat altyapısı sağlayan mekanik parçalardır.",
@@ -6146,8 +6614,8 @@
           "monthlyUnits": 2000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 32,
-            "max": 48
+            "min": 37.5,
+            "max": 53.5
           },
           "unitPriceUsd": {
             "min": 50,
@@ -6158,8 +6626,8 @@
             "max": 150000
           },
           "monthlyGrossProfitUsd": {
-            "min": 36000,
-            "max": 54000
+            "min": 25000,
+            "max": 43000
           }
         },
         {
@@ -6167,8 +6635,8 @@
           "monthlyUnits": 8000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 27,
-            "max": 40
+            "min": 32.5,
+            "max": 45.5
           },
           "unitPriceUsd": {
             "min": 45,
@@ -6179,8 +6647,8 @@
             "max": 544000
           },
           "monthlyGrossProfitUsd": {
-            "min": 144000,
-            "max": 224000
+            "min": 100000,
+            "max": 180000
           }
         },
         {
@@ -6188,8 +6656,8 @@
           "monthlyUnits": 25000,
           "unitLabel": "adet",
           "unitCostUsd": {
-            "min": 22,
-            "max": 34
+            "min": 28,
+            "max": 39
           },
           "unitPriceUsd": {
             "min": 40,
@@ -6200,8 +6668,8 @@
             "max": 1500000
           },
           "monthlyGrossProfitUsd": {
-            "min": 450000,
-            "max": 650000
+            "min": 300000,
+            "max": 525000
           }
         }
       ],
@@ -6228,7 +6696,8 @@
         ],
         "keyRisks": [
           "İhracat/ithalat lisans süreleri",
-          "Polimer şarjörlerde düşme ve besleme testleri"
+          "Polimer şarjörlerde düşme ve besleme testleri",
+          "Kamu/çerçeve sözleşmelerde 90–180 gün tahsilat vadesi, tek alıcı fiyat baskısı ve bu vadeyi finanse edecek ek dönen sermaye (faiz/kur) yükü."
         ],
         "roadmapSteps": [
           {
@@ -6271,13 +6740,13 @@
             "max": 500000
           },
           "estimatedBreakEvenMonthlyUnits": {
-            "min": 1500,
-            "max": 4333,
+            "min": 1867,
+            "max": 6240,
             "unitLabel": "adet"
           },
           "estimatedMonthlyEbitdaAtMidScaleUsd": {
-            "min": 66000,
-            "max": 182000
+            "min": 58000,
+            "max": 102000
           }
         },
         "setupCapexItems": [
@@ -6377,6 +6846,24 @@
             "details": "Enjeksiyon kalıp ayar firesi ve ihracat lisans/gümrük bekleme süresi nakit tamponu"
           }
         ]
+      },
+      "approvalLeadTime": "6–12 ay kalite ve FAI onayı",
+      "financialAssumptions": "Aralık 2026 ön fizibilite bandıdır. CAPEX 5 eksen CNC, yüksek tonajlı polimer enjeksiyon ve yüzey kaplama hattı; brüt marj ise 7075 alüminyum/mühendislik polimeri hammaddesi ve OEM fason rekabeti baz alınarak hesaplanmıştır. İlk 12 ay enjeksiyon kalıbı, düşme testi ve ihracat izin maliyetleri nedeniyle alt bant esas alınmalıdır.",
+      "customerPriority": {
+        "phase1Label": "Faz 1 — Hızlı Giriş & İlk Nakit (0–12 Ay)",
+        "phase1Buyers": [
+          "Sarsılmaz",
+          "Kalekalıp",
+          "Turaç",
+          "Yerli silah ve savunma OEM'leri"
+        ],
+        "phase2Label": "Faz 2 — Ana Yüklenici & İhracat Ölçeklenmesi (12+ Ay)",
+        "phase2Buyers": [
+          "MKE",
+          "ABD/Avrupa aksesuar ve OEM markaları",
+          "Güvenlik gücü tedarikçileri"
+        ],
+        "rationale": "Özel sektör yerli silah üreticileri hızlı OEM fason siparişi verir; MKE ihaleleri ve lisanslı ABD/Avrupa ihracatı Faz 2'de ölçeklenir."
       }
     }
   ]

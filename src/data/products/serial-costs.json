@@ -17,13 +17,13 @@
         "max": 450000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 4850,
-        "max": 12714,
+        "min": 5706,
+        "max": 17800,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 16000,
-        "max": 101500
+        "min": 26500,
+        "max": 38500
       }
     },
     "setupCapexItems": [
@@ -142,13 +142,13 @@
         "max": 300000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 983,
-        "max": 2524,
+        "min": 1188,
+        "max": 3656,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 94000,
-        "max": 174500
+        "min": 73000,
+        "max": 115000
       }
     },
     "setupCapexItems": [
@@ -267,13 +267,13 @@
         "max": 200000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 796,
-        "max": 2060,
+        "min": 1000,
+        "max": 3052,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 58800,
-        "max": 113500
+        "min": 46000,
+        "max": 66300
       }
     },
     "setupCapexItems": [
@@ -392,13 +392,13 @@
         "max": 1800000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1038,
-        "max": 2534,
+        "min": 1186,
+        "max": 3500,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
         "min": 85000,
-        "max": 237000
+        "max": 133000
       }
     },
     "setupCapexItems": [
@@ -517,13 +517,13 @@
         "max": 350000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 7721,
-        "max": 20966,
+        "min": 9223,
+        "max": 29659,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 84200,
-        "max": 181800
+        "min": 69300,
+        "max": 119200
       }
     },
     "setupCapexItems": [
@@ -642,13 +642,13 @@
         "max": 500000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 2000,
-        "max": 5000,
+        "min": 2304,
+        "max": 7000,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 70000,
-        "max": 152000
+        "min": 62000,
+        "max": 95000
       }
     },
     "setupCapexItems": [
@@ -767,13 +767,13 @@
         "max": 450000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 677,
-        "max": 1750,
+        "min": 723,
+        "max": 2204,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 59500,
-        "max": 132700
+        "min": 62700,
+        "max": 94500
       }
     },
     "setupCapexItems": [
@@ -892,13 +892,13 @@
         "max": 900000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 629,
-        "max": 1650,
+        "min": 645,
+        "max": 1904,
         "unitLabel": "plaka"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 171000,
-        "max": 329000
+        "min": 180500,
+        "max": 274500
       }
     },
     "setupCapexItems": [
@@ -1017,13 +1017,13 @@
         "max": 1000000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1217,
-        "max": 3467,
+        "min": 1474,
+        "max": 4728,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 196000,
-        "max": 404000
+        "min": 164000,
+        "max": 276000
       }
     },
     "setupCapexItems": [
@@ -1142,13 +1142,13 @@
         "max": 400000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 184,
-        "max": 519,
+        "min": 166,
+        "max": 536,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 49500,
-        "max": 128800
+        "min": 80200,
+        "max": 112500
       }
     },
     "setupCapexItems": [
@@ -1267,13 +1267,13 @@
         "max": 3000000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1200,
-        "max": 2467,
+        "min": 1355,
+        "max": 3469,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 228000,
-        "max": 399000
+        "min": 194000,
+        "max": 243000
       }
     },
     "setupCapexItems": [
@@ -1392,13 +1392,13 @@
         "max": 2500000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1350000,
-        "max": 2960000,
+        "min": 1472728,
+        "max": 4111112,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 102000,
-        "max": 219000
+        "min": 99000,
+        "max": 127000
       }
     },
     "setupCapexItems": [
@@ -1517,13 +1517,13 @@
         "max": 350000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1307692,
-        "max": 3200000,
+        "min": 1619048,
+        "max": 4923077,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 36000,
-        "max": 96000
+        "min": 31000,
+        "max": 41000
       }
     },
     "setupCapexItems": [
@@ -1642,13 +1642,13 @@
         "max": 600000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 3192,
-        "max": 8556,
+        "min": 3773,
+        "max": 11847,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 58000,
-        "max": 153500
+        "min": 56000,
+        "max": 88000
       }
     },
     "setupCapexItems": [
@@ -1767,13 +1767,13 @@
         "max": 1200000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 174,
-        "max": 427,
+        "min": 219,
+        "max": 628,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 149000,
-        "max": 289000
+        "min": 116000,
+        "max": 168000
       }
     },
     "setupCapexItems": [
@@ -1892,13 +1892,13 @@
         "max": 550000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 446,
-        "max": 1122,
+        "min": 550,
+        "max": 1643,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 22800,
-        "max": 106800
+        "min": 28400,
+        "max": 35400
       }
     },
     "setupCapexItems": [
@@ -2017,13 +2017,13 @@
         "max": 800000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 21750,
-        "max": 58929,
+        "min": 25589,
+        "max": 86843,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 43500,
-        "max": 136500
+        "min": 42000,
+        "max": 70500
       }
     },
     "setupCapexItems": [
@@ -2142,13 +2142,13 @@
         "max": 700000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 153,
-        "max": 388,
+        "min": 150,
+        "max": 453,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 42000,
-        "max": 143000
+        "min": 67650,
+        "max": 101400
       }
     },
     "setupCapexItems": [
@@ -2267,13 +2267,13 @@
         "max": 500000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 367,
-        "max": 906,
+        "min": 347,
+        "max": 1083,
         "unitLabel": "set"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 71500,
-        "max": 150500
+        "min": 82100,
+        "max": 127300
       }
     },
     "setupCapexItems": [
@@ -2392,13 +2392,13 @@
         "max": 900000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 2238,
-        "max": 5767,
+        "min": 2612,
+        "max": 8239,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 93500,
-        "max": 205000
+        "min": 79000,
+        "max": 129500
       }
     },
     "setupCapexItems": [
@@ -2517,13 +2517,13 @@
         "max": 500000
       },
       "estimatedBreakEvenMonthlyUnits": {
-        "min": 1500,
-        "max": 4333,
+        "min": 1867,
+        "max": 6240,
         "unitLabel": "adet"
       },
       "estimatedMonthlyEbitdaAtMidScaleUsd": {
-        "min": 66000,
-        "max": 182000
+        "min": 58000,
+        "max": 102000
       }
     },
     "setupCapexItems": [

@@ -74,9 +74,14 @@ export const ProductHero: React.FC<ProductHeroProps> = ({ product }) => {
       iconBg: 'bg-blue-50 text-blue-700',
     },
     {
-      label: 'Tahmini Geri Dönüş Süresi',
+      label: 'Seri Üretim Sonrası Geri Dönüş',
       value: formatPaybackRange(product.kpis.paybackMonths),
-      sublabel: 'Ön fizibilite amortisman bandı',
+      sublabel: product.approvalLeadTime
+        ? `+ ${product.approvalLeadTime}`
+        : 'Ön fizibilite amortisman bandı',
+      sublabelClass: product.approvalLeadTime
+        ? 'mt-1 text-[11px] font-medium leading-snug text-amber-800/90'
+        : 'mt-1 text-[11px] leading-snug text-slate-500',
       Icon: Clock,
       valueClass: 'text-slate-900',
       iconBg: 'bg-amber-50 text-amber-700',
@@ -179,31 +184,39 @@ export const ProductHero: React.FC<ProductHeroProps> = ({ product }) => {
       </div>
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
-        {kpiCards.map(({ label, value, sublabel, Icon, valueClass, iconBg }) => (
-          <div
-            key={label}
-            className="break-inside-avoid flex flex-col justify-between rounded-lg border border-slate-200/90 bg-white p-4 shadow-sm"
-          >
-            <div className="flex items-start justify-between gap-2">
-              <span className="text-xs font-medium leading-snug text-slate-500">
-                {label}
-              </span>
-              <span
-                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded ${iconBg}`}
-              >
-                <Icon className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
+        {kpiCards.map(
+          ({ label, value, sublabel, sublabelClass, Icon, valueClass, iconBg }) => (
+            <div
+              key={label}
+              className="break-inside-avoid flex flex-col justify-between rounded-lg border border-slate-200/90 bg-white p-4 shadow-sm"
+            >
+              <div className="flex items-start justify-between gap-2">
+                <span className="text-xs font-medium leading-snug text-slate-500">
+                  {label}
+                </span>
+                <span
+                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded ${iconBg}`}
+                >
+                  <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+                </span>
+              </div>
+              <div className="mt-3">
+                <p
+                  className={`font-mono tabular-nums text-sm font-bold leading-snug tracking-tight xl:text-[15px] ${valueClass}`}
+                >
+                  {value}
+                </p>
+                <p
+                  className={
+                    sublabelClass ?? 'mt-1 text-[11px] leading-snug text-slate-500'
+                  }
+                >
+                  {sublabel}
+                </p>
+              </div>
             </div>
-            <div className="mt-3">
-              <p
-                className={`font-mono tabular-nums text-sm font-bold leading-snug tracking-tight xl:text-[15px] ${valueClass}`}
-              >
-                {value}
-              </p>
-              <p className="mt-1 text-[11px] leading-snug text-slate-500">{sublabel}</p>
-            </div>
-          </div>
-        ))}
+          )
+        )}
       </div>
     </div>
   );

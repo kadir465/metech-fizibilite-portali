@@ -55,6 +55,74 @@ export const MarketMap: React.FC<MarketMapProps> = ({ product }) => {
           </span>
         </div>
 
+        {product.customerPriority && (
+          <div className="mb-4 break-inside-avoid rounded-lg border border-emerald-200 bg-white p-4 shadow-sm">
+            <div className="space-y-2.5">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-start">
+                <span className="inline-flex shrink-0 items-center self-start whitespace-nowrap rounded border border-emerald-200 bg-emerald-100 px-2.5 py-1 text-[11px] font-semibold leading-none text-emerald-900">
+                  {product.customerPriority.phase1Label}
+                </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {product.customerPriority.phase1Buyers.map((buyer, index) => {
+                    const matched = findCompanyByBuyerLabel(buyer);
+                    return matched ? (
+                      <Link
+                        key={`p1-${buyer}-${index}`}
+                        to={`/sirket/${matched.slug}`}
+                        title={`${matched.name} — Tedarikçi fizibilite profilini incele`}
+                        className="inline-flex items-center gap-1 rounded border border-emerald-200 bg-emerald-50/70 px-2 py-0.5 text-xs font-medium text-emerald-900 transition-colors hover:border-emerald-500 hover:bg-emerald-100"
+                      >
+                        <span>{buyer}</span>
+                        <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      </Link>
+                    ) : (
+                      <span
+                        key={`p1-${buyer}-${index}`}
+                        className="inline-flex items-center rounded border border-slate-200 bg-slate-50 px-2 py-0.5 text-xs font-medium text-slate-700"
+                      >
+                        {buyer}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-start">
+                <span className="inline-flex shrink-0 items-center self-start whitespace-nowrap rounded border border-indigo-200 bg-indigo-100 px-2.5 py-1 text-[11px] font-semibold leading-none text-indigo-900">
+                  {product.customerPriority.phase2Label}
+                </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {product.customerPriority.phase2Buyers.map((buyer, index) => {
+                    const matched = findCompanyByBuyerLabel(buyer);
+                    return matched ? (
+                      <Link
+                        key={`p2-${buyer}-${index}`}
+                        to={`/sirket/${matched.slug}`}
+                        title={`${matched.name} — Tedarikçi fizibilite profilini incele`}
+                        className="inline-flex items-center gap-1 rounded border border-indigo-200 bg-indigo-50/70 px-2 py-0.5 text-xs font-medium text-indigo-900 transition-colors hover:border-indigo-500 hover:bg-indigo-100"
+                      >
+                        <span>{buyer}</span>
+                        <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      </Link>
+                    ) : (
+                      <span
+                        key={`p2-${buyer}-${index}`}
+                        className="inline-flex items-center rounded border border-slate-200 bg-slate-50 px-2 py-0.5 text-xs font-medium text-slate-700"
+                      >
+                        {buyer}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+
+            <p className="mt-3 border-t border-slate-100 pt-2.5 text-xs leading-relaxed text-slate-600">
+              {product.customerPriority.rationale}
+            </p>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <div className="break-inside-avoid rounded-lg border border-emerald-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">

@@ -1,4 +1,7 @@
 import type {
+  CustomerPriority,
+  FinancialScenario,
+  NumericRange,
   Product,
   ProductCategory,
   RevenueModel,
@@ -10,10 +13,26 @@ import { paket3Products } from './paket-3';
 import { paket4Products } from './paket-4';
 import { paket5Products } from './paket-5';
 import serialCostsJson from './serial-costs.json';
+import investorCalibrationJson from './investor-calibration.json';
+
+interface InvestorCalibrationEntry {
+  grossMarginPct: NumericRange;
+  paybackMonths: NumericRange;
+  scenarios: FinancialScenario[];
+  approvalLeadTime: string;
+  financialAssumptions: string;
+  customerPriority: CustomerPriority;
+  extraRisk: string;
+}
 
 const serialCostsByProductId = serialCostsJson as Record<
   string,
   SerialProductionCosts
+>;
+
+const calibrationByProductId = investorCalibrationJson as Record<
+  string,
+  InvestorCalibrationEntry
 >;
 
 const baseProducts: Product[] = [
@@ -26,9 +45,36 @@ const baseProducts: Product[] = [
 
 export const products: Product[] = baseProducts.map((product) => {
   const serialProductionCosts = serialCostsByProductId[product.id];
-  return serialProductionCosts
+  const calibration = calibrationByProductId[product.id];
+
+  let merged: Product = serialProductionCosts
     ? { ...product, serialProductionCosts }
     : product;
+
+  if (calibration) {
+    const keyRisks = merged.compliance.keyRisks.includes(calibration.extraRisk)
+      ? merged.compliance.keyRisks
+      : [...merged.compliance.keyRisks, calibration.extraRisk];
+
+    merged = {
+      ...merged,
+      kpis: {
+        ...merged.kpis,
+        grossMarginPct: calibration.grossMarginPct,
+        paybackMonths: calibration.paybackMonths,
+      },
+      scenarios: calibration.scenarios,
+      approvalLeadTime: calibration.approvalLeadTime,
+      financialAssumptions: calibration.financialAssumptions,
+      customerPriority: calibration.customerPriority,
+      compliance: {
+        ...merged.compliance,
+        keyRisks,
+      },
+    };
+  }
+
+  return merged;
 });
 
 export function getProductBySlug(slug: string): Product | undefined {
