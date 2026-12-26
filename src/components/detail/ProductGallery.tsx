@@ -253,6 +253,22 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({ product }) => {
 
       {/* Etkileşimli 3:2 görsel sahnesi */}
       <div className="overflow-hidden rounded-md border border-slate-200/90 bg-white shadow-sm print:hidden">
+        <div className="flex items-center justify-between gap-2 border-b border-slate-200 bg-white px-3 py-2">
+          <span className="inline-flex items-center rounded border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700">
+            {VIEW_TYPE_LABELS[activeImage.viewType]}
+          </span>
+
+          <button
+            type="button"
+            onClick={() => setIsLightboxOpen(true)}
+            aria-label="Tam ekran büyüt"
+            className="inline-flex items-center gap-1.5 rounded border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-medium text-slate-800 transition-colors hover:border-blue-300 hover:bg-blue-50/50 hover:text-blue-700"
+          >
+            <Maximize2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Büyüt</span>
+          </button>
+        </div>
+
         <div className="group relative">
           <button
             type="button"
@@ -268,20 +284,6 @@ export const ProductGallery: React.FC<ProductGalleryProps> = ({ product }) => {
               className="border-0"
               priority={safeIndex === 0}
             />
-          </button>
-
-          <span className="pointer-events-none absolute left-2.5 top-2.5 inline-flex items-center rounded bg-slate-900/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">
-            {VIEW_TYPE_LABELS[activeImage.viewType]}
-          </span>
-
-          <button
-            type="button"
-            onClick={() => setIsLightboxOpen(true)}
-            aria-label="Tam ekran büyüt"
-            className="absolute right-2.5 top-2.5 inline-flex items-center gap-1.5 rounded border border-slate-300 bg-white/95 px-2.5 py-1 text-[11px] font-medium text-slate-800 backdrop-blur-sm transition-colors hover:border-blue-300 hover:bg-white hover:text-blue-700"
-          >
-            <Maximize2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            <span>Büyüt</span>
           </button>
 
           {hasMultiple && (

@@ -17,7 +17,6 @@ import {
 } from '../data/products';
 import { useCompare } from '../context/CompareContext';
 import { formatProductCode } from '../utils/formatters';
-import { TransparencyBanner } from '../components/layout/TransparencyBanner';
 import { FilterBar } from '../components/catalog/FilterBar';
 import { ProductCard } from '../components/catalog/ProductCard';
 
@@ -65,8 +64,6 @@ export const HomePage: React.FC = () => {
         selectedIds.length > 0 ? 'pb-28 sm:pb-24' : 'pb-12'
       }`}
     >
-      <TransparencyBanner />
-
       <div className="border-b border-slate-200/90 pb-4">
         <p className="text-xs font-semibold uppercase tracking-wider text-blue-700">
           Yatırımcı Kontrol Paneli

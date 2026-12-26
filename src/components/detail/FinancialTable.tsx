@@ -119,7 +119,7 @@ export const FinancialTable: React.FC<FinancialTableProps> = ({ product }) => {
 
   const [selectedUnits, setSelectedUnits] = useState<number>(defaultUnits);
   const [mode, setMode] = useState<SimulatorMode>('orta');
-  const [includeWorkingCapital, setIncludeWorkingCapital] = useState<boolean>(true);
+  const [includeWorkingCapital, setIncludeWorkingCapital] = useState<boolean>(false);
   const [opexPct, setOpexPct] = useState<number>(22);
   const [taxPct, setTaxPct] = useState<number>(25);
   const [rampUpMonths, setRampUpMonths] = useState<number>(3);
@@ -127,7 +127,7 @@ export const FinancialTable: React.FC<FinancialTableProps> = ({ product }) => {
   useEffect(() => {
     setSelectedUnits(defaultUnits);
     setMode('orta');
-    setIncludeWorkingCapital(true);
+    setIncludeWorkingCapital(false);
     setOpexPct(22);
     setTaxPct(25);
     setRampUpMonths(3);
@@ -189,7 +189,7 @@ export const FinancialTable: React.FC<FinancialTableProps> = ({ product }) => {
     const netMarginPct =
       annualRevenue > 0 ? (annualNetProfit / annualRevenue) * 100 : 0;
     const paybackMonths =
-      monthlyEbitda > 0 ? totalInvestment / monthlyEbitda + rampUpMonths : null;
+      monthlyNetProfit > 0 ? totalInvestment / monthlyNetProfit + rampUpMonths : null;
 
     return {
       totalInvestment: Math.round(totalInvestment),
@@ -483,8 +483,8 @@ export const FinancialTable: React.FC<FinancialTableProps> = ({ product }) => {
           <p className="mt-3 text-[11px] leading-relaxed text-slate-500">
             Hesap yöntemi: <span className="font-medium text-slate-700">Toplam Yatırım</span>{' '}
             ({includeWorkingCapital ? 'CAPEX + 6 aylık işletme sermayesi' : 'yalnızca CAPEX'}) ÷{' '}
-            <span className="font-medium text-slate-700">aylık FAVÖK</span>{' '}
-            ({hasRealOpex ? 'Brüt kâr − Bölüm 05 sabit OPEX' : `Brüt kâr − %${opexPct} genel gider`}) +{' '}
+            <span className="font-medium text-slate-700">aylık net kâr</span>{' '}
+            ({hasRealOpex ? 'Brüt kâr − Bölüm 05 sabit OPEX' : `Brüt kâr − %${opexPct} genel gider`} ve %{taxPct} kurumlar vergisi sonrası) +{' '}
             <span className="font-medium text-slate-700">{rampUpMonths} ay</span>{' '}
             üretime alışma süresi.
           </p>

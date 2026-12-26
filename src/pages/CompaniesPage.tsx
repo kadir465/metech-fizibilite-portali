@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   Globe2,
-  Info,
   KeyRound,
   MapPin,
   RotateCcw,
@@ -73,31 +72,6 @@ export const CompaniesPage: React.FC = () => {
 
   return (
     <div className="mx-auto max-w-7xl space-y-5 px-4 py-6 pb-12 sm:px-6 lg:px-8">
-      <div
-        role="note"
-        className="break-inside-avoid flex items-start gap-3 rounded-md border border-amber-200 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-900 sm:text-sm"
-      >
-        <Info
-          className="mt-0.5 h-4 w-4 shrink-0 text-amber-700"
-          strokeWidth={2}
-          aria-hidden="true"
-        />
-        <div className="space-y-1">
-          <p>
-            <span className="font-semibold text-amber-950">
-              Sektör Tahmin Bandı &amp; 2025/2026 Kamuya Açık Veriler
-            </span>
-            {' — '}
-            <span className="font-mono tabular-nums font-medium text-amber-800">
-              Veri tarihi: {COMPANIES_DATA_DATE}
-            </span>
-          </p>
-          <p className="text-xs leading-relaxed text-amber-900/90">
-            {COMPANIES_DISCLAIMER}
-          </p>
-        </div>
-      </div>
-
       <div className="flex flex-col gap-2 border-b border-slate-200 pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-blue-700">
@@ -448,6 +422,10 @@ export const CompaniesPage: React.FC = () => {
           </button>
         </section>
       )}
+
+      <p className="border-t border-slate-200/80 pt-4 text-xs leading-relaxed text-slate-500">
+        Veri tarihi: <span className="font-mono tabular-nums font-medium text-slate-700">{COMPANIES_DATA_DATE}</span> — {COMPANIES_DISCLAIMER}
+      </p>
     </div>
   );
 };

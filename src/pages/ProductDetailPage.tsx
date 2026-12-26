@@ -264,7 +264,7 @@ export const ProductDetailPage: React.FC = () => {
           {product.serialProductionCosts && (
             <section
               id="kurulum-opex"
-              className="scroll-mt-32 rounded-xl border-2 border-emerald-500 bg-emerald-50/40 p-4 shadow-sm ring-4 ring-emerald-500/10 sm:p-5"
+              className="scroll-mt-32"
             >
               <SectionHeader
                 number="05"

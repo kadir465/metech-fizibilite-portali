@@ -1,7 +1,7 @@
 import type { Product } from '../../types/product';
 
 // İşlemcili, yazılımlı ve ağır kimya Ar-Ge'li ürünler (21–25) kapsam dışına çıkarıldı.
-// Saf mekanik alternatif ürünler (EK-01..EK-03) eklendi; EK-04..EK-06 için tam kaynak bekleniyor.
+// Saf mekanik alternatif ürünler (EK-01..EK-06) eklendi.
 // Eski ham kaynak kayıtları docs/raw/paket-05-raw.md altında korunmaktadır.
 export const paket5Products: Product[] = [
   {
@@ -439,6 +439,373 @@ export const paket5Products: Product[] = [
           phase: 'Ay 13–16',
           title: 'Seri Üretim',
           details: 'Yedek parça ve OEM tedarik sözleşmeleri.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'EK-04',
+    slug: 'robotik-mekanik-aktarma-setleri',
+    name: 'Robotik Mekanik Aktarma Setleri (Bilyalı Vida, Lineer Kızak, Kaplin ve Flanş)',
+    shortSummary:
+      'Elektronik veya yazılım içermeyen; hassas taşlı bilyalı vida, lineer kızak, kaplin ve ISO bağlantı flanşı setleri.',
+    imagePath: '/images/products/ek-04-robotik-mekanik-aktarma-setleri.jpeg',
+    category: 'bant-tedariki-bilesen',
+    categoryLabel: 'Robotik ve Endüstriyel Mekanik',
+    revenueModel: 'coklu-adet-bant',
+    revenueModelLabel: 'Çoklu Adetli Bant Tedariki',
+    investmentScale: 'orta',
+    investmentScaleLabel: 'Orta Sermaye',
+    scenarioBasisNote: 'C5/C3 Bilyalı Vida + Kızak + Kaplin + Flanş Seti Bazlı',
+    kpis: {
+      capexUsd: { min: 700000, max: 1650000 },
+      workingCapital6MoUsd: { min: 220000, max: 500000 },
+      grossMarginPct: { min: 30, max: 44 },
+      monthlyCapacity: { min: 500, max: 5000, unitLabel: 'set' },
+      paybackMonths: { min: 15, max: 25 },
+    },
+    technicalRole:
+      'Kartezyen/gantry robotlar, CNC eksenleri, savunma test fikstürleri ve otomasyon hatlarında sıfır boşluklu doğrusal ve döner mekanik aktarım sağlar.',
+    whyThisProduct:
+      'Tamamen mekanik bir paket olduğu için Ar-Ge süresi kısadır; hem yerli makine/robot üreticilerine hem de bakım/revizyon pazarına satılabilir.',
+    production: {
+      coreMachines: [
+        'Vida taşlama ve indüksiyon sertleştirme hattı',
+        'Yüzey ve profil taşlama makineleri',
+        'CNC torna ve 4 eksen işleme merkezleri',
+        'Ön yükleme (preload) ve boşluk ölçüm tezgâhı',
+      ],
+      minFacilityAreaM2: { min: 600, max: 1200 },
+      facilityNotes: 'Sıcaklık dengeli taşlama ve montaj alanı',
+      initialTeam: [
+        '1 Mekatronik / Mekanik Mühendisi',
+        '1 Kalite / Metroloji Uzmanı',
+        '6–12 taşlama ve CNC operatörü',
+      ],
+      workflowSteps: [
+        'Mil ve kızak sertleştirme',
+        'Hassas vida ve kızak taşlama',
+        'Somun, kaplin ve flanş işleme',
+        'Ön yükleme ayarı ve kontrol',
+        'Korozyon korumalı paketleme',
+      ],
+    },
+    scenarios: [
+      {
+        tierName: 'Pilot Seri',
+        monthlyUnits: 500,
+        unitLabel: 'set',
+        unitCostUsd: { min: 160, max: 220 },
+        unitPriceUsd: { min: 240, max: 330 },
+        monthlyRevenueUsd: { min: 120000, max: 165000 },
+        monthlyGrossProfitUsd: { min: 40000, max: 55000 },
+      },
+      {
+        tierName: 'Orta Ölçek Seri',
+        monthlyUnits: 1800,
+        unitLabel: 'set',
+        unitCostUsd: { min: 135, max: 190 },
+        unitPriceUsd: { min: 215, max: 295 },
+        monthlyRevenueUsd: { min: 387000, max: 531000 },
+        monthlyGrossProfitUsd: { min: 144000, max: 189000 },
+      },
+      {
+        tierName: 'Tam Kapasite',
+        monthlyUnits: 5000,
+        unitLabel: 'set',
+        unitCostUsd: { min: 115, max: 160 },
+        unitPriceUsd: { min: 195, max: 265 },
+        monthlyRevenueUsd: { min: 975000, max: 1325000 },
+        monthlyGrossProfitUsd: { min: 400000, max: 525000 },
+      },
+    ],
+    market: {
+      trBuyers: [
+        'Tezmaksan',
+        'Altınay',
+        'Integro',
+        'Yerli CNC ve otomasyon üreticileri',
+      ],
+      globalTargets: [
+        'Avrupa otomasyon MRO pazarı',
+        'Özel makine entegratörleri',
+      ],
+      competitorsAndDifferentiation:
+        'Asya standart ürünlerine karşı sertifikalı C5/C3 hassasiyet, hızlı özel boy kesimi ve hazır kit sunumu öne çıkar.',
+    },
+    compliance: {
+      certifications: ['ISO 9001', 'ISO 3408 bilyalı vida uyumu'],
+      keyRisks: [
+        'Uzun millerde ısıl çarpılma',
+        'Yabancı standart kızak/vida markalarıyla fiyat rekabeti',
+      ],
+      roadmapSteps: [
+        {
+          phase: 'Ay 1–3',
+          title: 'Hat Kurulumu',
+          details: 'Taşlama ve CNC tezgâhlarının devreye alınması.',
+        },
+        {
+          phase: 'Ay 4–6',
+          title: 'Ölçüm Doğrulama',
+          details: 'Boşluk ve ömür testleri.',
+        },
+        {
+          phase: 'Ay 7–9',
+          title: 'Müşteri Pilotları',
+          details: 'Yerli makine üreticilerinde deneme.',
+        },
+        {
+          phase: 'Ay 10–12',
+          title: 'Seri Satış',
+          details: 'B2B katalog ve çerçeve siparişler.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'EK-05',
+    slug: 'mekanik-tapa-govdesi-bos-burun-konisi',
+    name: 'Mekanik Tapa Gövdesi ve Boş Füze Burun Konisi',
+    shortSummary:
+      'Elektronik kart veya patlayıcı içermeyen; kayar otomat ve 5 eksen CNC ile işlenmiş boş metal gövde ve koniler.',
+    imagePath: '/images/products/ek-05-mekanik-tapa-govdesi.jpeg',
+    category: 'muhimmat-sarf',
+    categoryLabel: 'Mühimmat ve Yüksek Hacimli Sarf',
+    revenueModel: 'tek-kullanimlik-sarf',
+    revenueModelLabel: 'Tek Kullanımlık Sarf',
+    investmentScale: 'orta-buyuk',
+    investmentScaleLabel: 'Orta-Büyük Sermaye',
+    scenarioBasisNote: '7075 Alüminyum / Pirinç / Çelik Boş Gövde ve Koniler Bazlı',
+    kpis: {
+      capexUsd: { min: 1200000, max: 2800000 },
+      workingCapital6MoUsd: { min: 400000, max: 900000 },
+      grossMarginPct: { min: 30, max: 45 },
+      monthlyCapacity: { min: 3000, max: 30000, unitLabel: 'adet' },
+      paybackMonths: { min: 18, max: 28 },
+    },
+    technicalRole:
+      'Mühimmat ve roket/füze platformlarında dış aerodinamik formu ve mekanik bağlantı dişlerini sağlayan, iç elektronik/dolumsuz saf metal alt bileşenlerdir.',
+    whyThisProduct:
+      '03 numaralı elektronik tapanın yazılım/PCB riskine girmeden, yüksek adetli hassas talaşlı imalatla savunma tedarik zincirine girmeyi sağlar.',
+    production: {
+      coreMachines: [
+        'Çok eksenli Swiss-type kayar otomat CNC tezgâhları',
+        '5 eksen CNC torna-freze merkezleri',
+        'Otomatik diş mastarı ve CMM ölçüm hattı',
+        'Yüzey kaplama / anodize / pasivasyon hattı',
+      ],
+      minFacilityAreaM2: { min: 600, max: 1200 },
+      facilityNotes: 'Güvenlikli CNC üretim ve kalite kontrol alanı',
+      initialTeam: [
+        '2 İmalat / CAM Mühendisi',
+        '1 Kalite Güvence Mühendisi',
+        '8–14 CNC operatörü',
+      ],
+      workflowSteps: [
+        'Çubuk/kütük malzeme kontrolü',
+        'Dış profil ve ince cidar işleme',
+        'Hassas diş açma ve tırtıl çekme',
+        'Kaplama ve %100 mastar kontrolü',
+        'Mühürlü paketleme',
+      ],
+    },
+    scenarios: [
+      {
+        tierName: 'Pilot Seri',
+        monthlyUnits: 3000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 28, max: 40 },
+        unitPriceUsd: { min: 42, max: 60 },
+        monthlyRevenueUsd: { min: 126000, max: 180000 },
+        monthlyGrossProfitUsd: { min: 42000, max: 60000 },
+      },
+      {
+        tierName: 'Orta Ölçek Seri',
+        monthlyUnits: 12000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 23, max: 33 },
+        unitPriceUsd: { min: 38, max: 54 },
+        monthlyRevenueUsd: { min: 456000, max: 648000 },
+        monthlyGrossProfitUsd: { min: 180000, max: 252000 },
+      },
+      {
+        tierName: 'Tam Kapasite',
+        monthlyUnits: 30000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 19, max: 28 },
+        unitPriceUsd: { min: 34, max: 48 },
+        monthlyRevenueUsd: { min: 1020000, max: 1440000 },
+        monthlyGrossProfitUsd: { min: 450000, max: 600000 },
+      },
+    ],
+    market: {
+      trBuyers: [
+        'MKE',
+        'ROKETSAN',
+        'ARCA Savunma',
+        'ASSAN',
+        'Yerli mühimmat alt yüklenicileri',
+      ],
+      globalTargets: [
+        'NATO/Avrupa mühimmat gövde entegratörleri',
+        'Orta Doğu savunma tedarikçileri',
+      ],
+      competitorsAndDifferentiation:
+        'Yüksek tekrarlı diş/koniklik toleransında sıfır fire ve hızlı kalıp geçişi ile ana yüklenicilerin darboğazını çözer.',
+    },
+    compliance: {
+      certifications: ['MSB Üretim İzni', 'TGB', 'ISO 9001', 'AQAP 2110'],
+      keyRisks: [
+        'Savunma izin/güvenlik süreçlerinin süresi',
+        'İnce cidarlı burun konilerinde titreşim/çarpılma',
+      ],
+      roadmapSteps: [
+        {
+          phase: 'Ay 1–4',
+          title: 'İzin ve Tezgâh',
+          details: 'MSB/TGB başvuruları ve kayar otomat kurulumu.',
+        },
+        {
+          phase: 'Ay 5–8',
+          title: 'Numune Doğrulama',
+          details: 'Müşteri çizimlerine göre FAI numuneleri.',
+        },
+        {
+          phase: 'Ay 9–12',
+          title: 'Çerçeve Sözleşme',
+          details: 'Yerli/yabancı tedarikçi onayları.',
+        },
+        {
+          phase: 'Ay 13–16',
+          title: 'Seri Sevkiyat',
+          details: 'Aylık yüksek adetli üretim.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'EK-06',
+    slug: 'taktik-silah-mekanik-aksesuar-parcalari',
+    name: 'Taktik Silah Mekanik Aksesuar ve Yedek Parçaları',
+    shortSummary:
+      'Elektronik içermeyen CNC el kundağı, Picatinny/M-LOK raylar, polimer/çelik şarjörler ve işlenmemiş namlu taslakları.',
+    imagePath: '/images/products/ek-06-taktik-silah-mekanik-parcalari.jpeg',
+    category: 'muhimmat-sarf',
+    categoryLabel: 'Savunma ve Bireysel Ekipman',
+    revenueModel: 'periyodik-yenileme',
+    revenueModelLabel: 'Periyodik Yenileme / Yüksek Hacim',
+    investmentScale: 'orta',
+    investmentScaleLabel: 'Orta Sermaye',
+    scenarioBasisNote: 'CNC El Kundağı + Şarjör + Namlu Taslağı Karma Portföy',
+    kpis: {
+      capexUsd: { min: 650000, max: 1600000 },
+      workingCapital6MoUsd: { min: 220000, max: 500000 },
+      grossMarginPct: { min: 30, max: 45 },
+      monthlyCapacity: { min: 2000, max: 25000, unitLabel: 'adet' },
+      paybackMonths: { min: 14, max: 24 },
+    },
+    technicalRole:
+      'Bireysel ve destek silah platformlarında modüler aksesuar montajı, mühimmat besleme ve namlu imalat altyapısı sağlayan mekanik parçalardır.',
+    whyThisProduct:
+      'Hem askeri ihalelerde hem de ABD/Avrupa sivil atıcılık/aksesuar pazarında yüksek hacim ve marka/OEM fason imkânı sunar.',
+    production: {
+      coreMachines: [
+        '5 eksen CNC işleme merkezleri (el kundağı ve ray)',
+        'Yüksek tonajlı plastik/kompozit enjeksiyon presleri (şarjör)',
+        'Derin delik ve namlu taslağı işleme/dövme hattı',
+        'Sert eloksal ve fosfat/kaplama hattı',
+      ],
+      minFacilityAreaM2: { min: 600, max: 1300 },
+      facilityNotes: 'Lisanslı/güvenlikli CNC ve enjeksiyon tesisi',
+      initialTeam: [
+        '1 İmalat / Kalıp Mühendisi',
+        '1 Kalite / Uyum Uzmanı',
+        '8–14 CNC ve enjeksiyon operatörü',
+      ],
+      workflowSteps: [
+        'Kütük/polimer hammadde hazırlığı',
+        'CNC ray/kündak işleme veya şarjör enjeksiyonu',
+        'Sert eloksal / yüzey kaplama',
+        'Montaj ve mastar kontrolü',
+        'İhracat paketleme',
+      ],
+    },
+    scenarios: [
+      {
+        tierName: 'Pilot Seri',
+        monthlyUnits: 2000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 32, max: 48 },
+        unitPriceUsd: { min: 50, max: 75 },
+        monthlyRevenueUsd: { min: 100000, max: 150000 },
+        monthlyGrossProfitUsd: { min: 36000, max: 54000 },
+      },
+      {
+        tierName: 'Orta Ölçek Seri',
+        monthlyUnits: 8000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 27, max: 40 },
+        unitPriceUsd: { min: 45, max: 68 },
+        monthlyRevenueUsd: { min: 360000, max: 544000 },
+        monthlyGrossProfitUsd: { min: 144000, max: 224000 },
+      },
+      {
+        tierName: 'Tam Kapasite',
+        monthlyUnits: 25000,
+        unitLabel: 'adet',
+        unitCostUsd: { min: 22, max: 34 },
+        unitPriceUsd: { min: 40, max: 60 },
+        monthlyRevenueUsd: { min: 1000000, max: 1500000 },
+        monthlyGrossProfitUsd: { min: 450000, max: 650000 },
+      },
+    ],
+    market: {
+      trBuyers: [
+        'MKE',
+        'Sarsılmaz',
+        'Kalekalıp',
+        'Turaç',
+        "Yerli silah ve savunma OEM'leri",
+      ],
+      globalTargets: [
+        'ABD/Avrupa aksesuar ve OEM markaları',
+        'Güvenlik gücü tedarikçileri',
+      ],
+      competitorsAndDifferentiation:
+        'MIL-STD-1913 toleransında OEM fason üretim, şarjör besleme güvenilirliği ve hızlı kalıp çeşitliliği.',
+    },
+    compliance: {
+      certifications: [
+        'MSB Üretim İzni',
+        'TGB',
+        'ISO 9001',
+        'İhracat lisansları',
+      ],
+      keyRisks: [
+        'İhracat/ithalat lisans süreleri',
+        'Polimer şarjörlerde düşme ve besleme testleri',
+      ],
+      roadmapSteps: [
+        {
+          phase: 'Ay 1–4',
+          title: 'İzin ve Kalıp',
+          details: 'Lisans süreçleri, CNC ve enjeksiyon kalıpları.',
+        },
+        {
+          phase: 'Ay 5–7',
+          title: 'Numune Testleri',
+          details: 'Besleme, darbe ve eloksal dayanım testleri.',
+        },
+        {
+          phase: 'Ay 8–10',
+          title: 'OEM Görüşmeleri',
+          details: 'Yerli/yabancı fason anlaşmaları.',
+        },
+        {
+          phase: 'Ay 11–14',
+          title: 'Seri Üretim',
+          details: 'Yüksek adetli sevkiyatlar.',
         },
       ],
     },

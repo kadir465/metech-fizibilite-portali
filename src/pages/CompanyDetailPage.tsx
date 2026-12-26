@@ -11,7 +11,6 @@ import {
   Factory,
   Gauge,
   Globe2,
-  Info,
   KeyRound,
   MapPin,
   PackageCheck,
@@ -220,22 +219,6 @@ export const CompanyDetailPage: React.FC = () => {
       </div>
 
       <div className="mx-auto max-w-7xl space-y-8 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-      {/* Şeffaflık bandı */}
-      <div className="flex flex-col gap-2 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-amber-900 sm:flex-row sm:items-start sm:justify-between">
-        <div className="flex items-start gap-2.5">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
-          <div className="text-xs leading-relaxed sm:text-[13px]">
-            <span className="font-semibold">
-              Sektör Tahmin Bandı &amp; 2025/2026 Kamuya Açık Veriler —{' '}
-            </span>
-            <span>{getCompanyDisclaimer(company.region)}</span>
-          </div>
-        </div>
-        <span className="font-mono tabular-nums shrink-0 self-start rounded border border-amber-300 bg-white/80 px-2 py-0.5 text-[11px] font-medium text-amber-800">
-          Veri: {COMPANIES_DATA_DATE}
-        </span>
-      </div>
-
       {/* Breadcrumb */}
       <nav
         aria-label="Sayfa konumu"
@@ -667,6 +650,10 @@ export const CompanyDetailPage: React.FC = () => {
           <div className="hidden sm:block" />
         )}
       </div>
+
+      <p className="border-t border-slate-200/80 pt-4 text-xs leading-relaxed text-slate-500">
+        Veri tarihi: <span className="font-mono tabular-nums font-medium text-slate-700">{COMPANIES_DATA_DATE}</span> — {getCompanyDisclaimer(company.region)}
+      </p>
       </div>
     </div>
   );
