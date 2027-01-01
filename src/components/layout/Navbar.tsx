@@ -1,6 +1,13 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Building2, Handshake, LayoutGrid, Scale, Shield } from 'lucide-react';
+import {
+  Briefcase,
+  Building2,
+  Handshake,
+  LayoutGrid,
+  Scale,
+  Shield,
+} from 'lucide-react';
 import { useCompare } from '../../context/CompareContext';
 
 export const Navbar: React.FC = () => {
@@ -12,6 +19,8 @@ export const Navbar: React.FC = () => {
     pathname === '/sirketler' || pathname.startsWith('/sirket/');
   const isPartnersActive =
     pathname === '/bayilikler' || pathname.startsWith('/bayilik/');
+  const isMaActive =
+    pathname === '/satin-alma' || pathname.startsWith('/satin-alma/');
   const isCompareActive = pathname === '/karsilastir';
 
   return (
@@ -76,6 +85,20 @@ export const Navbar: React.FC = () => {
             <Handshake className="h-3.5 w-3.5 shrink-0 md:h-4 md:w-4" aria-hidden="true" />
             <span className="hidden lg:inline">Bayilik &amp; Partnerlik</span>
             <span className="lg:hidden">Bayilik</span>
+          </Link>
+
+          <Link
+            to="/satin-alma"
+            className={`inline-flex shrink-0 items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors md:px-3 md:py-2 md:text-sm ${
+              isMaActive
+                ? 'bg-slate-800 text-white ring-1 ring-inset ring-slate-700'
+                : 'text-slate-300 hover:bg-slate-800/70 hover:text-white'
+            }`}
+          >
+            <Briefcase className="h-3.5 w-3.5 shrink-0 md:h-4 md:w-4" aria-hidden="true" />
+            <span className="hidden xl:inline">Satın Alma (M&amp;A)</span>
+            <span className="hidden sm:inline xl:hidden">Satın Alma</span>
+            <span className="sm:hidden">M&amp;A</span>
           </Link>
 
           <Link

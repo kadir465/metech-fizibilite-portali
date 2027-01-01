@@ -15,6 +15,8 @@ import { CompaniesPage } from './pages/CompaniesPage';
 import { CompanyDetailPage } from './pages/CompanyDetailPage';
 import { PartnersPage } from './pages/PartnersPage';
 import { PartnerDetailPage } from './pages/PartnerDetailPage';
+import { MaOpportunitiesPage } from './pages/MaOpportunitiesPage';
+import { MaTargetDetailPage } from './pages/MaTargetDetailPage';
 
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
@@ -41,6 +43,8 @@ export function App() {
               <Route path="/sirket/:slug" element={<CompanyDetailPage />} />
               <Route path="/bayilikler" element={<PartnersPage />} />
               <Route path="/bayilik/:slug" element={<PartnerDetailPage />} />
+              <Route path="/satin-alma" element={<MaOpportunitiesPage />} />
+              <Route path="/satin-alma/:slug" element={<MaTargetDetailPage />} />
               <Route path="/karsilastir" element={<ComparePage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
